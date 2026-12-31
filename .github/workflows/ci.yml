@@ -21,6 +21,8 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          # Fissata: dalla 3.50 material.dart è deprecato e flutter analyze fallisce.
+          flutter-version: 3.47.9
           cache: true
       - run: flutter pub get
       - run: dart format --output=none --set-exit-if-changed lib test
