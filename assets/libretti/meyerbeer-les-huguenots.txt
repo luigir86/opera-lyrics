@@ -1,0 +1,3484 @@
+title: Les Huguenots
+composer: Giacomo Meyerbeer
+librettist: Eugène Scribe ed Émile Deschamps
+year: 1836
+source: https://www.loc.gov/item/2010659312/
+license: Pubblico dominio (Library of Congress, Music Division); trascrizione CC0
+
+# Acte premier
+
+## Scène première
+(Le théâtre représente une salle du château du comte de Nevers; au fond de grandes croisées ouvertes laissent voir des jardins et une pelouse sur laquelle plusieurs jeunes seigneurs jouent au ballon; à droite, une porte qui donne dans les appartements intérieurs; à gauche, une croisée fermée par un rideau et qui est censée donner sur un oratoire; sur le devant du théâtre d'autres seigneurs jouent aux dés, au bilboquet, etc. Le comte de Nevers, Tavannes, de Cossé, de Retz, de Thoré, Méru et d'autres seigneurs catholiques les regardent et parlent entre eux.)
+
+CORO
+Des jours de la jeunesse
+Et du temps qui nous presse
+Dans une douce ivresse
+Hâtons-nous de jouir.
+Aux jeux, à la folie,
+Consacrons notre vie,
+Et qu'ici tout s'oublie
+Excepté le plaisir!
+
+DE TAVANNES
+(s'adressant au comte de Nevers.)
+De ces lieux enchanteurs, châtelain respectable,
+Mon cher Nevers, pourquoi ne pas nous mettre à table?
+
+LE COMTE DE NEVERS
+Attendons encore un convive.
+
+TUTTI
+Et lequel?
+
+LE COMTE DE NEVERS
+Un jeune gentilhomme, un nouveau camarade,
+Qui dans nos lansquenets vient d'obtenir un grade
+Par le crédit de l'amiral.
+
+TUTTI
+O ciel!
+C'est donc un huguenot?
+
+LE COMTE DE NEVERS
+Eh! oui; mais je vous prie
+De le traiter en frère; en ami: notre roi
+Nous en donne l'exemple et nous en fait la loi;
+Avec les protestants il se réconcilie,
+Coligny, Medicis ont juré devant Dieu
+Une éternelle paix.
+
+DE COSSÉ
+Qui durera bien peu!
+
+LE COMTE DE NEVERS
+Que nous importe, à nous?
+
+CORO
+Des jours de la jeunesse
+Et du temps qui nous presse,
+Dans une douce ivresse
+Hâtons-nous de jouir!
+Aux jeux, à la folie,
+Consacrons notre vie,
+Et qu'ici tout s'oublie
+Excepté le plaisir!
+
+## Scène II
+(Raoul de Nangis paraissant dans une des allées du fond.)
+
+LE COMTE DE NEVERS
+(gaiement.)
+De la Touraine
+Versez les vins,
+Le vin amène
+Joyeux refrains
+Et dans l'ivresse
+Noyons soudain
+la perd
+le chagrin
+
+DE TAVANNES
+Eh! mais, de ce côté regardez, mes amis.
+
+LE COMTE DE NEVERS
+C'est celui que j'attends, c'est Raoul de Nangis.
+Versez de nouveaux vins! versez avec largesses,
+Allons, Raoul, buvons à nos maitresses!
+
+DE COSSÉ
+Rien qu'à votre air et tendre et langoureux
+Je gage que déjà vous êtes amoureux.
+
+DE TAVANNES
+Quelle sombre pensée,
+Ou quel ennui l'accable?
+
+RAOUL DE NANGIS
+Qui? moi?
+
+LE COMTE DE NEVERS
+Des dogmes de Calvin effet inévitable!
+
+DE COSSÉ
+C'est permis à notre âge!
+
+LE COMTE DE NEVERS
+Mais sous ses chastes lois demain l'hymen m'engage,
+Je veux m'en amuser,
+Je l'ai promis; je renonce à l'amour;
+Et depuis ce moment je ne saurais suffire
+Et moi convertir
+Aux nombreux désespoirs des dames de la cour.
+
+DE COSSÉ
+C'est amusant! tu devrais nous les dire.
+
+RAOUL DE NANGIS
+(s'avançant près du comte de Nevers, qu'il salue.)
+Sous ce beau ciel de la Touraine,
+Parmi ce que la cour offre de plus brillant,
+moi, simple soldat, que l'on connaît à peine,
+Quel honneur d'être admis!
+
+DE COSSÉ
+(bas aux autres.)
+Il n'est pas mal, vraiment!
+
+DE TAVANNES
+L'air gauche et gêné d'un noble de province!
+
+LE COMTE DE NEVERS
+Soit! mais, ainsi que moi, chacun de vous ici
+Nous fera le récit de ses amours!
+
+TUTTI
+Eh oui!
+
+DE TAVANNES
+Qui donc commencera!
+
+LE COMTE DE NEVERS
+(montrant Raoul.)
+Notre nouvel ami!
+Mais nous le formerons; c'est à la cour du prince
+Un service à lui rendre.
+
+TUTTI
+C'est juste! c'est à lui!
+(Pendant ces différents à parté, on a apporté une table magnifiquement servie.)
+
+RAOUL DE NANGIS
+Je le puis volontiers sans compromettre celle
+Dont mon cœur est épris!
+
+LE COMTE DE NEVERS
+A table, mes amis!
+
+TUTTI
+À table, amis, à table!
+Bonheur de la table,
+Bonheur véritable,
+Plaisir seul durable,
+Qui ne trompe pas!
+Que Bacchus me guide,
+A ce gai repas!
+Qui ne trompe pas!
+Buveur intrépide,
+Que Bacchus me guide.
+Que lui seul préside
+A ce gai repas!
+
+DE TAVANNES
+(bas aux autres.)
+Je veux, pour commencer, l'enivrer.
+
+DE COSSÉ
+Ah! j'en suis!
+
+LE COMTE DE NEVERS
+Et d'abord quelle est-elle?
+Son nom?
+
+RAOUL DE NANGIS
+Je l'ignore.
+
+LE COMTE DE NEVERS
+(riant.)
+Vraiment!
+Or écoutons: voici qui doit être piquant.
+
+RAOUL DE NANGIS
+Non loin des vieilles tours et des remparts d'Amboise,
+j'égarais mes pas, quand j'aperçois soudain
+Une riche litière au détour du chemin;
+D'étudiants nombreux la troupe discourtoise
+L'entourait, et leurs cris, leur air audacieux
+laissaient deviner leur projet: — je m'élance…
+Tout fuit à mon aspect. Timide — je m'avance,
+Quel spectacle alors vient s'offrir à mes yeux!
+
+## Scène III
+(Les mêmes, toujours à table; Marcel, paraissant à la porte du fond.)
+
+RAOUL DE NANGIS
+(1er couplet.)
+Plus blanche que la blanche hermine,
+Plus pure qu'un jour de printemps,
+Un ange, une vierge divine,
+De sa vue éblouit mes sens.
+Vierge immortelle!
+Qu'elle était belle!
+Et malgré moi m'inclinant devant elle,
+Je lui disais: O reine des amours,
+Toujours, toujours,
+Je t'aimerai toujours!
+
+CORO
+(les convives, riant.)
+Sa candeur est charmante!
+Amant respectueux,
+Il tremble et s'épouvante
+Auprès de riant beaux yeux.
+Ah!... ah!... ah!... ah ah.
+
+DE COSSÉ
+Quelle étrange figure ici vois-je apparaître?
+
+RAOUL DE NANGIS
+C'est un vieux serviteur, messieurs, il m'a vu naître.
+
+MARCEL
+(s'adressant à un des convives.)
+Sir Raoul de Nangis?
+(On le lui montre.)
+En croirai-je mes yeux!
+Près de nos ennemis! et buvant avec eux!
+(S'approchant de Raoul et à voix basse.)
+O mon maître! mon maître!
+Dieu nous dit: "De l'impie évite le festin!"
+
+TUTTI
+(riant.)
+C'est un saint d'Israël!
+Dans le camp philistin!
+
+RAOUL DE NANGIS
+Pardon, messieurs, entre un glaive et la Bible
+Mon aïeul l'éleva, ne jurant que Luther,
+Dans l'horreur de l'amour, du pape et de l'enfer;
+Cœur fidèle, mais inflexible,
+Diamant brut incrusté dans du fer!
+(A Marcel qui veut parler.)
+Viens!… sers-nous et tais-toi!…
+Tais-toi… s'il est possible!
+
+MARCEL
+(se retirant à gauche à l'écart.)
+Moi! j'obéis!…
+
+RAOUL DE NANGIS
+Mon ivresse eut peu de durée,
+Car soudain j'aperçus venir
+Ses valets en riche livrée.
+Adieu bonheur! adieu plaisir!
+Amant fidèle,
+Flamme nouvelle
+Me brûle encore, hélas! quoique loin d'elle,
+Et je me dis: ô reine des amours,
+Toujours, toujours,
+Je t'aimerai toujours!
+
+CORO
+(les convives, riant.)
+Sa constance est charmante;
+En esclave amoureux
+De sa maîtresse absente
+Il rêve les beaux yeux.
+Ah!... ah! ah! ah! ah!
+
+MARCEL
+(à part.)
+A peine, hélas! m'entendrait-il!
+(Le regardant de loin.)
+Comment, sans lui parler, l'arracher au péril?
+
+LE COMTE DE NEVERS
+(à la table.)
+Amis buvons à nos maîtresses,
+Buvons à leurs vives tendresses.
+
+TUTTI
+Buvons, buvons! A son tendre martyre,
+A ses amours il faut boire; il faut rire!
+Bonheur de la table,
+Bonheur véritable,
+Plaisir seul durable,
+
+MARCEL
+(à part.)
+Pour le sauver, viens! ô divin Luther,
+Mêler ta voix tonnante à ces chants de l'enfer.
+(A gauche, à haute voix et priant.)
+Seigneur! rempart et seul soutien
+Du faible qui t'adore,
+Jamais dans ses maux un chrétien
+Vainement ne l'implore!
+
+RAOUL DE NANGIS
+(qui tenait son verre levé, s'arrête et pose son verre sur table.)
+
+LE COMTE DE NEVERS
+(à Raoul.)
+Eh bien, buvez-vous?.…
+
+RAOUL DE NANGIS
+Non!
+
+LE COMTE DE NEVERS
+(montrant Marcel en riant.)
+Quelle est, mon cher Raoul, cette sombre chanson?
+
+RAOUL DE NANGIS
+Un cantique pieux, dont notre foi s'honore!
+C'est celui que Luther fit pour nous protéger;
+Nos frères le chantaient au moment du danger!
+
+MARCEL
+(continuant le cantique.)
+L'éternel tentateur
+S'arme aujourd'hui, Seigneur,
+De ruse et de fureur.
+Viens nous sauver encore!
+
+DE COSSÉ
+(se levant et regardant Marcel attentivement.)
+Bravo! plus je le vois, plus son air me rappelle
+Un soldat qui naguère aux murs de La Rochelle.
+
+MARCEL
+Vous me reconnaissez?
+
+DE COSSÉ
+Oui, vrai Dieu, je le croi!
+Cette large blessure.
+
+MARCEL
+(avec fierté.)
+Elle venait de moi!
+
+RAOUL DE NANGIS
+O ciel!
+
+DE COSSÉ
+(riant.)
+C'était de bonne guerre!
+Pour te le prouver, tiens, vide avec moi ce verre!
+
+MARCEL
+(refusant.)
+Je ne bois pas.
+
+DE COSSÉ
+(riant.)
+Avec un soldat de l'enfer.
+
+RAOUL DE NANGIS
+Excusez-le, messieurs!
+
+LE COMTE DE NEVERS
+(assis et sans se déranger.)
+S'il ne boit pas, qu'il chante!
+
+TUTTI
+Il faut que son maî...
+Il le faut! que maître y consente!
+
+MARCEL
+(passant au milieu d'eux.)
+Volontiers! je vais vous dire un air...
+Que nous chantions au bruit des tambours, des cymbales,
+Accompagné du pif, paf, pif, des balles!
+(Air huguenot. 1er couplet.)
+À bas les couvents maudits,
+Les moines à terre!
+A bas leurs riches habits!
+Au feu leur bréviaire!
+Au feu! leurs splendides murs,
+Repaires impurs!
+Les papistes! terrassons-les
+Frappons-les,
+Qu'ils pleurent!
+Qu'ils meurent!
+Mais grâce. jamais!
+Jamais mon bras ne trembla
+Aux plaintes des femmes!
+Malheur à ces Dalila
+Qui perdent les âmes!
+Brisons au tranchant du fer
+Ces piéges d'enfer!
+Ces beaux démons, chassez-les
+Frappez-les!
+Qu'ils pleurent!
+Qu'ils meurent!
+Mais grâce. jamais!
+
+## Scène IV
+(Les précédents; un valet du comte de Nevers paraît au fond du théâtre, conduisant une femme voilée; elle disparaît dans les jardins; et le valet redescendant la scène, s'adresse à son maître.)
+
+LE VALET
+Au maître de ces lieux, au comte de Nevers
+On demande à parler!
+
+LE COMTE DE NEVERS
+Eh mais! Je n'y suis pas! je ris du Dieu de l'univers
+Fût-ce le roi lui-même
+Lorsqu'à table je bois!…
+
+MARCEL
+(à part.)
+Ah! l'impie! il blasphème!
+
+LE VALET
+(à demi-voix au comte de Nevers.)
+Mais c'est une jeune beauté!
+
+DE TAVANNES
+Mais de ce galant mystère
+Que ne suis-je le héros!
+
+LE COMTE DE NEVERS
+(sans se déranger et souriant.)
+Une femme, dis-tu?
+(Nonchalamment.)
+Vraiment l'on ne peut croire
+A quel point chaque jour je suis persécuté!
+
+MARCEL
+Dieu puissant! que je révère,
+Pourrais-tu voir sans colère
+De semblables attentats?
+De cette jeunesse impie
+Voilà donc quelle est la vie!
+Et ton bras ne tonne pas!
+
+LE VALET
+Elle est là dans votre oratoire!
+
+LE COMTE DE NEVERS
+(de même.)
+Qu'elle attende!
+
+DE TAVANNES E DE COSSÉ
+(se levant.)
+Non pas! en galants chevaliers,
+Et pour te remplacer, j'y cours!
+
+LE COMTE DE NEVERS
+(sans se déranger.)
+Très-volontiers!
+Un instant cependant!.…
+(Au valet.)
+Léonard, laquelle est-ce:
+La marquise d'Entrague ou la jeune comtesse?
+
+LE VALET
+Oh! non, monsieur!
+
+LE COMTE DE NEVERS
+C'est donc madame de Raincy?
+
+LE VALET
+Non, monsieur! et jamais je ne l'ai vue ici!
+
+LE COMTE DE NEVERS
+(se levant.)
+Une conquête nouvelle!
+Vrai Dieu! c'est différent!.. et je cours auprès d'elle
+Au moins par curiosité.
+
+DE TAVANNES
+Mais quelle est donc cette belle!
+
+DE COSSÉ
+Je voudrais bien le savoir!
+
+DE RETZ
+Ne peut-on s'approcher d'elle?
+
+THORÉ
+Ne peut-on l'apercevoir?
+
+DE TAVANNES
+J'en sais un moyen peut-être
+Et qui n'offre aucun danger;
+(Montrant à gauche.)
+Vous voyez cette fenêtre
+Que ferme un rideau léger:
+Par là, sur son oratoire
+On a vue.
+
+TUTTI
+(voulant y courir.)
+Ah! quel bonheur!
+
+DE TAVANNES
+(les retenant.)
+Du projet je suis l'auteur;
+Et j'en dois avoir la gloire!
+(Il court près de la croisée et tire le rideau.)
+Eh! bien donc?
+
+LE COMTE DE NEVERS
+(A ses convives.)
+Daignez, Messieurs, m'excuser, je vous prie;
+
+Et, fidèles à la gaîté,
+Continuez sans moi cette joyeuse orgie,
+Que l'amour a troublée et, si j'en puis juger
+Que l'amitié bientôt reviendra partager.
+(Il sort par le fond avec le valet. Tous les convives le suivent quelques pas, puis redescendent le théâtre, se regardent entre eux et commencent à demi-voix le chœur suivant.)
+
+DE TAVANNES
+Je l'aperçoi.
+
+TUTTI
+Est-elle bien?
+
+DE TAVANNES
+Elle est charmante.
+
+DE COSSÉ
+(prenant sa place.)
+C'est à mon tour.
+
+## Scène V
+(Les mêmes, excepté De Nevers.)
+
+DE RETZ E CORO
+(s'approchant.)
+Ah! je la voi!
+
+THORÉ
+Attraits divins!
+
+MÉRU
+Taille élégante!!
+
+DE TAVANNES
+La connais-tu
+La connais-tu:
+
+MÉRU
+Non pas:
+
+DE RETZ
+Ni moi!
+
+TUTTI
+Ni moi, ni moi, ni moi!
+
+CORO
+(les convives.)
+L'aventure est singulière;
+Tout lui cède, et sûr de plaire
+Son destin est des plus beaux.
+Du silence! Il faut nous taire!
+Mais que de charmes, de jeunesse!
+Et que de Nevers est heureux
+D'avoir une telle maîtresse!
+
+DE TAVANNES
+(à Raoul.)
+Eh! quoi, vous seul n'êtes pas curieux!
+Craignez-vous donc qu'un tel aspect ne blesse
+D'un chaste huguenot le cœur religieux?
+
+RAOUL DE NANGIS
+(souriant et se dirigeant vers la fenêtre.)
+Vous nous jugez trop bien, et la preuve.
+(Regardant.)
+Ah! grands Dieux!
+
+TUTTI
+Qu'a-t-il donc?
+
+RAOUL DE NANGIS
+(vivement à Marcel.)
+Cette fille, et si jeune et si belle,
+Que mon bras a sauvée et dont je leur parlais.
+C'est elle! C'est elle!
+C'est elle! je la reconnais!
+
+TUTTI
+Eh! bien donc, achevez!
+
+MARCEL
+Je les entends!
+
+CORO
+(entre eux et souriant.)
+L'aventure est plus piquante;
+La rencontre est amusante;
+Voilà celle qu'il aimait!
+Pauvre amant! Dans son ivresse,
+Il croyait à sa sagesse,
+Dont un autre a le secret.
+
+RAOUL DE NANGIS
+Je veux la voir, lui dire à quel point je la hais…
+
+TUTTI
+(le retenant.)
+A l'hospitalité fidèle,
+Du maitre du château respectez les secrets.
+(Reprise du premier chœur.)
+Point de courroux!
+Lorsque les belles
+Sont infidèles,
+Faisons comme elles!
+Faisons comme elles,
+Consolons-nous!
+Point de tristesse,
+Qu'une maitresse,
+Moi, me délaisse,
+Eh bien! tant mieux!
+Sans plainte aucune,
+Si la fortune
+Nous en prend une,
+Prenons-en deux!
+Par la folie
+Que notre vie
+Soit embellie!
+
+## Scène VI
+(Les précédents différemment groupés et se retirant à l'écart sur les deux côtés du théâtre.)
+(On voit au fond, dans les jardins, passer le comte de Nevers tenant par la main une dame voilée qu'il salue respectueusement et qui s'éloigne.)
+
+MARCEL
+Dieu puissant! que je révère,
+Pourrais-tu voir sans colère
+De semblables attentats?
+Et ton bras ne tonne pas!
+
+RAOUL DE NANGIS
+La perfide!! la traîtresse!
+Se jouant de sa tendresse,
+D'une injure aussi sanglante
+La douleur est accablante;
+C'est oser trop m'outrager!
+La perfide! oui je l'ai vue,
+Pour un autre elle est venue;
+Le mépris doit m'en venger!
+
+LE COMTE DE NEVERS
+(entrant sur le théâtre en rêvant et sans apercevoir les autres convives, qui se retirent derrière lui à mesure qu'il avance.)
+Il faut rompre l'hymen qui pour moi s'apprétait!.…
+A sa fille d'honneur la reine Marguerite
+A conseillé cette étrange visite!.…
+Et c'est ma fiancée. ici même. en secret,
+Qui vient me supplier de rompre un mariage
+Auquel l'ordre d'un père et l'oblige et l'engage!
+Chevalier généreux, j'en ai fait le serment;
+Mais de dépit. au fond du cœur j'enrage!…
+(Pendant cet a parte tous les convives se sont approchés doucement de Nevers, qu'ils entourent et qu'ils saluent en riant.)
+
+CORO
+(A de Nevers, qu'il salue.)
+Honneur au conquérant
+Dont le tendre ascendant,
+Dont le pouvoir galant
+Soumet toutes les belles!
+Il règne en tous les cœurs,
+Et pour lui, sans rigueurs,
+L'amour n'a que des fleurs
+Et des palmes nouvelles!
+L'on peut m'en croire,
+Oui, nul seigneur
+N'eut tant de gloire
+Ni de bonheur!
+
+LE COMTE DE NEVERS
+(à part.)
+Leurs compliments arrivent bien;
+mon dépit tâchons qu'on n'aperçoive rien!
+(Haut.)
+Trop de mérite aussi quelquefois importune;
+Mais puisque enfin, mes chers amis,
+On ne peut se soustraire aux coups de la fortune,
+(nonchalamment.)
+Je n'ai pas, mes amis, mérité tant de gloire,
+Et mon bonheur n'est pas si grand qu'on pourrait croire.
+
+RAOUL DE NANGIS E MARCEL
+A leur air insolent,
+Moi seul en ce moment
+Je dois pour châtiment
+Une leçon nouvelle.
+Oui, ce discours railleur
+Excite ma fureur.
+
+RAOUL DE NANGIS
+(Aux convives.)
+Et c'est à votre honneur
+Que mon bras en appelle!
+
+CORO
+(s'adressant à Raoul.)
+Honneur au conquérant
+Dont le pouvoir galant
+Dont le tendre ascendant
+Soumet toutes les belles.
+Il règne en tous les cœurs,
+Et pour lui sans rigueurs
+L'amour n'a que des fleurs
+Et des palmes nouvelles!
+
+## Scène VII
+(Les précédents; Urbain paraissant au fond du théâtre.)
+
+LE COMTE DE NEVERS
+Eh! mais, que veut ce gentil cavalier?
+
+DE TAVANNES
+Dans ce château que cherchez-vous, beau page?
+
+URBAIN
+Salut beau chevalier!
+Une dame noble et sage
+Et dont les rois seraient jaloux,
+M'a chargé de ce message
+Pour l'un de vous:
+Sans qu'on la nomme,
+Honneur ici
+Au gentilhomme
+Qu'elle a choisi!
+
+LE COMTE DE NEVERS
+Donne donc!
+
+URBAIN
+Seriez-vous sir Raoul de Nangis?
+
+LE COMTE DE NEVERS
+Que dis-tu?
+
+URBAIN
+C'est à lui que ce billet s'adresse
+
+TUTTI
+Ah! grands dieux!
+
+MARCEL
+(avec fierté.)
+C'est mon maître; il est là; le voici!
+
+RAOUL DE NANGIS
+Qui? moi? c'est une erreur: je ne connais ici
+Personne dont le cœur à mon sort s'intéresse.
+
+URBAIN
+(souriant.)
+C'est pour vous, cependant.
+
+RAOUL DE NANGIS
+(lisant après avoir rompu le cachet.)
+"Vers le milieu du jour,
+"On viendra vous chercher en ce riant séjour;
+"Alors, les yeux voilés, discret et sans rien dire,
+"Obéissez et laissez-vous conduire.
+"Raoul, l'oserez-vous?"
+Allons, à mes dépens
+Je vois que l'on veut rire.
+Il en peut coûter cher... eh bien! soit. j'y consens.
+(A Nevers lui donnant le billet.)
+Lisez vous-même!
+(Ils se rassemblent tous en groupe.)
+
+LE COMTE DE NEVERS
+(jetant les yeux sur la lettre et la passant à Tavannes.)
+Ah! grands dieux!
+
+DE TAVANNES
+(de même la passant à de Retz.)
+O surprise!
+
+DE RETZ
+(de même la passant à de Cossé.)
+Son cachet!
+
+DE COSSÉ
+(de même la passant à Thoré.)
+Sa devise!
+
+THORÉ
+(de même la passant à Méru.)
+Est-il vrai?
+
+MÉRU
+C'est sa main:
+
+TUTTI
+(regardant Raoul.)
+Son bonheur est certain.
+
+DE TAVANNES
+(bas aux autres.)
+Oui, c'est bien la sœur de nos rois,
+C'est Marguerite de Valois,
+Qui le distingue et le préfère.
+
+LE COMTE DE NEVERS
+(bas.)
+Mais il ignore son bonheur,
+Et prudemment, sur mon honneur,
+Taisons-nous sur un tel mystère!
+(Passant près de Raoul et lui prenant la main.)
+Vous savez si je suis un ami sûr et tendre!
+
+DE TAVANNES
+(de même.)
+ait vous servir.
+
+DE COSSÉ
+En honneur,
+S'il fallait vous défendre.
+
+DE RETZ
+De nous et de nos bras vous pouvez tout attendre.
+
+LE COMTE DE NEVERS E CORO
+Vous ne l'oublierez pas, vous me l'avez promis!
+
+RAOUL DE NANGIS
+(tout étonné.)
+Eh! mais, quel changement! je n'y puis rien comprendre.
+
+LE COMTE DE NEVERS E DE TAVANNES
+A nous, à votre tour, plus tard vous penserez.
+
+RAOUL DE NANGIS
+Tout ce que vous voudrez!
+
+URBAIN, LE COMTE DE NEVERS, DE TAVANNES, DE COSSÉ, DE RETZ E THORÉ
+Les plaisirs, les honneurs, l'opulence
+De vos vœux combleront l'espérance.
+De l'audace! et toujours la puissance
+Est de droit à qui sait la saisir.
+Ah! pour vous quelle gloire nouvelle!
+Dans ce jour la beauté vous appelle;
+Le bonheur est de vivre pour elle,
+Et pour elle il est beau de mourir!
+
+RAOUL DE NANGIS
+(avec étonnement et à demi-voix.)
+Les plaisirs, les honneurs, l'opulence,
+De mes vœux combleront l'espérance!
+Sur mon sort d'où vient donc leur science?
+En honneur, je n'en puis revenir!
+
+MARCEL
+(à demi-voix.)
+Quoi! pour lui les honneurs, la puissance,
+Combleraient enfin mon espérance:
+De leur ton voyez la différence!
+En honneur, je n'en puis revenir!
+(Des hommes masqués paraissent au fond du théâtre. Un des hommes montre à Raoul un bandeau qu'il tient à la main.)
+
+RAOUL DE NANGIS
+que puis-je? grands Dieux!
+(Marcel veut en vain retenir son maitre, que le jeune page entraîne. La toile tombe.)
+
+# Acte deuxième
+
+(Le théâtre représente le château et les jardins de Chenonceaux, à trois lieues d'Amboise. Le château de Chenonceaux est bâti sur un pont (en perspective). Le fleuve serpente en lignes jusque sur le milieu du théâtre, disparaissant de temps en temps derrière des touffes d'arbres verts. A droite, un large escalier en pierre par lequel on descend du château dans les jardins.)
+
+## Scène première
+(Marguerite, Urbain, demoiselles d'honneur.)
+(Au lever du rideau, Marguerite est entourée de ses femmes; elle vient d'achever sa toilette, et Urbain, son page, à genoux devant elle, tient encore le miroir dans lequel elle vient de se regarder.)
+
+CORO
+Sombre folie,
+Ou pruderie,
+Soyez bannie
+De ce séjour!
+Sous son empire,
+On ne respire
+Que pour sourire
+Au dieu d'Amour!
+
+MARGUERITE DE VALOIS
+(AIR)
+O beau pays de la Touraine!
+Riants jardins, verte fontaine,
+Ruisseau qui murmures à peine,
+Que sur tes bords j'aime à rêver!
+Oui, je veux chaque jour
+Écoutez. écoutez. les échos d'alentour,
+Jusqu'à moi ne puisse arriver
+Ont appris nos refrains d'amour
+Que Luther ou Calvin ensanglantent la terre
+(L'orchestre imite l'écho dont Marguerite répète les sons.)
+De leurs débats religieux!
+Amour! amour!…
+Des ministres du ciel que la morale austère
+Oui, déjà la fauvette
+Nous épouvante au nom des cieux!
+Dans les airs le répète,
+Raison austère,
+Et des tendres ramiers les sons mélodieux
+Humeur sévère,
+Ne règnent guère
+Se perdent en mourant sur les flots amoureux!
+Dans notre cour!
+Sous mon empire
+On ne respire
+Que pour sourire
+Au dieu d'Amour.
+
+CORO
+Sombre folie,
+Ou pruderie,
+Soyez bannie
+De notre cour.
+Sous notre empire,
+On ne respire
+Que pour sourire
+Au dieu d'amour.
+
+URBAIN
+(à part.)
+Ah!… je ne rirai plus.
+
+MARGUERITE DE VALOIS
+S'anime, renaît la nature
+Les oiseaux l'ont redit sous la verdure;
+Le ruisseau le répète avec un doux murmure;
+Les ondes, la terre et les cieux
+Redisent nos chants amoureux!
+
+URBAIN
+(à part, la regardant et soupirant.)
+Que notre reine est belle, hélas! et quel dommage!
+
+MARGUERITE DE VALOIS
+Eh! de quoi te plains-tu?
+
+URBAIN
+D'être rien — qu'un page!
+D'être rien — qu'un page!
+D'être rien — qu'un page!
+D'être rien — qu'un page!
+Page discret, et fidèle, et soumis!
+
+MARGUERITE DE VALOIS
+(souriant et montrant ses demoiselles d'honneur.)
+De ces dames pourtant ce n'est pas là l'avis!
+
+URBAIN
+(vivement.)
+Ah! madame.
+
+MARGUERITE DE VALOIS
+(s'asseyant nonchalamment.)
+Tais-toi! — La journée est brûlante,
+Et du soleil d'août la chaleur accablante.
+(A ses femmes.)
+Sous ce riant feuillage, et dans le sein des eaux
+Dont le Cher embellit les bords de Chenonceaux;
+Nous irons, quand du jour s'amortira l'ardeur,
+D'un bain délicieux savourer la fraîcheur.
+Allez, disposez tout.
+(Les femmes sortent toutes par la gauche, et au haut du grand escalier, à droite, on voit paraître Valentine.)
+(à Urbain.)
+Qui vient là, je vous prie?
+
+URBAIN
+(regardant Marguerite.)
+De vos demoiselles d'honneur
+La plus jeune et la jolie
+C'est Valentine!
+A la cour arrivée à peine,
+Déjà de notre souveraine
+Elle est la favorite!
+
+## Scène II
+(Les précédents, Valentine.)
+
+MARGUERITE DE VALOIS
+Approche sans frayeur,
+Ma fille, allons, courage:
+Dis-moi le résultat de ton hardi voyage.
+
+VALENTINE
+Le comte de Nevers sur l'honneur a promis
+De refuser ma main!
+
+MARGUERITE DE VALOIS
+Alors tout est facile,
+Et je te réponds, moi…
+Sans être bien habile,
+Qu'un autre hymen bientôt…
+
+VALENTINE
+(troublée.)
+O ciel!
+
+MARGUERITE DE VALOIS
+(souriant.)
+Quoi! tu rougis?
+(Valentine baisse les yeux.)
+Ah! tu l'aimes donc bien!… et pourquoi t'en défendre?
+Mérite-t-il du moins un intérêt si tendre?
+
+VALENTINE
+Oui, je l'ai vu gémir,
+Et les pleurs ont toujours le don de m'attendrir.
+Je l'ai vu! je dois croire à ses nobles serments.
+
+MARGUERITE DE VALOIS
+Mon page, toi qui l'as vu,
+Réponds pour elle, qu'en dis-tu?
+
+URBAIN
+Autant que chevalier de France,
+Il a l'air noble et généreux.
+
+MARGUERITE DE VALOIS
+L'un pour l'autre le ciel vous a faits tous les deux.
+
+VALENTINE
+Non, madame, le ciel proscrit cette alliance,
+Nos cultes sont différents.
+
+MARGUERITE DE VALOIS
+Oh! l'amour ne connaît ni les dieux ni les rangs;
+
+URBAIN
+Quoi! l'amour ne connaît ni les dieux ni les rangs?
+
+MARGUERITE DE VALOIS
+Et pour moi catholique un hymen se prépare,
+(C'est un secret)… avec Henri, roi de Navarre,
+Un des chefs protestants,
+
+URBAIN
+(avec douleur.)
+Oh ciel! pour vous, madame, un hymen se prépare!
+
+MARGUERITE DE VALOIS
+(le regardant.)
+Qu'avez-vous donc?
+
+URBAIN
+(soupirant.)
+Moi? rien,
+
+MARGUERITE DE VALOIS
+(avec intérêt.)
+Pauvre Urbain!
+(A Valentine.)
+Et j'entends
+Que votre hymen se fasse en même temps,
+
+VALENTINE
+Oh! c'est impossible. et mon père?
+(timidement.)
+Oui. — Mais Raoul:
+
+MARGUERITE DE VALOIS
+Eh! bien ma chère,
+va venir!
+
+VALENTINE
+(effrayée.)
+O ciel! Jamais
+Je n'oserai…
+
+MARGUERITE DE VALOIS
+(souriant.)
+jamais?
+(Gaîment.)
+Alors c'est moi qui le verrai.
+
+(Pendant ce chœur, toutes les jeunes filles s'occupent de leur toilette de bain. Plusieurs qui sont déjà prêtes paraissent en peignoirs de gaze, et avant de se plonger dans l'eau, dansent, jouent, courent les unes après les autres et forment différents groupes. — Divertissement que la reine contemple en souriant, nonchalamment étendue sur un banc de verdure, — D'autres jeunes filles ont disparu derrière les touffes d'arbres du fond, et on les voit un instant après se baigner dans le Cher, qui forme sur le théâtre différentes sinuosités.)
+
+(CHŒUR ET AIR DE BALLET)
+
+CORO
+Jeunes beautés, sous ce feuillage,
+Qui vous offre un discret ombrage,
+Bravez le jour et la chaleur.
+Voyez ce ruisseau qui murmure,
+Et dans le sein d'une onde pure
+Cherchez le calme et la fraîcheur.
+
+CORO
+(Une dame d'honneur, timidement.)
+sous ces épais ombrages,
+un doux abri contre un soleil brûlant.
+fleuve fortuné qui baigne ces rivages
+offre de ses eaux le rempart transparent.
+
+## Scène III
+(Les précédents; les demoiselles d'honneur qui reviennent.)
+(En ce moment, Urbain paraît au milieu des groupes que forment les jeunes filles.)
+
+MARGUERITE DE VALOIS
+(l'apercevant.)
+Encore! et quelle audace! Urbain!…
+
+URBAIN
+Ce n'est pas moi;
+(Entrant.)
+C'est un beau chevalier que vers vous on amène.
+
+TUTTI
+Un chevalier!
+(Valentine et toutes les jeunes filles effrayées se groupent en désordre auprès de la reine.)
+
+URBAIN
+Mais calmez votre effroi:
+Docile aux ordres de la reine,
+Un voile épais couvre ses yeux.
+Héros mystérieux,
+Qui ne sait pas encore en quel piége on l'entraîne.
+
+MARGUERITE DE VALOIS
+(bas à Valentine.)
+C'est Raoul de Nangis.
+A merveille… c'est lui. tout sourit à mes vœux.
+
+VALENTINE
+Ah! fuyons ses regards!
+
+MARGUERITE DE VALOIS
+(la retenant.)
+Non. reste!… je le veux!
+
+CORO
+Jeunes beautés, sous ce feuillage,
+Qui vous présente un doux ombrage,
+le jour et la chaleur.
+Voyez ce ruisseau qui murmure,
+Et dans le sein d'une onde pure
+Cherchez le calme et la fraîcheur.
+
+MARGUERITE DE VALOIS
+(remerciant les femmes empressées autour d'elle.)
+C'est bien, c'est bien, et de vos soins fidèles.
+(Se retournant et apercevant Urbain qui est pensif et immobile devant elle.)
+Eh! que faites-vous là, maître Urbain?
+
+URBAIN
+J'attendais
+les ordres de madame.
+
+MARGUERITE DE VALOIS
+Et moi qui l'oubliais!…
+Je le confondais presque avec ces demoiselles,
+Sortez, beau page, et sur-le-champ.
+
+URBAIN
+Quel ennui de sortir en un pareil moment!
+(Il sort en tournant plusieurs fois la tête.)
+
+## Scène IV
+(Les précédents; Raoul, que l'on amène avec un bandeau sur les yeux et qui descend du grand escalier à droite.)
+(Toutes les jeunes filles le montrent du doigt, viennent doucement et sur la pointe des pieds le regarder, et s'enfuient; d'autres s'approchent et l'entourent.)
+
+CORO
+Jeunes beautés, sous ce feuillage
+Qui vous offre un discret ombrage,
+le jour et la chaleur,
+
+CORO
+(à demi-voix.)
+voici! du silence!
+En tremblant il s'avance,
+Et peut-être il a peur.
+C'est charmant! quel bonheur!
+Sous ce voile léger
+S'il savait quel danger
+Le menace en ces lieux,
+Il serait trop heureux.
+Mais la foi du serment
+Contre lui nous défend,
+Et gaîment nous soustrait
+A son œil indiscret.
+
+URBAIN
+(pendant ce temps regardant non pas Raoul, mais la reine et le groupe des jeunes filles.)
+Grace à lui, l'on m'oublie, et je puis en ces lieux
+(Montrant les jeunes filles.)
+Contempler les dangers qu'on dérobe à ses yeux.
+
+MARGUERITE DE VALOIS
+(montrant Raoul et faisant signe à tout le monde de s'éloigner.)
+Il faut que je lui parle; allez, et laissez-nous.
+
+CORO
+Oui, partons en silence;
+Son cœur tremble d'avance,
+Et peut-être il a peur.
+C'est charmant! quel bonheur!
+Sous ce voile léger
+S'il savait quel danger
+Le menace en ces lieux,
+Il serait trop heureux!
+Mais la foi du serment
+(Montrant Marguerite.)
+Contre lui la défend,
+Et gaîment la soustrait
+A son œil indiscret.
+
+URBAIN
+(regardant Raoul.)
+Ah! d'un pareil destin qui ne serait jaloux?
+(Tout le monde sort.)
+
+(DUO)
+
+RAOUL DE NANGIS
+Beauté divine, enchanteresse,
+O vous qui régnez en ces lieux,
+Répondez, mortelle ou déesse,
+Suis-je sur terre ou dans les cieux?
+
+MARGUERITE DE VALOIS
+(le regardant.)
+Ah! de l'objet de sa tendresse
+Je conçois le trouble amoureux.
+Il est fort bien; reine ou princesse
+En aucun temps n'eût choisi mieux.
+
+RAOUL DE NANGIS
+Ah! je ne sais, à votre vue,
+Quel charme subjugue mon cœur.
+
+MARGUERITE DE VALOIS
+(à part.)
+Vraiment! — et sans être connue
+Pour une reine c'est flatteur!
+
+RAOUL DE NANGIS
+(s'animant.)
+D'un chevalier fidèle acceptez le servage?
+
+MARGUERITE DE VALOIS
+(souriant.)
+De son obéissance il me faudrait un gage.
+
+RAOUL DE NANGIS
+Ah! je le jure à vos genoux,
+À vos ordres soumis, parlez, je suis à vous;
+Vos vœux, je les remplirai tous.
+
+MARGUERITE DE VALOIS
+(s'arrêtant et le regardant en hésitant un peu.)
+Ah!….
+(à part.)
+Si j'étais coquette,
+Pareille conquête
+Serait bientôt faite;
+Mais, non!… et je doi,
+Alors que sa belle
+Compte sur mon zèle,
+Lui plaire pour elle
+Et non pas pour moi!
+
+## Scène V
+RAOUL DE NANGIS
+(ayant toujours un bandeau sur les yeux.)
+Oui, cette conquête
+Va par sa défaite
+Punir la coquette
+Qui trahit ma foi.
+Une ardeur nouvelle
+M'enflamme pour elle,
+Et mon cœur fidèle
+Vivra sous sa loi.
+
+MARGUERITE DE VALOIS
+Pareille loyauté mérite récompense.
+Nous sommes seuls, beau chevalier,
+Et je veux bien, dans ma clémence,
+De vos serments vous délier.
+Otez ce voile!
+
+RAOUL DE NANGIS
+(arrachant le bandeau et regardant autour de lui.)
+O ciel! où suis-je?
+De mes yeux éblouis n'est-ce pas un prestige?
+(avec chaleur.)
+A vous et ma vie et mon ame!
+A vous mon épée et mon bras!
+Pour son dieu, l'honneur et sa dame,
+Heureux qui brave le trépas!
+
+MARGUERITE DE VALOIS
+J'aime cette ardeur qui l'enflamme;
+C'est bien, c'est tout ce que je veux.
+(A part, le regardant avec un léger soupir.)
+Ah!
+Si j'étais coquette,
+Pareille conquête
+Serait bientôt faite;
+Mais, non!… et je doi,
+Alors que sa belle
+Compte sur mon zèle,
+Lui plaire pour elle,
+Et non pas pour moi!
+
+RAOUL DE NANGIS
+Oui, cette conquête
+Qui trahit ma foi.
+Une ardeur nouvelle
+M'enflamme pour elle,
+Et mon cœur fidèle
+Vivra sous sa loi.
+
+## Scène VI
+(Les précédents; Urbain.)
+
+URBAIN
+Madame!
+
+MARGUERITE DE VALOIS
+(avec impatience.)
+il est dit que ce page
+aujourd'hui toujours me déranger.
+
+URBAIN
+Pardon!
+Les seigneurs du pays, par vos ordres, dit-on,
+en ces lieux, viennent pour rendre hommage
+votre majesté.
+
+RAOUL DE NANGIS
+(étonné et s'éloignant de Marguerite avec effroi et respect.)
+Ciel!
+
+MARGUERITE DE VALOIS
+(se rapprochant de lui, lui dit avec douceur.)
+Mais calmez-vous, car mes seuls vœux
+Sont ici de vous rendre heureux.
+
+RAOUL DE NANGIS
+(étonné.)
+Que dites-vous!
+
+MARGUERITE DE VALOIS
+C'est la vérité!
+(Regardant en riant son air interdit.)
+Eh bien! qu'est devenue une ardeur aussi belle?
+Songez à vos serments.. ce mot de majesté
+Vous a-t-il dispensé déjà d'être fidèle?
+Tels sont mes ordres rigoureux;
+il faut m'obéir.
+
+RAOUL DE NANGIS
+Jamais!
+Je le jure, madame.
+
+MARGUERITE DE VALOIS
+(avec satisfaction.)
+Vous promettez de m'obéir… eh bien!
+Je veux former pour vous un illustre lien.
+De ma mère et du roi les desseins politiques
+Veulent aux protestants unir les catholiques.
+Et je sers leurs efforts en vous donnant ici
+Une riche héritière, aimable, et seule fille;
+Du comte de Saint-Bris, votre ancien ennemi.
+Je l'ai fait pressentir; il consent, et c'est lui
+Qui veut bien, oubliant ses haines de famille,
+Venir à vous.
+
+RAOUL DE NANGIS
+Qui? lui?
+
+MARGUERITE DE VALOIS
+(avec dignité.)
+Songez à votre tour
+Que j'ai votre serment, et l'ordre que je donne.
+
+RAOUL DE NANGIS
+J'obéirai.
+
+MARGUERITE DE VALOIS
+C'est bien. A ce prix à ma cour
+Je vous attache ainsi qu'à ma personne.
+
+RAOUL DE NANGIS
+(baisant sa main qu'elle lui présente.)
+C'est trop de bontés!
+
+URBAIN
+(soupirant.)
+Oui, trop bonne, je le voi,
+Pour tout le monde, hormis pour moi.
+
+## Scène VII
+(Les précédents; seigneurs et dames, le comte de Saint-Bris, le comte de Nevers, quelques seigneurs protestants, Theligny, Damville, de Guerchy, et les demoiselles d'honneur de la reine.)
+
+CORO
+(saluant Marguerite.)
+Honneur à la plus belle!
+Quand elle nous appelle,
+Hâtons-nous d'accourir!
+Sa voix s'est fait entendre:
+Et près d'elle se rendre,
+C'est voler au plaisir.
+
+MARGUERITE DE VALOIS
+(montrant Raoul et s'adressant à tous les seigneurs.)
+Oui, d'un heureux hymen préparé par mes soins
+J'ai désiré, messieurs, que vous fussiez témoins.
+(Pendant la reprise du chœur suivant, elle présente Raoul aux comtes de Saint-Bris et de Nevers; ceux-ci, les yeux fixés sur la reine, lui font bon accueil et lui tendent la main.)
+
+CORO
+(Le chœur répète.)
+Honneur à la plus belle!
+Quand elle nous appelle, etc. etc.
+Hâtons-nous d'accourir!
+Sa voix s'est fait entendre;
+Et près d'elle se rendre,
+C'est voler au plaisir.
+(A la fin du chœur, entre Marcel, qui parle bas à l'oreille de Raoul.)
+
+MARCEL
+Ah! qu'est-ce que j'apprends! vous avez recherché
+La main d'une Madianite?
+
+RAOUL DE NANGIS
+Tais-toi!… Tais-toi!…
+
+MARCEL
+Dans ses jardins le serpent d'Ève habite,
+Et sa maison est celle du péché.
+(Raoul l'interrompt et lui fait signe de se taire.)
+(Un valet en courrier et aux livrées de la cour a remis à Marguerite plusieurs papiers qu'elle lit. — Puis elle s'approche de Saint-Bris et de Nevers, et leur montrant un ordre qu'elle leur donne.)
+
+MARGUERITE DE VALOIS
+(à Saint-Bris et de Nevers.)
+Mon frère Charles Neuf, qui connaît votre zèle,
+Tous les deux à Paris dès ce soir vous rappelle
+Pour un vaste projet que j'ignore.
+
+LE COMTE DE NEVERS E LE COMTE DE SAINT-BRIS
+A sa loi
+Nous nous soumettons.
+
+MARGUERITE DE VALOIS
+Oui! mais d'abord à la mienne
+Il vous faut obéir, et je veux devant moi
+Que, grâce à cet hymen, abjurant toute haine,
+Vous prononciez tous trois, Comme au pied des autels,
+D'une éternelle paix les serments solennels.
+
+LE COMTE DE SAINT-BRIS, LE COMTE DE NEVERS E RAOUL DE NANGIS
+(étendant la main.)
+Par l'honneur, par le nom que portaient mes ancêtres,
+Par le roi, par ce fer à mon bras confié,
+Par le Dieu qui connaît, et qui punit les traîtres,
+Devant vous nous jurons éternelle amitié.
+
+MARGUERITE DE VALOIS
+(gaiement à Raoul.)
+Et maintenant à votre vue
+Je dois offrir
+Votre charmante prétendue,
+Qui rendra vos serments faciles à tenir.
+(Elle fait signe à quelques demoiselles d'honneur qui sortent.)
+
+## Scène VIII
+(Les précédents; Valentine, couverte d'un voile blanc et amenée par plusieurs demoiselles d'honneur.)
+
+MARGUERITE DE VALOIS
+Votre compagne, la voilà;
+Et des mains de son père, ici, recevez-la.
+(Saint-Bris a pris la main de Valentine, et l'amène à Raoul, qui la regarde.)
+
+RAOUL DE NANGIS
+Ah, grands dieux! qu'ai-je vu?
+
+MARGUERITE DE VALOIS
+Qu'avez-vous?
+
+RAOUL DE NANGIS
+Quoi! c'est elle
+Que m'offraient en ce jour…
+Et l'hymen et l'amour.
+Quoi! c'est là, dites-vous, ma compagne fidèle!
+Trahison! perfidie!
+
+TUTTI
+Ah, grands dieux! quel transport!
+
+RAOUL DE NANGIS
+Moi, son époux?… jamais!
+
+TUTTI
+O ciel!
+
+RAOUL DE NANGIS
+Plutôt la mort!
+Par égard je veux me taire encor;
+Mais cet hymen… jamais!
+
+MARGUERITE DE VALOIS
+(avec colère.)
+Raoul!
+
+RAOUL DE NANGIS
+Disposez de mon sort;
+Mais je l'ai dit: jamais!… jamais! plutôt la mort.
+
+LE COMTE DE SAINT-BRIS E LE COMTE DE NEVERS
+Ah! je tremble et frémis et de honte et de rage;
+C'est à moi d'immoler l'ennemi qui m'outrage;
+C'est son sang qu'il me faut en ma juste fureur,
+Pour punir son affront et venger mon honneur.
+
+VALENTINE
+Et comment ai-je donc mérité cet outrage?
+Dans mon cœur éperdu s'est glacé mon courage;
+Il faut perdre à la fois son amour et l'honneur,
+Et pour moi désormais plus d'espoir, de bonheur!
+
+RAOUL DE NANGIS
+Trahison! perfidie! à ce point l'on m'outrage!
+Je repousse à jamais un honteux mariage.
+d'hymen, je l'ai dit, et fidèle à l'honneur,
+Je me ris désormais de leur vaine fureur.
+
+MARGUERITE DE VALOIS
+O transport! ô démence! et d'où vient cet outrage:
+A briser de tels nœuds quel délire l'engage?
+Et d'un autre penchant le pouvoir séducteur
+Viendrait-il tout coup s'emparer de son cœur?
+
+MARCEL
+Oui, mon cœur applaudit à son noble courage:
+Il repousse à jamais un fatal mariage.
+A son culte fidèle, et fidèle à l'honneur,
+Il me ris maintenant de leur vaine fureur.
+
+CORO
+(Chœur général.)
+O transport! ô délire! et d'où vient cet outrage?
+Et pourquoi rompre ainsi le serment qui l'engage?
+
+LE COMTE DE SAINT-BRIS E LE COMTE DE NEVERS
+C'en est trop; je frémis de colère et de rage. etc.
+
+VALENTINE
+Et comment ai-je donc mérité cet outrage? etc.
+
+RAOUL DE NANGIS
+Trahison, perfide! à ce point l'on m'outrage! etc.
+
+MARGUERITE DE VALOIS
+O transport! ô démence! et d'où vient cet outrage etc.
+
+MARCEL
+Oui, mon cœur applaudit son noble courage! etc.
+
+CORO
+O transport! ô délire! et d'où vient cet outrage etc.
+
+LE COMTE DE NEVERS E LE COMTE DE SAINT-BRIS
+(à Raoul qui s'apprête à les suivre.)
+Sortons! sortons! qu'il tombe sous nos coups!
+
+LE COMTE DE NEVERS
+D'un tel honneur mon cœur est plus jaloux.
+Cet affront veut du sang.
+(Montrant Saint-Bris.)
+Et sa juste fureur
+Doit punir un perfide et venger son honneur.
+
+MARGUERITE DE VALOIS
+Arrêtez! devant moi! quelle insulte nouvelle!
+(Faisant signe à un des officiers de désarmer Raoul.)
+Vous, Raoul, votre épée.
+(A Saint-Bris et Nevers.)
+Et vous, oubliez-vous
+Qu'à l'instant près de lui votre roi vous rappelle?
+
+RAOUL DE NANGIS
+Je les suivrai.
+
+MARGUERITE DE VALOIS
+Non pas! près de moi, dans ces lieux
+Vous resterez!
+(à Raoul.)
+Un semblable refus.
+
+RAOUL DE NANGIS
+N'est que trop légitime.
+
+MARGUERITE DE VALOIS
+Dites-m'en la raison.
+
+RAOUL DE NANGIS
+Je ne le puis sans crime.
+
+VALENTINE
+Qu'ai-je fait?
+
+LE COMTE DE SAINT-BRIS
+Le lâche est trop heureux
+(Montrant la reine.)
+Que cette main royale ait un tel privilège!
+
+RAOUL DE NANGIS
+En désarmant mon bras, c'est vous qu'elle protège,
+Et peut-être trop tôt je serai près de vous.
+
+MARGUERITE DE VALOIS
+Téméraires! tous deux redoutez mon courroux.
+
+LE COMTE DE SAINT-BRIS
+C'est en vain qu'on prétend enchaîner mon courage,
+Je saurai retrouver l'ennemi qui m'outrage.
+(Prenant la main de Valentine.)
+Viens, partons, c'est à moi dans Ma juste fureur
+A punir son offense, à venger notre honneur!
+Rien ne pourra le soustraire à nos coups!
+
+RAOUL DE NANGIS
+Vainement l'on prétend retenir mon courage;
+Je saurai retrouver l'ennemi qui m'outrage.
+plus tard je saurai par ma seule valeur
+Repousser son offense et venger Mon honneur.
+
+VALENTINE
+Dieu puissant! ai-je donc mérité, etc.
+
+MARGUERITE DE VALOIS
+O transport! ô délire! et d'où vient, etc.
+
+MARCEL
+Oui, mon cœur applaudit à son noble courage, etc.
+
+CORO
+(Chœur général.)
+O transport! ô délire! et d'où vient cet outrage? etc.
+Partons, partons, éloignons-nous
+(Saint-Bris et de Nevers entraînent Valentine à moitié évanouie et sortent en défiant Raoul, qui veut les suivre, et que retiennent les soldats de la reine. Tout le monde se sépare dans le plus grand désordre. La toile tombe.)
+
+# Acte troisième
+(Le théâtre représente les Prés-aux-Clercs qui s'étendent jusqu'aux bords de la Seine. — Au fond et de l'autre côté de la rivière les principaux édifices de Paris. — A gauche du spectateur, sur le premier plan, un cabaret où sont assis des étudiants et des jeunes filles. — A droite, un cabaret devant lequel des soldats huguenots boivent ou jouent aux dés. — Sur le second plan à gauche l'entrée d'une chapelle. — Au milieu un arbre immense qui ombrage la prairie. — Au lever du rideau, des clercs de la Basoche et des grisettes sont assis sur des chaises et causent entre eux. — D'autres se promènent ou forment différents groupes. — Ouvriers, marchands, musiciens ambulants, marionnettes, moines, bourgeois et bourgeoises. — Il est six heures du soir au mois d'août.)
+
+## Scène première
+(CHŒUR GÉNÉRAL)
+
+CORO
+C'est le jour du dimanche,
+C'est le jour du repos;
+Dans une gaité franche
+Oublions nos travaux.
+Sur les bords de la Seine
+Et dans ces prés fleuris
+Le plaisir nous amène,
+Habitants de Paris.
+
+(CHANSON HUGUENOTE)
+
+BOIS-ROSÉ
+(à gauche avec ses soldats.)
+Prenant son sabre de batailles,
+Qui renverse forts et murailles,
+Il a dit: Soldats de la foi,
+Suivez-moi!
+Je suis votre vieux capitaine,
+A la victoire je vous mène,
+Ou je vous mène en paradis!
+Mes amis!
+
+CORO
+(Les soldats huguenots.)
+Vive la guerre;
+Buvons, ami,
+A notre père,
+À Coligny
+
+CORO
+(Plusieurs clercs, à de jeunes ouvrières.)
+Qu'aujourd'hui l'amour nous rapproche,
+Venez danser, belle aux doux yeux.
+
+CORO
+(Les jeunes filles.)
+Oh!! non, les clercs de la basoche
+Sont, nous dit-on, trop dangereux.
+
+CORO
+(Chœur général.)
+C'est le jour du dimanche,
+C'est le jour du repos;
+Dans une gaité franche
+Oublions nos travaux.
+Sur les bords de la Seine
+Et dans ces prés fleuris
+Le plaisir nous amène,
+Habitants de Paris.
+
+CORO
+(Les soldats huguenots.)
+Vive la guerre,
+Buvons, ami,
+A notre père,
+A Coligny.
+
+BOIS-ROSÉ
+(2e COUPLET)
+En avant, braves calvinistes!
+A nous les filles des papistes,
+A nous richesses et butin
+Et bon vin.
+Ici tout appartient au brave;
+Et ces vins qu'ils gardaient en cave
+Pour l'autel et pour ses banquets,
+Buvons-les.
+
+CORO
+(Les soldats huguenots.)
+Vive la guerre!
+Buvons, ami,
+A notre père,
+A Coligny.
+
+CORO
+(Chœur de jeunes filles.)
+Vierge Marie,
+Soyez bénie;
+Votre voix prie
+Pour les pécheurs.
+Reine de grace.
+Par vous s'efface
+Jusqu'à la trace
+De nos douleurs.
+Vierge Marie,
+Soyez bénie.
+(Elles entrent dans la chapelle.)
+
+BOIS-ROSÉ E CORO
+(Les huguenots.)
+En avant, braves calvinistes,
+A nous les filles des papistes,
+A nous richesses et bon vin
+Et butin.
+Ici tout appartient au brave
+(Dans ce moment paraît un cortége de mariage: Saint-Bris et le comte de Nevers donnent la main à Valentine, qui, couverte d'un voile et suivie de jeunes filles, de dames et de seigneurs de la cour et des gens de sa maison, se dirige vers la chapelle à gauche.)
+Et ces vins qu'ils gardaient en cave,
+Pour l'autel et pour ses banquets,
+Buvons-les!
+Vive la guerre,
+Buvons, ami,
+A notre père
+A Coligny.
+
+(Chœur de catholiques qui s'agenouillent pendant que le cortége entre dans la chapelle.)
+
+CORO
+(Chœur de jeunes filles.)
+Soyez bénie,
+Votre voix prie
+Pour les pécheurs.
+Reine de grâce,
+Par vous s'efface
+Jusqu'à la trace
+De nos douleurs!
+
+CORO
+(Chœur du peuple, regardant les huguenots avec indignation.)
+Ah! les profanes, les impies!
+Dont les âmes sont endurcies,
+Profanes! impies!
+Qu'on devrait brûler en plein air,
+En attendant les feux d'enfer.
+
+(Marcel entre par la gauche, tenant une lettre à la main.)
+(L'indignation des gens du peuple s'est augmentée. Ils regardent en les menaçant les soldats calvinistes qui boivent et qui rient de leur colère. En ce moment une ritournelle joyeuse se fait entendre; on voit paraître des bohémiens autour desquels chacun s'empresse. Plusieurs Bohémiens portent des instruments de musique, et sur leurs premiers accords, les clercs de la basoche invitent les jeunes filles et dansent avec elles, tandis que d'autres bohémiens chantent.)
+
+MARCEL
+(cherchant Saint-Bris au milieu du cortège.)
+Le seigneur de Saint-Bris?.…
+
+CORO
+(Les gens du peuple, à Marcel, qui a son chapeau sur la tête.)
+Devant ce pieux cortége:
+Incline ton front.
+
+MARCEL
+Pourquoi donc?
+
+CORO
+(Les gens du peuple.)
+Il le faut bien.
+
+MARCEL
+Et pourquoi le ferais-je?
+(Montrant le cortége.)
+Dieu n'est pas là, je pense.
+
+CORO
+(Tous les gens du peuple.)
+Impie!
+
+BOIS-ROSÉ E CORO
+(Les huguenots, se levant.)
+Il a raison.
+
+MARCEL
+(avec effroi.)
+Quel mot viens-je d'entendre?
+
+(1er COUPLET)
+
+CORO
+(Les bohémiens.)
+Vous qui voulez savoir d'avance
+Si le destin vous sourira,
+Payez, payez, et ma science
+A juste prix vous le dira.
+De la Bohême
+Enfants joyeux,
+Le ciel lui-même
+S'ouvre à nos yeux!
+Beautés coquettes,
+Seigneurs galants,
+Jeunes fillettes,
+Jeunes amants...
+Vous qui voulez savoir d'avance
+Si le destin vous sourira,
+Payez, payez, et ma science
+A juste prix vous le dira.
+Honneurs, richesse
+Et beaux bijoux,
+Fraicheur, jeunesse,
+En voulez-vous?
+Vous, grandes dames
+De ce pays,
+Gentilles femmes
+Et vieux maris...
+Vous qui voulez savoir d'avance
+Si le destin vous sourira,
+Payez, payez, et ma science
+A juste prix vous le dira.
+(Ballet. Danse des bohémiens, des clercs et des grisettes. A la fin du ballet, Saint-Bris, de Nevers et Maurevert sortent de la chapelle qui est à gauche.)
+
+## Scène II
+LE COMTE DE NEVERS
+(à Saint-Bris.)
+Pour remplir un vœu solennel
+Jusqu'à ce soir au pied du saint autel
+Valentine demande à rester en prière!
+J'obéis! et suivi de mes nombreux amis,
+Je reviendrai chercher l'épouse qui m'est chère,
+Pour la conduire en pompe à mon logis!
+(Il sort.)
+
+LE COMTE DE SAINT-BRIS
+(le regardant sortir.)
+Par cet illustre et noble mariage
+Du refus de Raoul je puis braver l'outrage,
+Mais non pas l'oublier… et s'il s'offre à mes coups.
+
+MARCEL
+(apercevant Saint-Bris et s'approchant de lui.)
+Mon maitre m'a remis ce message pour vous!
+
+LE COMTE DE SAINT-BRIS
+(avec joie.)
+Raoul!.… il revient donc enfin!
+
+MARCEL
+Avec la reine.
+Tous les trois nous venons de quitter la Touraine!
+Tous entrons dans Paris!
+
+LE COMTE DE SAINT-BRIS
+(lisant le billet.)
+Et j'en rends grâce au ciel.
+(A Maurevert.)
+Il m'ose défier et m'envoie un cartel.
+
+MAUREVERT
+(part avec joie.)
+Vraiment!
+
+LE COMTE DE SAINT-BRIS
+(à Maurevert, lui montrant le billet.)
+Aujourd'hui même, et dans les Prés-aux-Clercs,
+Quand les ombres du soir rendent ces lieux déserts,
+Il viendra!
+
+MAUREVERT
+C'est ici tantôt qu'il doit se rendre;
+Un Dieu vengeur l'amène!… il n'en sortira pas!
+
+LE COMTE DE SAINT-BRIS
+(à Marcel qui s'éloigne.)
+Nous l'attendrons!
+(Bas à Maurevert.)
+Cachons ce cartel à mon gendre.
+Un jour d'hymen il ne doit pas
+Courir la chance des combats.
+
+MAUREVERT
+(à voix basse.)
+Ni vous non plus! pour frapper un impie
+Il est d'autres moyens que le ciel sanctifie.
+
+LE COMTE DE SAINT-BRIS
+Que dis-tu?
+
+MAUREVERT
+Dieu le veut.
+(Lui montrant la chapelle.)
+Venez, et devant lui
+Vous saurez
+Le projet que l'on forme aujourd'hui.
+(Maurevert et Saint-Bris rentrent dans la chapelle à gauche. Le soir arrive. — On entend une cloche et la voix des archers et des sergents du guet.)
+
+CORO
+(Plusieurs archers.)
+Rentrez, habitants de Paris,
+Tenez-vous clos dans vos logis;
+Que tout bruit meure,
+Quittez ce lieu,
+Car voici l'heure
+Du couvre-feu
+
+TUTTI
+Rentrons, habitants de Paris,
+Tenons-nous clos en nos logis, etc.
+
+BOIS-ROSÉ
+(aux soldats protestants et à leurs femmes, montrant le cabaret à droite.)
+Toute la nuit, mes chers amis
+Buvons gaiment dans ce logis.
+Et vous, beautés à l'œil si doux.
+Venez souper, rire avec nous.
+
+CORO
+(Un étudiant.)
+Et vous, enfants, roses d'amour,
+Venez danser jusqu'au grand jour;
+Mais par ici passons plutôt,
+On sent par-là le huguenot.
+
+CORO
+(Chœur général.)
+Que dans ce lieu
+Nul ne demeure,
+Car voici l'heure
+Du couvre-feu.
+(Toute la foule s'écoule. Bois-Rosé et les huguenots sont entrés dans le cabaret, dont les portes se referment. Les archers ont chassé devant eux tous les promeneurs. La nuit est sombre, et il n'y a plus personne sur le Pré-aux-Clercs.)
+
+LE COMTE DE SAINT-BRIS E MAUREVERT
+(sortant mystérieusement de la chapelle.)
+C'est dit! et vous m'avez compris!
+Dans une heure, en ce lieu!
+Comptez sur nos amis!
+(Ils sortent.)
+
+## Scène III
+VALENTINE
+(seule, paraissant à la porte de la chapelle.)
+Derrière ce pilier, cachée à tous les yeux,
+Que viens-je, hélas! d'entendre. et de quel piége affreux
+Ses jours sont menacés. Ah! je dois l'y soustraire,
+Non pas pour lui, mon Dieu! mais pour l'honneur d'un père.
+Et comment prévenir Raoul?
+L'ingrat d'une offense mortelle
+A blessé mon cœur fidèle,
+Et malgré moi, son image cruelle,
+Règne encore dans ce cœur objet de ses mépris.
+(Elle s'éloigne vivement.)
+
+MARCEL
+(entrant par la gauche.)
+Je courais avertir mon maître et le défendre,
+Insensé j'oubliais!… il n'est plus au logis!
+En sortant. dans ces lieux il m'a dit de l'attendre!
+Je l'attendrai!
+Je serai du combat, et s'il meurt, je mourrai.
+Où le joindre et comment lui donner cet avis?
+Oui, j'ai
+Cherchons-le?.… qu'ai-je dit?.. si pendant mon absence,
+Juste ciel! Contre lui, d'assassins une troupe s'élance,
+Par le fer meurtrier assailli… sans défense.
+En appelant Marcel à son aide. il mourra!
+Restons… restons plutôt? mais seul. que peut mon zèle?
+Mourir à ses côtés, en serviteur fidèle.
+Dieu puissant, vois mes pleurs et ma crainte mortelle,
+À cette heure
+Prends pitié d'un vieillard qui toujours t'adora!
+
+VALENTINE
+La voix du bon Marcel.
+(Appelant à demi-voix.)
+Marcel!
+
+MARCEL
+On vient; c'est lui peut-être.
+Est-ce vous, mon bon maitre?
+Qui va là?
+Qui prononce mon nom?.… Qui va là?
+
+VALENTINE
+Viens ici.
+
+MARCEL
+Halte-là!
+Le mot d'ordre! ou qu'on meure!
+
+VALENTINE
+Ah! Raoul!
+
+MARCEL
+Bien cela!
+Avancez! — Une femme!
+Et voilée!.… ah! Seigneur!
+Il y va de mon ame!
+
+VALENTINE
+As-tu peur?
+
+MARCEL
+Moi, Marcel!.… moi, peur!.…
+
+VALENTINE
+Écoute-moi!.. Raoul en ces lieux va se rendre.
+Pour un duel.
+
+MARCEL
+C'est vrai.
+
+VALENTINE
+Pour venger son honneur.
+
+MARCEL
+C'est vrai. contre un damné.
+Dieu saura le défendre.
+
+VALENTINE
+Qu'il ne vienne au combat que bien accompagné.
+
+MARCEL
+O ciel! de quels périls est-il environné?
+
+VALENTINE
+Achève!
+Je ne puis, mais tu dois me comprendre;
+Qu'il ne vienne au combat que bien accompagné.
+(l'apercevant et courant à lui.)
+Tu m'as compris?
+
+MARCEL
+Un mot: — cet avis, qui le donne?
+
+VALENTINE
+Fais-en bien ton profit.
+Adieu, cela suffit.
+
+MARCEL
+Trahison! Quelle es-tu? parle, je te l'ordonne.
+
+VALENTINE
+Je ne le puis!
+
+MARCEL
+Je m'attache à tes pas!
+D'où vient un tel avis?
+
+VALENTINE
+Tu ne le sauras pas!
+
+MARCEL
+Qui donc es-tu? réponds! ou par le ciel lui-même.
+
+VALENTINE
+(tremblante, à demi-voix.)
+Qui s'expose pour lui, qui veille sur ses jours,
+Et qui doit désormais l'oublier pour toujours.
+
+MARCEL
+(attendri.)
+Vraiment?
+
+VALENTINE
+Tu ne peux éprouver ni comprendre
+Ces tourments, ces combats, que nul mot ne sait
+Où tour à tour triomphe ou l'amour ou l'honneur!
+Pour sauver du trépas une tête si chère,
+Malgré moi je trahis et l'honneur et mon père!
+(Montrant l'église.)
+Mais je viens de tout dire à Dieu même, et j'espère
+Mon pardon de ce Dieu, qui doit lire en mon cœur.
+
+MARCEL
+(la regardant avec attendrissement.)
+Ne te repens point, noble fille,
+D'un dévouement où l'honneur brille;
+Ne pleure pas; Marcel, ma fille,
+Te bénit du fond du cœur.
+Oui, pour toi, que je revère,
+Je prierai ma vie entière,
+Et d'un vieillard la prière
+A toujours porté bonheur.
+(Il veut encore interroger Valentine qui s'échappe et se réfugie dans l'église.)
+
+## Scène IV
+MARCEL
+(seul un instant.)
+Un danger!.… sans vouloir dire lequel. alerte,
+Et veillons pour sauver Benjamin de sa perte.
+(Voyant venir Raoul et ses témoins.)
+C'est lui! ciel! et Judas!
+
+LE COMTE DE SAINT-BRIS
+(à Raoul.)
+En même temps que nous
+Se trouver au combat. c'est bien!
+
+RAOUL DE NANGIS
+(avec fierté.)
+Quoi! doutiez-vous
+De mon exactitude?
+
+MARCEL
+(à part, regardant Saint-Bris.)
+Et comment de ce traitre
+Déjouer les desseins?
+
+RAOUL DE NANGIS
+(l'apercevant et lui tendant la main.)
+C'est Marcel!
+
+MARCEL
+Oui, mon maître.
+(A demi-voix.)
+En d'autres lieux, en d'autres temps
+Remettez ce combat!
+
+RAOUL DE NANGIS
+(étonné.)
+Est-ce toi que j'entends?
+
+MARCEL
+Un est apparu m'annonçant la tempête,
+Un piége est sous vos pas.
+
+RAOUL DE NANGIS
+(A part.)
+Allons: Perds-tu la tête?
+(Se tournant vers les témoins.)
+De ce loyal combat, dont vous êtes témoins,
+Réglez les lois, messieurs, je m'en fie à vos soins.
+
+RAOUL DE NANGIS
+En mon bon droit j'ai confiance;
+Pour me venger de son offense
+Que le fer seul juge entre nous.
+Je veux raison de son outrage,
+Et bonne épée et bon courage,
+Chacun pour soi, le ciel pour tous!
+
+MARCEL
+Ah! quel chagrin pour ma vieillesse!
+Pleure, Marcel, Dieu nous délaisse!
+Pauvre Raoul, ah! j'en frémis
+Pitié, mon Dieu! sauvez mon fils!
+(Raoul et Saint-Bris restent à l'écart, l'un à droite et l'autre à gauche du théâtre. Les quatre témoins s'avancent au milieu et disent à voix basse.)
+
+CORO
+(Les quatre témoins.)
+Quoi qu'il advienne ou qu'il arrive,
+Marchant l'un sur l'autre à la fois,
+A nombre égal, trois contre trois,
+Jusqu'à ce que la mort s'ensuive,
+Nous nous battrons.
+C'est convenu.
+C'est entendu.
+(toujours à demi-voix.)
+Que nul autre que nous ne puisse
+Au combat ici prendre part.
+
+LE COMTE DE SAINT-BRIS E RAOUL DE NANGIS
+(répétant.)
+Que nul autre que nous ne puisse
+Au combat ici prendre part.
+
+CORO
+(Les quatre témoins.)
+Des combattants les seules armes
+Seront l'épée et le poignard.
+
+TUTTI
+(répétant.)
+Des combattants les seules armes
+Seront l'épée et le poignard.
+
+CORO
+(Les quatre témoins.)
+A qui tombera sous le glaive,
+Ni quartier, ni merci, ni trève.
+
+TUTTI
+(répétant.)
+À qui tombera sous le glaive,
+Ni quartier, ni merci, ni trève.
+C'est convenu,
+C'est entendu.
+
+(ENSEMBLE)
+
+RAOUL DE NANGIS
+En mon bon droit j'ai confiance;
+Pour me venger de son offense,
+Que le fer seul juge entre nous.
+Je veux raison de son outrage,
+Et bonne épée et bon courage,
+Chacun pour soi, le ciel pour tous.
+(Pendant cet ensemble on a distribué des armes aux champions.)
+
+CORO
+(Les quatre témoins.)
+Mesurons maintenant et le champ et les armes!
+(Deux témoins mesurent les épées et les deux autres mesurent une distance de sept ou huit pas.)
+
+MARCEL
+(qui est à gauche du théâtre et près de Raoul.)
+Je sens à chaque instant redoubler mes alarmes!
+Entendez-vous ces pas? — On s'avance vers nous!
+Mon maître, regardez!
+
+RAOUL DE NANGIS
+(qui essaie son épée et son poignard.)
+Eh! laisse-moi!
+
+MARCEL
+(regardant vers le fond et voyant Maurevert et quelques hommes armés.)
+Dans l'ombre,
+Je ne puis distinguer leur force ni leur nombre!
+(Tirant son épée et s'avançant vers eux.)
+Vous qui marchez de nuit, ici que voulez-vous?
+
+MAUREVERT
+(et deux hommes armés descendent à droite du théâtre et du côté de Saint-Bris.)
+Que t'importe?
+(Marcel est descendu à gauche et se tient près de son maître, l'épée à la main.)
+(le regardant et désignant Marcel et les trois combattants.)
+Que vois-je? ô ciel! et quelle perfidie!
+Des huguenots dont la fureur impie
+Ose à nombre inégal attaquer dans ce lieu
+Un des nôtres!
+(Criant à voix haute.)
+A moi, défenseurs du vrai Dieu!
+(Une douzaine d'hommes armés de bâtons et d'épieux et qui étaient en embuscade derrière le gros chêne, s'élancent et entourent Raoul et ses deux témoins. Marcel se serre contre son maître, et les quatre huguenots, adossés l'un à l'autre, cherchent à faire face aux ennemis qui les pressent de tous côtés. Au moment où ils vont succomber sous le nombre, on entend dans le cabaret à droite les soldats protestants qui chantent en chœur leur chanson de la première scène.)
+
+CORO
+(Les soldats protestants.)
+Plan, rataplan, vive la guerre!
+Buvons, ami
+A notre père,
+A Coligny!
+
+MARCEL
+(criant d'une voix forte.)
+Coligny! Coligny! défenseurs de la foi!
+Accourez à mes cris, venez, défendez-moi,
+Tout Israël est en émoi!.…
+(A ces cris les portes du cabaret s'ouvrent; Maurevert et ses affidés s'enfuient effrayés derrière Saint-Bris et ses compagnons. Les soldats huguenots paraissent et entourent Marcel, qui entonne en actions de grâces le coral de Luther.)
+(Au même instant et du cabaret à gauche sortent des clercs de la Sorbonne et de la Basoche, qui accourent au bruit.)
+
+MAUREVERT
+(les apercevant.)
+Braves étudiants... à nous!
+Trahison!.… accourez.
+
+CORO
+(Les étudiants.)
+Oui, oui, nous voici tous.
+(Les étudiants se rangent du côté des catholiques, et menacent les soldats huguenots. Ils vont en venir aux mains, lorsque les femmes ou maîtresses des huguenots et des étudiants sortent aussi des cabarets de droite et de gauche, se jettent entre les combattants puis commencent entre elles à s'injurier.)
+
+CORO
+(Hommes catholiques.)
+Nous voilà! félons, arrière!
+Tournez bride, cavaliers!
+Marmoteurs de prière,
+Régiment de sorciers!
+Au feu le calviniste!
+Les païens au fagot!
+Mort, mort à qui résiste!
+Dieu le veut, il le faut!
+
+CORO
+(Femmes catholiques.)
+Croyez-vous que l'on nous berne?
+Vite arrière de céans!
+Souper à la caserne
+Avec des mécréants!
+Cachez-vous, éhontées,
+Bijoux de huguenot;
+Nos têtes sont montées:
+Gare à vous! plus un mot!
+
+CORO
+(Hommes protestants.)
+Nous voilà! félons, arrière!
+A vos classes, écoliers!
+Rengainez la rapière,
+Soldats de bénitiers.
+Au diable tout papiste!
+Au diable tout bigot,
+Mort, mort à qui résiste
+Dieu le veut, il le faut!
+
+CORO
+(Femmes protestantes.)
+Croyez-vous que l'on nous berne?
+Vite arrière de céans!
+Danser à la taverne
+Avec des étudiants!
+Taisez-vous effrontées,
+Mignonnes de cagot;
+Nos têtes sont montées:
+Gare à vous! plus un mot!
+(Les deux troupes furieuses ont tiré leurs épées; elles s'élancent l'une sur l'autre. Les femmes effrayées s'enfuient à droite et à gauche, tombent à genoux et prient le Ciel. — D'autres femmes, plus intrépides, se jettent avec leurs enfants au milieu des lances et des épées, et cherchent à arrêter les combattants qui craignent de les fouler aux pieds. — Saint-Bris et Raoul ont croisé le fer, et Marcel, qui a saisi la hache que tenait un garçon du cabaret, est venu se placer à côté de son maître et le couvre de son corps.)
+(En ce moment paraissent à gauche des gardes et des pages aux livrées royales; plusieurs portent des flambeaux et éclairent la reine Marguerite, qui rentre à cheval dans son palais. A l'aspect de la reine, les combattants s'arrêtent par respect et reculent devant elle.)
+
+## Scène V
+MARGUERITE DE VALOIS
+O ciel!
+Quoi! même dans Paris, sous les yeux de mon frère,
+Des deux partis il faut redouter les excès!
+Et je ne puis le soir rentrer dans mon palais
+Sans trouver sous mes pas la discorde et la guerre!
+Qui doit-on accuser?
+
+LE COMTE DE SAINT-BRIS
+(à la reine, montrant Raoul et les siens.)
+Ceux dont la trahison
+Nous force à demander justice.
+
+RAOUL DE NANGIS
+(à la reine, montrant Saint-Bris.)
+La faute en est à lui, qui sans droit, sans raison,
+Du plus lâche attentat s'est rendu le complice.
+
+MARGUERITE DE VALOIS
+Que dois-je croire? ô ciel! et d'un pareil soupçon
+Quelles preuves?…
+
+MARCEL
+(s'avançant.)
+Je peux vous les faire connaître.
+(Montrant Saint-Bris et les siens.)
+Ce sont eux qui voulaient assassiner mon maître.
+
+LE COMTE DE SAINT-BRIS
+Qui te l'a dit?
+
+MARGUERITE DE VALOIS
+Et de qui le sais-tu?
+
+MARCEL
+D'une femme, d'un ange en ces lieux descendu
+Pour déjouer leur perfidie,
+Pour défendre Raoul et veiller sur sa vie!
+
+LE COMTE DE SAINT-BRIS
+(montrant Marcel.)
+Ce vieillard a menti.
+(D'un air railleur.)
+Où donc est cette femme? en quels lieux?
+
+MARCEL
+(se retournant et apercevant Valentine sur les marches de la chapelle.)
+La voici!
+
+## Scène VI
+(Les précédents; Valentine, couverte d'un voile.)
+
+(ENSEMBLE)
+
+TUTTI
+(la regardant.)
+O surprise nouvelle!
+(Valentine effrayée à la vue de tant de monde, descend les marches de la chapelle et veut se perdre dans la foule. Saint-Bris l'arrête par la main.)
+
+LE COMTE DE SAINT-BRIS
+C'est elle qui m'accuse et dont l'œil a, dit-on,
+Pour protéger Raoul, surpris ma trahison!
+Je connaîtrai les traits de ce témoin fidèle.
+(Valentine veut lui échapper; il la retient, lui arrache son voile.)
+Ma fille!
+
+TUTTI
+O ciel!
+
+RAOUL DE NANGIS
+(regardant Valentine.)
+Eh quoi! pour me sauver la vie
+Elle aurait de son père affronté le courroux!
+Sans m'aimer!
+
+MARGUERITE DE VALOIS
+Elle n'aimait que vous.
+
+VALENTINE
+(voulant empêcher la reine de parler.)
+!… au nom du ciel!
+
+LE COMTE DE SAINT-BRIS
+Venez près d'un époux dont l'amour vous réclame
+
+RAOUL DE NANGIS
+(vivement.)
+Et cette perfidie
+Dont je fus le témoin, chez Nevers, sous mes yeux?
+
+LE COMTE DE SAINT-BRIS
+Comte, voici la nuit, emmène en ton logis
+Valentine ma fille.., et ta nouvelle épouse,
+Elle est à toi!
+
+MARGUERITE DE VALOIS
+(bas à Raoul.)
+Elle y venait pour rompre un hymen odieux.
+Calmez votre fureur jalouse,
+Pour son honneur, Raoul.
+
+RAOUL DE NANGIS
+Et j'ai pu l'outrager!
+(A Valentine.)
+De rage je frémis!
+pour un coupable
+Que l'amour égarait, que le remords accable
+(A Saint-Bris.)
+Rendez-moi tous les biens que mon cœur repoussait;
+Rendez-la-moi!—je l'aime! —et j'attends mon arrêt!
+
+LE COMTE DE SAINT-BRIS
+(avec joie et retenant Valentine qui veut parler.)
+Tu l'aimais donc?
+
+RAOUL DE NANGIS
+Toujours! et de vous seul j'implore
+Sa main et mon pardon.
+
+LE COMTE DE SAINT-BRIS
+(de même.)
+Et tu l'aimes encore?
+
+RAOUL DE NANGIS
+Sans elle tous mes jours sont voués au malheur.
+
+LE COMTE DE SAINT-BRIS
+donc satisfait le seul vœu de mon cœur!
+A mes genoux, ton amour la réclame!
+Eh bien donc aujourd'hui (juge de mon bonheur!)
+Et depuis ce matin. d'un autre elle est la femme.
+
+MARGUERITE DE VALOIS
+Qu'entends-je?
+
+VALENTINE
+(à part.)
+Je me meurs!
+
+RAOUL DE NANGIS
+(que la reine cherche en vain à calmer.)
+O comble de douleurs!
+(Valentine s'éloigne et cache sa tête dans ses mains.)
+(On entend une marche joyeuse jouée par une musique lointaine.)
+
+LE COMTE DE SAINT-BRIS
+J'entends éclater des accents d'allégresse;
+De l'époux triomphant le cortège s'empresse,
+digne enfin des Nevers, des Saint-Bris!
+(Au fond du théâtre paraît sur la rivière une grande chaloupe élégamment décorée et illuminée; elle porte des musiciens, des pages, des dames de la cour et tout le cortége de noces du comte de Nevers, qui débarque en ce moment.)
+
+LE COMTE DE NEVERS
+(descendu de la chaloupe et suivi du cortége de noces.)
+Noble dame,
+(Des bohémiens et bohémiennes s'approchent du comte de Nevers et de la nouvelle mariée, et, suivant l'usage du temps, leur offrent des fleurs et des gâteaux. — Le comte fait un signe à un de ses pages, qui distribue de l'or aux bohémiens. Ceux-ci témoignent leur joie par des danses, puis sortent un instant, reviennent avec des flambeaux allumés, et éclairent le cortége qu'ils escortent à droite et à gauche en dansant. — De Nevers prend la main de sa femme, et suivi de Saint-Bris, de ses pages et de tous ses amis, il remonte le théâtre et conduit Valentine à la chaloupe qui les attend. Les musiciens font retentir les airs de joyeuses fanfares, tandis que sur le devant du théâtre se chante le final suivant.)
+
+CORO
+(Les amis de Nevers, pendant la danse.)
+Gaîté, plaisir, ivresse!
+Que nos chants d'allégresse
+Célèbrent leur bonheur.
+Du noble mariage
+Qui tous deux les engage,
+Célébrons la splendeur.
+
+CORO
+(Les étudiants et les soldats protestants, se menaçant.)
+Plus de paix, plus de trève;
+Que la lutte s'achève;
+Il faudra par le glaive
+Décider notre sort!
+
+LE COMTE DE SAINT-BRIS
+Oui, c'est trop de clémence,
+C'est trop de patience;
+Je n'ai qu'une espérance:
+La vengeance ou la mort!
+
+RAOUL DE NANGIS
+O désespoir! à rage!
+Un autre hymen l'engage
+Au rival que je hais.
+Et quand j'ai sa tendresse,
+La haine vengeresse
+Me l'enlève à jamais!
+
+VALENTINE
+Plus d'espoir, de courage,
+Un autre hymen m'engage
+Et m'enchaîne à jamais.
+(à part.)
+Ah! comment contenir ma fureur?
+Hélas! et sa tendresse
+Maintenant ne me laisse
+Que d'éternels regrets!
+
+LE COMTE DE SAINT-BRIS E CORO
+(Les catholiques.)
+A sa belle maîtresse,
+Il renonce à jamais!
+satisfait ma rage:
+Un autre hymen l'engage
+Et l'enchaîne à jamais;
+vengeance lui laisse
+remords, sa tendresse
+d'éternels regrets!
+
+CORO
+(Les protestants.)
+O désespoir! ô rage!
+Un autre hymen engage,
+Et l'enchaîne à jamais!
+Et malgré leur tendresse,
+La haine ne leur laisse
+Que d'éternels regrets!
+
+MARGUERITE DE VALOIS
+votre rage,
+Et que votre courage
+Calme ici vos regrets.
+Plus d'espoir, de tendresse,
+La haine vengeresse
+Vous sépare à jamais!
+
+LE COMTE DE NEVERS
+Je me ris de sa rage;
+L'hymen ici l'engage
+Et comble mes souhaits.
+Il faut qu'à sa tendresse,
+(De Nevers et son cortége viennent de remonter dans la chaloupe, qui s'éloigne au son des fanfares; les hommes et femmes du peuple et les enfants sont montés sur les degrés de l'église à gauche, sur les bancs et les berceaux de la tonnelle du cabaret à droite et même sur le gros chêne du milieu. — Les bohémiens et bohémiennes parcourent le théâtre en agitant leurs flambeaux et en éclairant encore de loin le cortége qui descend la rivière. — La reine Marguerite, qui vient de remonter à cheval, suivie de ses pages, de ses écuyers et des gardes suisses du roi, continue sa marche le long du quai: et sur le devant du théâtre, à gauche, un groupe de protestants, à droite, un groupe de catholiques se menacent de loin et se défient. — La toile tombe.)
+
+# Acte quatrième
+(Un appartement dans l'hôtel du comte de Nevers. Des portraits de famille en décorent les murs. Au fond une grande porte, et une grande croisée gothiques. A gauche du spectateur une porte qui mène à la chambre à coucher de Valentine. —A droite une grande cheminée, et près de la cheminée l'entrée d'un cabinet fermé par une tapisserie. A droite du spectateur, et sur le premier plan, une croisée qui donne sur la rue.)
+
+## Scène première
+VALENTINE
+(assise sur un canapé.)
+Je suis seule chez moi, seule avec ma douleur!
+(Elle reste un instant pensive, et laisse tomber sa tête sur son sein;)
+A d'éternels tourments vous m'avez condamnée,
+Mon père! un autre avait mon cœur,
+Et pourtant vous m'avez donnée!
+Et vous que j'implorais en vain dans mon malheur,
+Vous, qui l'avez permis, ce funeste hyménée,
+Mon Dieu, daignez du moins, pour alléger mes maux,
+Chasser un souvenir fatal à mon repos.
+De mon amour faut-il triste victime,
+Dans la douleur voir s'éteindre mes jours?
+J'aime un ingrat et l'aimer est un crime
+J'ai pu le fuir, mais j'y pense toujours.
+Hélas! du Dieu qui me contemple
+En vain j'implore le secours,
+Je vais priant sur les marbres du temple
+Pour l'oublier, et j'y pense toujours.
+
+## Scène II
+(VALENTINE, RAOUL, paraissant à la porte du fond.)
+
+VALENTINE
+(l'apercevant.)
+Juste ciel! est-ce lui, lui dont l'aspect terrible
+Ainsi que le remords sans cesse me poursuit!
+
+RAOUL DE NANGIS
+(d'un air sombre.)
+Oui, c'est moi! moi qui viens dans l'ombre et dans la nuit,
+Ainsi qu'un criminel dont la peine est horrible,
+Et qui, las de souffrir, succombe au désespoir!
+
+VALENTINE
+Que voulez-vous de moi?
+
+RAOUL DE NANGIS
+Rien, ... j'ai voulu vous voir
+Avant que de mourir.
+
+VALENTINE
+(effrayée.)
+Qu'entends-je? est-il possible?
+Et mon père, et mon mari
+
+RAOUL DE NANGIS
+(froidement.)
+Oui, je pouvais les rencontrer ici,
+Je le savais!
+
+VALENTINE
+Leur cœur est inflexible;
+Ils vous tueraient!... Fuyez!
+
+RAOUL DE NANGIS
+Non, j'attendrai leurs coups.
+Eh! n'est-ce rien pour moi que mourir près de vous?
+Vous que j'aimais, et que l'on m'a ravie!
+Vous dont j'étais aimé, vous, mon bien et ma vie,
+Jamais vous ne saurez tout ce que j'ai souffert!
+Quand on perd le bonheur, quand c'est vous que l'on perd,
+Il faut mourir alors!
+
+VALENTINE
+Non! si je vous suis chère,
+Non! vous ne mourrez pas; Vous vivrez pour l'honneur,
+La gloire, la patrie, et pour qu'en ma douleur
+Du bruit de vos succès je sois heureuse et fière!...
+
+RAOUL DE NANGIS
+Que dites-vous?
+
+VALENTINE
+Partez, quittez ce lieu!
+Je ne dois plus vous voir!
+
+RAOUL DE NANGIS
+Ah! quel sort est le nôtre!
+
+VALENTINE
+Mais je prierai pour vous oui, je prierai mon Dieu
+Pour qu'il devienne aussi le vôtre,
+Pour que sa voix vous touche, et qu'oubliant vos torts,
+Tous deux il nous unisse en ce séjour céleste
+Où l'on peut se revoir et s'aimer sans remords.
+
+RAOUL DE NANGIS
+(écoutant.)
+Entendez-vous ces pas?
+
+VALENTINE
+Fuyez!
+
+RAOUL DE NANGIS
+Non, non! je reste!
+
+VALENTINE
+Et si quelques dangers... Dieu!
+(qui a été regarder au fond du théâtre.)
+Mon père! mon époux!
+(A Raoul, d'un air suppliant.)
+Pour moi, pour mon honneur, évitez leur courroux!
+(Raoul se cache derrière une tapisserie et dans l'embrasure de la croisée qui est au fond du théâtre.)
+
+## Scène III
+(VALENTINE; RAOUL, caché, mais de temps en temps en vue du spectateur; DE SAINT-BRIS, DE NEVERS, TAVANNES et quelques autres seigneurs catholiques.)
+
+LE COMTE DE SAINT-BRIS
+(aux seigneurs qui entrent avec lui et l'entourent.)
+Oui, l'ordre de la reine en ces lieux nous rassemble;
+L'heure est enfin venue où je dois à vos yeux
+Dévoiler des projets protégés par les cieux,
+Et dès long-temps conçus par Médicis.
+(à Valentine.)
+Ma fille, laissez-nous.
+
+LE COMTE DE NEVERS
+(retenant par la main Valentine qui veut sortir.)
+Pourquoi donc?... ses vertus,
+Son zèle ardent pour la foi catholique
+Permettent qu'en ces lieux devant elle on explique
+De la reine et du ciel les ordres absolus
+
+LE COMTE DE SAINT-BRIS
+(s'adressant aux seigneurs.)
+Des troubles renaissants et d'une guerre impie
+Vous voulez, comme moi, délivrer le pays?
+
+TUTTI
+C'est notre vœu!
+
+LE COMTE DE SAINT-BRIS
+Du roi, du ciel, de la patrie,
+Vous voulez, comme moi, frapper les ennemis?
+
+TUTTI
+Nous sommes prêts.
+
+LE COMTE DE SAINT-BRIS
+Eh bien! du Dieu qui nous protége
+Le glaive menaçant est sur eux suspendu!
+Des huguenots la race sacrilége
+Aura dès aujourd'hui pour jamais disparu.
+
+RAOUL DE NANGIS
+(soulevant la tapisserie à droite.)
+Qu'entends-je?
+
+VALENTINE
+(à part.)
+O ciel!
+
+LE COMTE DE SAINT-BRIS
+Entraînés dans le piége,
+Ce soir même, à minuit, ils doivent périr tous!
+
+LE COMTE DE NEVERS
+Qui les condamne?
+
+LE COMTE DE SAINT-BRIS
+Dieu!
+
+LE COMTE DE NEVERS
+Qui les frappera?
+
+LE COMTE DE SAINT-BRIS
+Nous!
+Pour cette cause sainte,
+J'obéirai sans crainte
+A l'honneur, à mon roi!
+Comptez sur mon courage,
+Entre vos mains j'engage
+Mes serments et ma foi.
+
+VALENTINE
+(à part.)
+Ah! d'une mortelle crainte
+Mon âme est atteinte!
+Cachons-leur mon effroi!
+Comment tromper leur rage?
+Dieu! soutiens mon courage
+Et prends pitié de moi!
+
+LE COMTE DE NEVERS
+(à part.)
+De douleur et de crainte,
+Ah! mon âme est atteinte!
+Qu'exige-t-on de moi?
+Quel est donc ce langage?
+A l'honneur seul j'engage
+Mes serments et ma foi.
+
+VALENTINE
+(à part.)
+Cachons-leur mon effroi.
+Comment tromper leur rage?
+Dieu! soutiens mon courage
+Et prends pitié de moi!
+
+LE COMTE DE SAINT-BRIS E CORO
+(les seigneurs, les échevins, quarteniers et gens du peuple.)
+Pour cette cause sainte
+J'obéirai sans crainte
+A l'honneur, à mon roi!
+Comptez sur mon courage!
+Entre vos mains j'engage
+Mes serments et ma foi!
+
+LE COMTE DE SAINT-BRIS
+(aux seigneurs qui l'entourent.)
+Le roi peut-il compter sur vous?
+
+TUTTI
+(excepté Nevers.)
+Nous le jurons!
+
+LE COMTE DE SAINT-BRIS
+C'est moi qui dois guider vos pas.
+
+TUTTI
+(de même.)
+Nous vous suivrons!
+
+LE COMTE DE SAINT-BRIS
+Quoi! Nevers seul a gardé le silence!
+
+LE COMTE DE NEVERS
+Frappons des ennemis, mais non pas sans défense;
+Ce n'est pas le poignard qui doit percer leur sein.
+
+LE COMTE DE SAINT-BRIS
+Quand le roi le commande!
+
+LE COMTE DE NEVERS
+Il me commande en vain
+De flétrir de mon sang l'honneur et la bravoure.
+(Montrant les portraits suspendus autour de l'appartement.)
+Et parmi ces aïeux dont la gloire m'entoure,
+Je compte des soldats, et pas un assassin!
+
+LE COMTE DE SAINT-BRIS
+Quoi! par toi notre cause est trahie et trompée!
+
+LE COMTE DE NEVERS
+Non! mais du déshonneur je sauve mon épée.
+(Il la brise.)
+Tiens! la voici! que Dieu juge entre nous!
+
+VALENTINE
+(courant à Nevers, et à demi-voix.)
+Ah! d'aujourd'hui tout mon sang est à vous!
+Vous saurez tout; venez! oui, je dois vous apprendre
+(En ce moment s'ouvrent les portes du fond. Paraissent des quarteniers, des échevins et des chefs du peuple armés.)
+
+LE COMTE DE SAINT-BRIS
+(s'adressant à eux et leur montrant Nevers.)
+Assurez-vous de lui, — de Nevers, de mon gendre!
+Jusqu'à demain vous m'en répondez tous.
+(Plusieurs gens du peuple armés de hallebardes emmènent de Nevers et sortent avec lui par la porte du fond. Valentine, sur un geste de son père, rentre par la porte à gauche.)
+
+## Scène IV
+(Les MÊMES, excepté DE NEVERS.)
+
+LE COMTE DE SAINT-BRIS
+Et vous qui répondez au Dieu qui nous appelle,
+Chefs dévoués de la cité fidèle,
+Quarteniers, échevins, écoutez tous ma voix.
+Qu'en ce riche quartier la foule répandue,
+Sombre et silencieuse, occupe chaque rue,
+Et qu'au même signal, tous frappent à la fois.
+(A un des chefs.)
+Toi, Besme et les tiens entoure la demeure
+De l'amiral... que le premier il meure:
+(A un autre.)
+Vous, à l'hôtel de Sens, où de nos ennemis
+Tous les principaux chefs ce soir sont réunis
+A la fête que l'on prépare
+Pour Marguerite et le roi de Navarre.
+Écoutez! écoutez! — lorsque de Saint-Germain
+Pour la première fois retentira l'airain,
+Attentifs et muets à ce signal d'alarmes,
+Dans l'ombre préparez vos soldats et vos armes!
+Et lorsqu'enfin de l'Auxerrois,
+La cloche sainte aura pour la seconde fois
+Du ciel impatient annoncé la vengeance,
+Le fer en main; alors levez-vous tous,
+Soldats du Christ! Dieu marche devant vous,
+(Leur montrant les portes du fond qui s'ouvrent.)
+Ce Dieu qui vous entend et vous bénit d'avance!
+
+LE COMTE DE NEVERS
+Ma cause est juste et sainte,
+Je puis, je dois sans crainte
+Résister à mon roi. Son ordre est un outrage;
+A l'honneur seul j'engage
+Et mon bras et ma foi!
+
+VALENTINE
+D'une mortelle crainte
+Ah! mon âme est atteinte;
+
+## Scène V
+(LES PRÉCÉDENTS. Trois moines s'avançant lentement.)
+
+CORO
+(Les trois moines.)
+Gloire au Dieu vengeur!
+Gloire au guerrier fidèle
+Dont le glaive étincelle
+Pour servir le Seigneur!
+(Tous les assistants tirent leurs poignards ou leurs épées.)
+
+CORO
+(Les trois moines, étendant les mains.)
+Glaives pieux, saintes épées,
+Qui dans un sang impur bientôt serez trempées,
+Vous par qui le Très-Haut frappe ses ennemis,
+Poignards sacrés, par nous soyez bénits!
+
+CORO
+Oui, gloire au Dieu vengeur!
+Gloire au guerrier fidèle
+Dont le glaive étincelle
+Pour servir le Seigneur!
+
+LE COMTE DE SAINT-BRIS
+(leur montrant la croix blanche et l'écharpe qu'il porte.)
+Que cette écharpe blanche et cette croix sans tache
+Du ciel distinguent les élus!
+
+CORO
+(Les trois moines, s'adressant chacun à un groupe.)
+Ni grâce, ni pitié; frappez tous sans relâche;
+L'ennemi qui s'enfuit, l'ennemi qui se cache,
+Les guerriers suppliants à vos pieds abattus!
+Ni grâce, ni pitié; que le fer et la flamme
+Atteignent le vieillard, et l'enfant et la femme
+Anathème sur eux! Dieu ne les connaît plus!
+
+CORO
+(Général.)
+Dieu le veut! Dieu l'ordonne?
+Qu'on n'épargne personne!
+À ce prix il pardonne
+Au pécheur repentant.
+Que le glaive étincelle,
+Que le sang ruisselle,
+Et la palme immortelle
+Dans le ciel vous attend!
+
+LE COMTE DE SAINT-BRIS
+Silence!
+
+CORO
+(Le chœur, s'interrompant et reprenant à voix basse.)
+Que rien ne nous trahisse,
+Et que de leur supplice
+Rien ne les avertisse.
+Retirons-nous sans bruit
+Dans l'ombre et dans la nuit;
+C'est Dieu qui nous conduit.
+Point de bruit! À minuit!
+Point de bruit!
+Dieu nous guide et nous conduit.
+(La foule s'écoule en silence. Saint-Bris s'éloigne avec eux.)
+
+## Scène VI
+(VALENTINE, RAOUL.)
+(Raoul soulève lentement la tapisserie, s'assure que tout le monde est sorti, et s'élance vers la porte du fond, mais il s'arrête en entendant qu'en dehors on la ferme au verrou. — Il se dirige alors vers la porte à gauche, et Valentine sort en ce moment de son appartement.)
+(DUO.)
+
+VALENTINE
+Où vas-tu?
+
+RAOUL DE NANGIS
+Secourir mes frères!
+Dévoiler à leurs yeux ces complots sanguinaires,
+Armer leurs bras vengeurs, et le fer à la main
+De nos vils ennemis prévenir le dessein!
+
+VALENTINE
+Mais ces ennemis! c'est mon père,
+C'est un époux qu'à présent je révère;
+Et tu voudrais les immoler?
+
+RAOUL DE NANGIS
+Je veux
+Punir des assassins!
+
+VALENTINE
+Armés au nom des cieux!
+
+RAOUL DE NANGIS
+Et voilà donc le Dieu que ton culte consacre,
+Ce Dieu qui des Français ordonne le massacre!
+
+VALENTINE
+Ah! ne blasphème pas! c'est lui dont la pitié
+Veut préserver tes jours, auxquels il s'intéresse,
+Ne sors pas!
+
+RAOUL DE NANGIS
+Je le dois!
+
+VALENTINE
+C'est trahir ma tendresse.
+
+RAOUL DE NANGIS
+Et rester, c'est trahir l'honneur et l'amitié!
+Le danger presse, le temps vole:
+Laisse-moi, laisse-moi partir!
+Ce sont mes frères qu'on immole,
+Laisse-moi, laisse-moi partir.
+L'honneur le veut, je dois te fuir.
+
+VALENTINE
+Si tu me quittes l'on t'immole,
+Garde-toi, garde-toi de fuir,
+Mon seul bien, ma seule idole,
+Garde-toi, garde-toi de fuir.
+Ah! te perdre serait mourir!
+(le retenant près de la porte où il s'est élancé.)
+Non, par toi ce seuil redoutable
+Ne sera pas franchi! je m'attache à tes pas!
+(Il tombe à ses genoux et l'entoure de ses bras. On entend dans le lointain le son d'une cloche.)
+
+RAOUL DE NANGIS
+(se relevant.)
+Entends-tu ces sons funèbres?
+(cherchant à se dégager.)
+En t'écoutant je suis coupable!
+
+VALENTINE
+En t'écoutant ne le suis-je donc pas?
+(à part.)
+Ils me glacent de terreur!
+Je ne vois plus que toi dont les jours sont proscrits,
+Reste, Raoul, et si tu me chéris,
+Si tu m'aimes encor.
+
+RAOUL DE NANGIS
+Du sein des noires ténèbres
+S'élève un cri de fureur!
+(Portant la main à son front et comme sortant de son égarement.)
+Où donc étais-je?
+
+VALENTINE
+Plus que jamais je t'aime.
+Je voudrais te donner et mon sang et moi-même!
+
+RAOUL DE NANGIS
+Immoler les miens, mes frères, mes amis!
+
+VALENTINE
+Auprès de moi, dont les prières...
+Sorti de ces lieux, chaque pas dans la ville
+T'offrir un danger! et pour t'en préserver
+Ici cette nuit! reste dans cet asile!
+
+RAOUL DE NANGIS
+Ah! souvenir fatal!
+Du massacre de mes frères
+C'est l'horrible signal!
+
+RAOUL DE NANGIS
+Je ne puis! Plus d'amour!... plus d'ivresse!
+O remords qui m'oppresse!
+Je les verrais sans cesse
+Égorgés sous mes yeux!
+(Repoussant Valentine.)
+Je ne veux rien entendre!
+Et la mort,
+Je saurai la braver!
+Mes frères vont m'attendre,
+Et je cours les défendre
+
+Ou mourir avec eux!
+
+VALENTINE
+Eh quoi! dans ton ivresse,
+Repousser ma tendresse!
+Le remords qui m'oppresse
+Est-il donc moins affreux?
+Quoi! l'amour le plus tendre
+Veut en vain te défendre!...
+Raoul, daigne n'entendre
+Ou je meurs à tes yeux!
+Eh bien donc, si ma voix vainement te supplie,
+Enfin, s'il faut me perdre afin de te sauver,
+Reste, Raoul, reste... je t'aime!!!
+
+RAOUL DE NANGIS
+O bonheur suprême!
+O délire! ô transport!
+Quel mot du ciel s'est fait entendre!
+Oui! cet instant change mon sort,
+Vienne à présent la mort,
+Puisqu'à tes pieds je puis l'attendre!
+(On entend de nouveau les cloches.)
+
+VALENTINE
+Ah! qu'ai-je dit? grâce et pitié!
+
+RAOUL DE NANGIS
+Oui, tu l'as dit: oui, tu m'aimes.
+C'est le jour qui renaît,
+Auprès de toi
+Toi que tout soit
+Parle encore et prolonge
+De mon cœur le doux sommeil!
+(La pressant contre son cœur.)
+Et si mon bonheur est un songe,
+Que jamais, ô mon Dieu,
+N'arrive le réveil!
+
+RAOUL DE NANGIS
+C'en est fait! voici l'heure!
+Le ciel veut que je meure:
+M'arrêtes en vain!
+
+VALENTINE
+Je ne te quitte pas!... frappe, voilà mon sein.
+
+RAOUL DE NANGIS
+(cherchant à s'arracher de ses bras.)
+Dieu! soutiens mon courage!...
+(S'approchant de la fenêtre à droite.)
+Tu vois sur ce rivage,
+Ces cadavres sanglants.
+(dans le plus grand trouble.)
+Ah!... que faire? et comment résister à ses pleurs
+(Le beffroi retentit, et l'on entend le bruit des armes. Raoul pousse un cri d'effroi.)
+Non! c'en est fait... l'honneur m'ordonne de partir.
+
+VALENTINE
+(Hors d'elle-même.)
+Ah! quelle horreur s'empare de mes sens.
+Ils te tueront!... reste! reste, ou je meurs!
+
+RAOUL DE NANGIS
+(Regardant Valentine à moitié évanouie.)
+Dieu!... veillez sur ses jours!.. et moi je vais mourir!
+(Il s'élance du haut du balcon qui est à droite et disparaît. Valentine pousse un cri et s'évanouit.)
+
+# Acte cinquième
+
+## Scène première
+(Des appartements magnifiquement éclairés dans l'hôtel de Sens. Damwille, de Guerchy, tous les principaux protestants y sont réunis. Des dames de la cour, en habits de gala, garnissent les banquettes du bal, ou dansent avec de jeunes cavaliers. —Les passe-pieds, les sarabandes se succèdent gaiement. — Paraît au fond Marguerite avec Henri de Navarre, son mari, suivie de son page Urbain. Les dames et seigneurs vont au-devant de la reine et lui font les honneurs de cette fête, donnée en l'honneur de son mariage. Le groupe royal traverse la salle du bal, et disparaît dans un autre appartement. Au milieu d'une musique bruyante, on croit entendre le son lointain d'une cloche. — Les danseurs s'arrêtent, écoutent un instant, puis avec indifférence se remettent à danser, et au moment où tout présente l'aspect du bal le plus animé, on entend un grand bruit en dehors. Raoul paraît à la porte du fond, pâle, en désordre, et ses habits ensanglantés.)
+
+## Scène II
+(LES PRÉCÉDENTS; RAOUL)
+
+RAOUL DE NANGIS
+(se précipitant au lieu de la salle du bal.)
+Aux armes, mes amis! on immole nos frères,
+L'autre bord de la Seine est inondé de sang!
+Des assassins gagés les hordes meurtrières
+Seront ici dans un instant!
+
+CORO
+(entourant Raoul ou formant en désordre différents groupes et parlant entre eux.)
+Non, non, c'est impossible,
+Non, non, je ne puis croire à ce crime odieux,
+A cette trahison horrible!...
+
+RAOUL DE NANGIS
+Vainement ma raison veut démentir mes yeux.
+A la lueur de leurs torches funèbres
+J'ai vu courir des soldats forcenés!
+Ils s'écriaient au milieu des ténèbres:
+"Frappez, frappez! Dieu les a condamnés!"
+J'ai vu tomber des guerriers sans défense.
+De notre chef l'asile est assailli,
+Et leurs poignards altérés de vengeance
+De mille coups ont percé Coligny!
+
+CORO
+O forfait inoui!
+
+RAOUL DE NANGIS
+Ce noble front que la victoire honore,
+Ils n'osaient sans pâlir le contempler vivant,
+Et mort — ils l'insultaient!
+(Montrant son habit ensanglanté.)
+Amis, voilà son sang!
+Maintenant doutez-vous encore?
+(Avec douleur et indignation.)
+Et ce sont des Français! et ce sont des chrétiens
+Qui du trône et du ciel se disent les soutiens!
+Errant et furieux, maudissant leur supplice,
+Des hommes et du ciel invoquant la justice,
+Au Louvre je courais, à travers le danger,
+Implorer le roi Charle!... O forfait!... anathème!
+Du haut de son balcon j'ai vu le roi lui-même
+Immoler ses sujets, qu'il devait protéger.
+Partout le meurtre et l'incendie!
+Partout des prêtres en furie
+Du ciel proclament le courroux
+Et la jeune fille en prière,
+L'enfant sur le sein de sa mère,
+Rien, hélas! n'échappe à leurs coups
+Verrons-nous couler sans défense
+Ce sang qui demande vengeance?...
+Il l'attend! il l'aura de nous!
+(Avec le chœur.)
+Je vengerai ton sang!
+
+CORO
+Aux armes! à la vengeance!
+Courons tous à la défense
+Des martyrs et des héros!
+Oui, rendons guerres pour guerres,
+Vengeons la mort de nos frères
+Dans le sang de leurs bourreaux!
+
+RAOUL DE NANGIS
+Courons au Louvre, où Charles nous délie
+De nos serments, de notre foi!
+Lui-même en nous frappant brisa son sceptre impie;
+Chef de nos meurtriers, il n'est plus notre roi!
+
+CORO
+Aux armes! à la vengeance!
+Courons tous à la défense
+Des martyrs et des héros!
+Oui, rendons guerres pour guerres,
+Vengeons la mort de nos frères
+Dans le sang de leurs bourreaux!
+(en désordre par toutes les portes du salon.)
+(Le théâtre change. — Un cloître, — Au fond un temple protestant dont on voit les vitreaux. A gauche une petite porte qui conduit dans l'intérieur de l'église. À droite une grille qui donne sur un carrefour. Des femmes huguenotes conduisant et portant leurs enfants traversent la scène en fuyant. Marcel, blessé, au milieu des femmes et des enfants qui se pressent autour de lui, leur indique de la main la porte du temple.)
+
+MARCEL
+Là! là... dans notre temple!... au pied du saint autel,
+Nous mourrons tous en priant l'Éternel!
+(Les femmes et les enfants se réfugient dans le temple qui est à gauche. Marcel tombe à genoux et prie.)
+
+RAOUL DE NANGIS
+(entrant par la grille à droite.)
+C'est toi, mon vieux Marcel, que j'ai cru reconnaître?
+
+MARCEL
+Ah! je priais pour vous!... A présent!
+(Se relevant.)
+Je vous revois mon maître
+
+RAOUL DE NANGIS
+Éloigne-toi... Pourquoi l'exposer à leurs coups?
+
+MARCEL
+Maître, c'est mon devoir de mourir près de vous.
+
+RAOUL DE NANGIS
+(le regardant.)
+Blessé!
+
+MARCEL
+(avec résignation.)
+Qu'importe, en ce moment terrible!
+Hélas! c'est impossible,
+Mon maître, il faut mourir! les soldats, les bourreaux,
+Cernent de toutes parts un reste de héros.
+Dans ce temple encor libre, hélas! dernier asile,
+Des femmes, des enfants la foule en pleurs s'exile
+Pour mourir saintement! — Venez. pour tout effort,
+Il ne nous reste plus qu'à partager leur sort!
+
+## Scène III
+VALENTINE
+(entrant.)
+Où courez-vous?
+
+MARCEL
+Au martyre!
+
+VALENTINE
+Non, tu ne mourras point!... et le ciel qui m'inspire
+Conduit mes pas!... Je viens te sauver.
+
+RAOUL DE NANGIS
+Se peut-il?
+
+VALENTINE
+Cette écharpe à ton bras, nous pouvons sans péril
+Parvenir jusqu'au Louvre, et là dans sa clémence
+La reine épargnera tes jours, si tu veux, toi.
+
+RAOUL DE NANGIS
+Et que m'ordonne-t-on?
+
+VALENTINE
+D'embrasser ma croyance.
+
+RAOUL DE NANGIS
+Quand je serais flétri, seriez-vous plus à moi?
+Tout nous sépare.
+
+VALENTINE
+Oh! non! je puis aimer sans crime
+
+MARCEL
+Oui, Nevers, ennemi généreux,
+M'arrachant aux bourreaux dont j'étais la victime,
+A succombé lui-même, assassiné par eux!
+
+RAOUL DE NANGIS
+Eh quoi! Nevers n'est plus!
+
+VALENTINE
+Que son cœur me pardonne
+De suivre en te sauvant l'exemple qu'il me donne.
+
+RAOUL DE NANGIS
+Quoi! Nevers mort! Devoir, amour, supplice affreux!
+Marcel! ne vois-tu pas que mon bonheur s'apprête?
+
+MARCEL
+Ne vois-tu pas la main du Seigneur qui l'arrête?
+
+VALENTINE
+Viens, viens!
+
+RAOUL DE NANGIS
+Non, près de lui je reste pour mourir!
+
+MARCEL
+Oui, mon fils, mon fils!
+
+VALENTINE
+Ainsi je te verrai périr!
+Ainsi pour toi la honte est d'accepter la vie
+Que m'accordait la reine et que je viens t'offrir!
+Et quand ma destinée à la tienne est unie,
+Et quand pour toi je vivais..... sans moi tu veux mourir!
+Eh bien! tu connaîtras tout l'amour d'une femme.
+Ingrat!... tu veux en vain que nos nœuds soient rompus!
+A toi seul désormais et ma vie et mon âme!
+Enfer, ou paradis, je ne te quitte plus;
+À présent, Raoul, et ton cœur et le mien:
+Tu maudissais mon culte, et j'adopte le tien!
+Dieu maintenant peut faire
+Selon sa volonté:
+Ensemble sur la terre
+Et dans l'éternité!
+
+MARCEL
+(la regardant avec attendrissement.)
+Le Seigneur de sa flamme et l'échauffe et l'éclaire.
+
+VALENTINE
+Oui, c'est lui qui m'inspire en ma nouvelle foi,
+Venez et vers lui guidez-moi.
+Mon bon Marcel, mon père!
+
+RAOUL DE NANGIS
+Nul ministre du ciel ne peut bénir ici
+Cet hymen chaste et pur dont la mort est le gage;
+Par le droit des vertus et par le droit de l'age
+Jadis mon serviteur, sois mon prêtre aujourd'hui.
+
+MARCEL
+Ah! qu'il en soit ainsi...
+(On entend dans l'intérieur de l'église les femmes et les enfants qui chantent le cantique de Luther.)
+Mais écoutez ces anges!
+Du Dieu vivant ils chantent les louanges
+En attendant la mort. — Vous, dans ce triste lieu,
+Répondez, comme devant Dieu!..
+(Les deux amants à genoux. Marcel debout entre eux, d'une voix grave et sévère.)
+Savez-vous qu'en joignant vos mains dans ces ténèbres,
+Je consacre et bénis
+Le moment des adieux et des noces funèbres?...
+
+RAOUL DE NANGIS E VALENTINE
+Nous savons qu'au ciel seul nous devons être unis.
+
+MARCEL
+Avez-vous rejeté toute chaîne mortelle,
+Tout espoir d'ici-bas?
+Et la foi seulement dans vos cœurs survit-elle?
+
+RAOUL DE NANGIS E VALENTINE
+Oui, la foi dans nos cœurs règne enfin sans combats.
+
+MARCEL
+Verrez-vous sans trembler le fer, la flamme luire?
+Et cette foi d'un jour,
+La renirez-vous pas en face du martyre?
+
+RAOUL DE NANGIS E VALENTINE
+Dieu nous donna la force en nous donnant amour!
+(MARCEL les bénit.)
+(Tout à coup on entend dans l'intérieur du temple un grand bruit d'armes et des cris menaçants. — A travers les vitraux on voit briller des torches ou le fer des lances. — Les meurtriers viennent de pénétrer dans l'église dont ils ont brisé les portes,)
+
+CORO
+(dans l'intérieur de l'église.)
+Abjurez, Huguenots, ou mourez!
+Renégats, grâce ou mort!... abjurez!
+
+VALENTINE
+Ah! les infâmes!...
+Massacrer sans pitié des enfants et des femmes
+Qui reçoivent la mort
+En louant le Seigneur.
+(Écoutant près de l'église la prière des huguenots qui continue toujours.)
+Dieux! ils chantent encor!
+(VALENTINE, MARCEL et RAOUL se jettent à genoux et prient avec ferveur.)
+(Un grand silence succède aux cris et au bruit des armes.)
+
+VALENTINE
+(écoutant.)
+O vœux superflus!
+(Avec désespoir.)
+Ils ne chantent plus.
+
+MARCEL
+(Marcel, qui était à genoux, se relève soudain; ses yeux se portent vers le ciel; une sainte joie brille en tous ses traits, et à l'enthousiasme qui s'empare de lui, il semble qu'une vision céleste lui apparaisse.)
+(avec exaltation.)
+Voyez! le ciel s'ouvre et rayonne!
+Hosanna! le divin clairon sonne,
+Et la marche des anges résonne
+Conduisant les martyrs jusqu'à Dieu.
+Ces harpes, que j'écoute
+M'indiquent la route;
+J'y vole moi-même,
+Délice suprême!
+Noble trépas que j'aime,
+Terre, terre, adieu!
+
+RAOUL DE NANGIS E VALENTINE
+(le regardant avec admiration.)
+Ah! voyez, son visage rayonne,
+Son front d'éclairs se couronne,
+Et sa voix dans l'espace résonne;
+Hosanna! c'est l'archange de Dieu.
+J'admire; j'écoute;
+Il montre la route,
+J'y vole moi-même
+Délice suprême,
+Noble trépas que j'aime.
+Terre, terre, adieu!!!
+(Quelques meurtriers qui paraissent à l'entrée du carrefour à droite, appellent leurs compagnons, et brisent la grille; ils s'élancent sur le théâtre, se précipitent vers Raoul, Marcel et Valentine, qui, se tenant par la main, s'avancent lentement en offrant leur poitrine aux coups des assassins. Ceux-ci étonnés reculent d'abord quelques pas, puis ils reviennent, les entourent, et leur présentant à chacun la croix de Lorraine et l'écharpe blanche)
+
+CORO
+Abjurez, huguenots, ou mourez
+
+VALENTINE, MARCEL E RAOUL DE NANGIS
+(MARCEL et RAOUL, refusant.)
+Non, non, je ne crains rien de vous,
+Dieu nous guide et marche avec nous!
+(Les meurtriers furieux se jettent sur eux, les séparent, les entraînent; ils disparaissent par le carrefour à droite, et au même moment on entend en dehors et du même côté plusieurs coups de feu.)
+
+## Scène IV
+(Le théâtre représente une vue d'un quartier de Paris en 1572.)
+
+CORO
+(en dehors.)
+Par le fer et par l'incendie,
+Exterminons la race impie!
+Point de pitié! point d'innocent!
+Soldats de la foi catholique,
+Frappons, poursuivons l'hérétique;
+Dieu le veut!... oui, Dieu veut leur sang!
+Par le fer et par l'incendie,
+Exterminons la race impie!
+Point de pitié! point d'innocent!
+Soldats de la foi catholique,
+Frappons, poursuivons l'hérétique;
+Dieu le veut, Dieu veut leur sang!
+(A droite du théâtre, Raoul et Marcel blessés mortellement viennent de tomber. — Valentine est près d'eux et leur prodigue ses secours. — On voit venir à gauche Saint-Bris à la tête d'une compagnie d'arquebusiers.)
+
+LE COMTE DE SAINT-BRIS
+(criant à Raoul et à ses deux compagnons.)
+Qui vive?
+(Raoul cherche à soulever sa tête mourante, Valentine lui met la main sur la bouche pour l'empêcher de répondre.)
+
+VALENTINE
+(à Raoul.)
+Ah! de grâce, tais-toi,
+Ah! de grâce, tais-toi!
+
+RAOUL DE NANGIS
+(fait un effort, se relève et crie.)
+Huguenot!
+
+VALENTINE
+(se levant alors, et l'entourant de ses bras, s'écrie ainsi que Marcel.)
+Nous aussi!
+
+LE COMTE DE SAINT-BRIS
+(à ses soldats, dont l'arquebuse est en joue et la mèche allumée.)
+Frappez au nom du roi!
+(Les soldats font feu sur le groupe, et Valentine tombe frappée à mort.)
+
+VALENTINE
+(tombant.)
+Ciel! mon père!
+
+LE COMTE DE SAINT-BRIS
+(se précipitant vers elle.)
+Ma fille!
+
+MARCEL
+(se soulevant.)
+Oui, déjà Dieu nous venge!
+Devant son tribunal nous nous reverrons
+Je t'y vais accuser!
+(Il retombe et meurt.)
+
+VALENTINE
+(à son père.)
+Et moi prier pour vous!
+(Elle retombe sur le corps de Raoul.)
+(En ce moment paraît au milieu du théâtre la litière de Marguerite de Valois, qui sort du bal pour rentrer au Louvre. À l'aspect de Valentine expirante, elle jette un cri d'effroi, et de la main elle arrête les soldats catholiques.)
