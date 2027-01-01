@@ -1,0 +1,2732 @@
+title: Le Prophète
+composer: Giacomo Meyerbeer
+librettist: Eugène Scribe
+year: 1849
+source: https://www.loc.gov/item/2010658608/
+license: Pubblico dominio (Library of Congress, Music Division); trascrizione CC0
+
+# Acte premier
+(Le théâtre représente les campagnes de la Hollande aux environs de Dordrecth. Au fond on aperçoit la Meuse; à droite un château-fort avec pont-levis et tourelles; à gauche, fermes et moulins dépendant du château. Du même côté, sur le premier plan, des sacs de blé, des tables rustiques, des bancs, etc.)
+
+## Scène première
+(Au lever du rideau, un paysan jouant de la cornemuse, appelle les ouvriers du moulin et de la ferme au repas du matin. Ils arrivent de différents côtés, et s'asseyent devant des tables où leurs femmes les servent,)
+
+CORO
+La brise est muette!..
+D'échos en échos
+Sonne la clochette
+De nos gais troupeaux.
+Trop longtemps l'orage
+Attrista nos cœurs,
+D'un jour sans nuage
+Goûtons les douceurs!
+
+CORO
+(garçon du moulin)
+Le vent qui s'arrête
+Arrête le moulin;
+Que pour nous s'apprête
+Le repas du matin.
+
+CORO
+La brise est muette, etc,
+
+## Scène II
+BERTHE
+(sortant d'une des maisons et s'avançant au bord du théâtre,)
+(CAVATINE)
+Un espoir, une pensée,
+Dont mon âme s'est bercée,
+Fait rougir la fiancée
+De trouble et de plaisir.
+Demain! Demain! O joie extrême,
+A l'autel, un serment suprême
+Doit m'unir à celui que j'aime;
+Et sa mère, aujourd'hui même,
+Pour me chercher va venir.
+Oui sa mère, déjà la mienne,
+Près de lui me conduit ce soir;
+L'aimer devient mon devoir.
+Saint hymen; douce chaine
+Qui vient imposer à mon cœur
+L'amour et le bonheur.
+
+## Scène III
+(LES PRÉCÉDENTS, FIDÈS, arrivant en costume de voyage.)
+
+BERTHE
+(courant au-devant d'elle,)
+Fidès, ma bonne mère, enfin donc vous voilà!
+
+FIDÈS
+Tu m'attendais
+
+BERTHE
+Depuis l'aurore!
+
+FIDÈS
+Et Jean, mon fils, attend plus ardemment encore
+Sa fiancée!.… " Allez, ma mère, amenez-la?"
+M'a-t-il dit. Et je viens!
+
+BERTHE
+Ainsi, moi, pauvre fille,
+Orpheline et sans biens, il m'a daigné choisir!
+
+FIDÈS
+Des filles de Dordrecth, Berthe est la plus gentille
+Et la plus sage! Et je veux vous unir.
+Et je veux, dès demain, que Berthe me succède,
+Dans mon hôtellerie et dans mon beau comptoir,
+Le plus beau, vois-tu bien, de la ville de Leyde.
+Hâtons-nous… car mon fils nous attend pour ce soir!
+
+BERTHE
+Reposez-vous, d'abord?
+
+FIDÈS
+Que Dieu nous soit en aide,
+Partons!
+
+BERTHE
+Non pas vraiment! Vassale, je ne puis
+Me marier, ni quitter ce pays
+Sans la volonté souveraine
+Du comte d'Oberthal, seigneur de ce domaine,
+Dont vous voyez d'ici les créneaux redoutés!
+
+FIDÈS
+Alors auprès de lui, courons... Viens!
+(Elle veut l'entrainer vers le château, à droite,)
+
+## Scène IV
+(Les PRÉCÉDENTS, ZACHARIE, JONAS, MATHISEN,)
+
+FIDÈS
+(à demi-voix à Berthe, et redescendant avec crainte les marches de l'escalier,)
+Quels sont ces hommes noirs aux figures sinistres?
+
+BERTHE
+(de mème.)
+On dit que du Très-Haut ce sont de saints ministres,
+Qui depuis quelque temps parcourent nos cantons,
+Répandant parmi nous leurs doctes oraisons!
+(Au moment où Berthe et Fidès viennent de franchir les marches de l'escalier qui conduit au château, on entend au-dehors un air de psaume, puis paraissent au haut de l'escalier trois anabaptistes.)
+
+JONAS, MATHISEN E ZACHARIE
+(à voix haute)
+Iterum ad salutares undas,
+Ad nos, in nomine Dei,
+Ad nos, venite populi!
+
+TUTTI
+Écoutez! Écoutez le ciel qui les inspire
+Dans leurs traits égarés voyez quel saint délire,
+
+CORO
+(anabaptistes)
+O peuple impie et faible! O peuple misérable!
+Que l'erreur aveugla, que l'injustice accable!
+
+ZACHARIE
+De ces champs fécondés longtemps par vos sueurs
+Voulez-vous être enfin les maîtres et seigneurs?
+
+CORO
+(anabaptistes)
+Ad nos, venite populi!
+
+JONAS
+(à un des paysans lui montrant le château.)
+Veux-tu que ces castels, aux tourelles altières,
+Descendent au niveau des plus humbles chaumières
+
+CORO
+(anabaptistes)
+Ad nos, venite populi!
+
+MATHISEN
+Esclaves et vassaux, trop longtemps à genoux,
+Ce qui fut abaissé se lève! Levez-vous!
+
+CORO
+(plusieurs paysans)
+Ainsi ces beaux châteaux?..
+
+ZACHARIE
+Ils vous appartiendront!
+
+CORO
+(d'autres paysans)
+La dime et la corvée
+
+MATHISEN
+Elles disparaitront:
+
+CORO
+(d'autres paysans)
+Et nous, serfs et vassaux..….
+
+MATHISEN
+Libres en ce séjour:
+
+CORO
+(d'autres paysans)
+Et nos anciens seigneurs?
+
+JONAS
+Esclaves à leur tour!
+
+CORO
+(paysans se parlant entre eux à demi-voix,)
+Ils ont raison, écoutons bien! Écoute-les.
+Ce sont vraiment des gens de bien!
+
+(Ensemble)
+
+CORO
+(anabaptistes)
+Malheur!.…. Malheur!
+A celui dont les yeux ne s'ouvrent qu'à l'erreur!
+
+CORO
+(paysans)
+Nous voilà maîtres tout à coup;
+Nous n'avions rien, nous aurons tout.
+Sans travailler, nous aurons tout.
+Plus d'oppresseurs en ce séjour;
+Nous le serons à notre tour.
+Nous sommes forts, nous sommes grands!
+Excepté nous, plus de tyrans!
+
+CORO
+(anabaptistes)
+Iterum ad salutares undas,
+Ad nos, in nomine Dei,
+Ad nos, venite populi.
+
+CORO
+(les paysans s'échauffant et s'animant)
+Malheur à qui nous combattrait!
+C'est un impie, et son supplice est prêt;
+Le ciel qui nous protége a dicté son arrêt.
+
+CORO
+(anabaptistes)
+(avec exaltation.)
+O roi des cieux, à toi cette victoire!
+Dieu des combats, marche avec nous!
+Les nations verront ta gloire,
+Ta sainte loi luira pour tous!
+Dieu le veut! Dieu le veut! Marchez, et suivez-nous!
+De la liberté sainte, enfin voici le jour.
+Dans notre Germanie elle fera le tour,
+Dieu le veut!
+
+CORO
+(paysans)
+(avec fureur.)
+Aux armes! Au martyr!!
+Marchons!.. Marchons!.. Vaincre ou mourir
+(Tous les paysans, excités par les trois anabaptistes, se sont armés de fourches, de pioches, de bâtons, et s'élancent sur les marches de l'escalier qui conduit au château.)
+
+## Scène V
+(Les portes du château s'ouvrent; Oberthal sort; il est entouré de seigneurs ses amis, avec lesquels il cause en riant, A sa vue les paysans s'arrêtent; ceux qui avaient gravi les marches de l'escalier les redescendent avec effroi, et cachent les bâtons dont ils s'étaient armés.)
+(Oberthal s'avance tranquillement au milieu des paysans qui le saluent.)
+
+LE COMTE D'OBERTHAL
+Quels accents menaçants, quels cris sombres et tristes
+Troublent jusqu'en nos murs la gaîté du festin!
+(S'approchant d'eux,)
+Ceux-là ne sont-ils pas de ces anabaptistes,
+Ces fougueux puritains, ces ennuyeux prêcheurs,
+Semant partout, dit-on, leurs dogmes imposteurs?
+
+CORO
+(plusieurs seigneurs)
+Ils nous divertiront peut-être,
+
+LE COMTE D'OBERTHAL
+(regardant Jonas.)
+Eh! mais, je crois le reconnaître;
+Oui, c'est maître Jonas, mon ancien sommelier,
+Que j'ai de ce château chassé par la fenêtre!
+Il me volait mon vin, dont il se disait maître.
+(Aux soldats qui l'accompagnent, montrant les trois anabaptistes)
+Que le fourreau du sabre aide à les châtier!
+
+JONAS, MATHISEN E ZACHARIE
+(avec indignation.)
+Un supplice infamant!
+
+LE COMTE D'OBERTHAL
+(à Zacharie,)
+Et je vous fais suspendre
+A ces nobles créneaux, vous et vos compagnons,
+Si vous reparaissez jamais dans ces cantons!
+(Aux soldats,)
+Qu'on les chasse! Éloignez sa figure infernale!
+(Apercevant Berthe qui s'avance timidement et fait la révérence.)
+Ah! Celle-ci vaut mieux. Approche, ma vassale.
+(Aux seigneurs ses amis.)
+Tous ces vins généreux, que j'ai bus à longs traits,
+Enivrent ma raison et doublent ses attraits.
+(A Berthe,)
+Parle! Que me veux-tu?
+
+BERTHE
+(bas à Fidès)
+Ma mère, j'ai bien peur!
+
+FIDÈS
+Ne crains rien; je suis là pour te donner du cœur!
+
+BERTHE E FIDÈS
+(à Frédéric, à deux voix.)
+(PREMIER COUPLET,)
+Un jour dans les flots de la Meuse
+J'allais périr.. Jean me sauva!
+et bien malheureuse,
+Dès ce jour il me protégea!
+Je connais votre droit suprême;
+Mais Jean m'aime de tout son cœur.
+Ah! permettez qu'aussi je l'aime!
+Le voulez-vous, mon bon seigneur?
+Mon doux seigneur!
+
+CORO
+(paysans)
+(ôtant leur chapeau,)
+Salut! Salut au noble châtelain!
+(Fidès à gauche, au milieu des paysans leur fait honte de leur lâcheté, les supplie de défendre Berthe, et de réclamer justice pour elle. Les paysans excités par ses reproches s'avancent d'un air résolu et menaçant vers leur seigneur, qui, sans les voir, cause avec ses amis. A leur approche Frédéric se retourne; ses vassaux s'arrêtent interdits et tremblants,)
+
+BERTHE E FIDÈS
+(DEUXIÈME COUPLET)
+Vassale de votre domaine,
+Je suis sans fortune et sans bien
+Jean, que son amour entraine,
+Veut m'épouser, moi qui n'ai rien!
+Voici sa mère qui réclame
+Pour son fils, ma main et mon cœur...
+Permettez-moi d'être sa femme
+Le voulez-vous, mon bon seigneur?
+Mon doux seigneur!
+
+LE COMTE D'OBERTHAL
+(s'avançant sur eux et les faisant reculer,)
+Croyez-vous, par hasard, m'inspirer des alarmes?
+Je l'ai dit, je le veux, moi seigneur châtelain!
+Vos cris sont moins puissants que Berthe et que ses larmes!
+Soumettez-vous d'abord, et nous pourrons après
+Céder aux pleurs, peut-être: — aux menaces, jamais!
+(regardant Berthe avec amour.)
+Eh quoi, tant de candeur, d'attraits et d'innocence
+Seraient perdus pour nous et quitteraient ces lieux!
+Non; ta beauté mérite un sort plus glorieux.
+Pour toi, pour ton bonheur, usant de ma puissance
+Je refuse.
+
+CORO
+(paysans)
+(poussant un cri d'indignation,)
+Grands dieux!
+
+BERTHE
+(se jetant dans les bras de Fidès.)
+quel malheur!
+
+FIDÈS
+(s'élançant au milieu des paysans,)
+quelle horreur! horreur!
+
+LE COMTE D'OBERTHAL
+(à ses amis,)
+C'est à moi qu'appartient tant de grâce et de charmes;
+Mon cœur à son aspect bat d'un transport soudain.
+(Pendant ces derniers vers, de jeunes pages de la suite d'Oberthal ont entouré Berthe et Fidès, qu'ils entraînent dans le château. Frédéric et ses amis les suivent, et derrière eux se referment les portes du château. Les paysans, muets de surprise et de frayeur, se retirent en silence et la tête baissée, Tout à coup on entend dans le lointain le psaume des anabaptistes. Ceux-ci paraissent au fond du théâtre; le peuple court devant d'eux et se prosterne à leurs pieds sur les marches de l'escalier, tandis que Zacharie, Jonas et Mathisen menacent du regard et du geste le château d'Oberthal)
+
+# Acte deuxième
+(L'auberge de Jean et de sa mère dans les faubourgs de la ville de Leyde, Porte au fond, et croisées donnant sur la campagne. Portes à droite et à gauche. On entend au-dehors un air de valse. Jean, tenant des brocs qu'il pose sur une table, sort de la chambre à droite, et va ouvrir les portes du fond; il aperçoit devant cette porte et devant la croisée, des paysans et des paysannes qui s'amusent à valser, et qui, toujours en valsant, entrent dans l'intérieur de la taverne; plusieurs se mettent à des tables et chantent le chœur suivant, tandis que les autres continuent toujours leurs danses.)
+
+## Scène première
+CORO
+La valse a mes amours!
+Peine ou beauté cruelle,
+Tout s'étourdit par elle.
+Demain, danseurs joyeux,
+Nous valserons bien mieux.
+Demain Jean se marie
+A Berthe son amie!
+Valsons, valsons toujours,
+Pour lui, pour ses amours!
+
+CORO
+(plusieurs danseurs, s'arrêtant fatigués.)
+Allons, Jean, de la bière!
+
+JEAN DE LEYDE
+(leur en versant)
+Voici, mes amis!
+(Remontant le théâtre et regardant vers la porte du fond,)
+Le jour baisse et ma mère
+Bientôt sera de retour
+ma fiancée...... O Berthe! ô mon amour!
+(Pendant ce temps, Jonas, Mathisen et Zacharie sont entrés dans la taverne en s'approchant d'une table où sont assis plusieurs paysans.)
+
+CORO
+(l'un d'eux s'adressant à Jonas.)
+Buvez-vous?
+
+JONAS
+Volontiers!
+
+JEAN DE LEYDE
+(à part et regardant toujours le fond du théâtre.)
+Quand le bonheur m'attend,
+vient donc en mon cœur ce noir
+
+JONAS
+(regardant Jean qu'il n'a pas encore vu)
+O ciel!
+
+MATHISEN E ZACHARIE
+Qu'avez-vous donc?
+
+JONAS
+ces traits... c'est frappant!!
+
+ZACHARIE
+(avec étonnement..)
+En effet....
+
+MATHISEN
+même.
+
+JONAS, MATHISEN E ZACHARIE
+(à voix basse,)
+La ressemblance est inouïe!
+
+JONAS
+Et devant moi, vivant, j'ai cru voir, à son air,
+David, le roi David, qu'on adore à Munster!
+
+MATHISEN
+Ce tableau qu'on révère en notre Westphalie,
+Et qui fait tous les jours des miracles....
+
+JONAS
+(lui faisant signe de se taire, et s'adressant à des paysans qui sont à gauche,)
+Amis!!
+Amis!
+(Leur montrant Jean qui, rêveur, ne les regarde pas.)
+Quel est cet homme?
+
+CORO
+(un paysan)
+Jean, le maître du logis!
+Son cœur est excellent, et son bras est terrible!
+
+JONAS
+(toujours à demi-voix au paysan.)
+Il est brave?
+(de même)
+Il s'exalte?
+
+CORO
+(le paysan)
+Aisément!
+Il sait par cœur toute la Bible!
+
+JONAS
+(JONAS, ses deux compagnons, s'asseyant près de la table à gauche, à demi-voix,)
+Amis! n'est-ce pas là l'apôtre qu'il nous faut?
+Celui qu'à nous aider appelle le Très-Haut!!
+
+ZACHARIE
+jeune homme....
+(Ils continuent à causer à voix basse; pendant ce temps les paysans reprennent le chœur et la valse.)
+
+JEAN DE LEYDE
+La nuit déjà couvre la terre,
+Et chez soi le repos est doux;
+J'attends Berthe et ma mère;
+Partez, amis, retirez-vous!
+
+CORO
+Partons; il attend sa belle!
+Son cœur bat d'amour et d'espoir;
+Partons! Qu'il reste avec elle!
+Bonsoir, ami, bonsoir!
+(Ils sortent tous en valsant, et la valse continue encore dans le lointain, après qu'ils sont partis, Restent en scène les trois anabaptistes, et Jean qui va s'asseoir, rêveur, près de la table à droite.)
+
+## Scène II
+(MATHISEN, ZACHARIE se lèvent et s'approchent de JEAN.)
+
+JONAS
+(lui frappant sur l'épaule..)
+Ami Jean, quel nuage obscurcit ta pensée?
+
+JEAN DE LEYDE
+J'attends ma mère avec ma fiancée:
+Leur retard m'inquiète, et déjà l'autre nuit
+Un sinistre présage a troublé mon esprit!
+
+JONAS, MATHISEN E ZACHARIE
+Qu'est-ce donc?.. parle...... ami!
+
+JEAN DE LEYDE
+Qu'ici votre science
+Éclaire par pitié ma faible intelligence
+Sur mille objets bizarres et confus,
+Et que deux fois en dormant j'ai revus!
+Sous les vastes arceaux d'un temple magnifique,
+J'étais debout!.. le peuple à mes pieds prosterné,
+Et du bandeau royal mon front était orné!
+Mais pendant qu'ils disaient, dans un pieux cantique,
+C'est David! le Messie...... et le vrai fils de Dieu!
+Je lisais sur le marbre, écrits en traits de feu:
+Malheur à toi!!! Ma main voulait tirer mon glaive,
+Mais un fleuve de sang et m'entoure et s'élève,
+Pour le fuir, sur un trône en vain j'étais monté;
+Et le trône et moi-même il a tout emporté!!!
+Au milieu des éclairs, au milieu de la flamme,
+Pendant qu'aux pieds de Dieu Satan traînait mon âme,
+S'élevait de la terre une clameur: " Maudit!!
+Qu'il soit maudit! "
+Mais vers le ciel et dans l'abîme immense
+Une voix s'éleva qui répéta: " Clémence!
+Clémence! "
+Et ce cri fut le seul que le ciel entendit!!
+
+(Ensemble)
+
+JONAS, MATHISEN E ZACHARIE
+Calme-toi, calme ta crainte!
+Des élus la marque sainte
+Sur ton front se trouve empreinte
+Et sur toi veillent les cieux!
+Sur ce songe prophétique,
+Sur le sort qu'il pronostique,
+Le ciel même à nous s'explique....
+L'avenir s'offre à nos yeux!
+
+JONAS
+Oui, la lumière céleste
+Nous guide et ne nous trompe pas!
+Jean!.. tu régneras!
+
+JONAS, MATHISEN E ZACHARIE
+Jean!.. tu régneras!!
+
+JONAS
+Dieu par notre voix te l'atteste!
+
+JONAS, MATHISEN E ZACHARIE
+Jean!.. tu régneras!
+
+JEAN DE LEYDE
+Moi, mes amis! vous n'y pensez pas!
+(ROMANCE.)
+(1er COUPLET.)
+Il est un plus doux empire
+Auquel dès longtemps j'aspire!!
+Toi, mon bien, mon seul bonheur!
+Si je règne sur ton cœur,
+Pour moi le plus beau royaume
+Ne vaut pas ce toit de chaume,
+Doux asile du plaisir,
+Où je veux vivre et mourir,
+Où Berthe sera toujours
+Et ma reine et mes amours!
+
+JONAS, MATHISEN E ZACHARIE
+Ah! quelle folie extrême!!
+Dédaigner le rang suprême!!
+Marche avec nous, suis nos pas
+Et bientôt tu régneras.
+
+JEAN DE LEYDE
+(2e COUPLET.)
+(montrant la porte à gauche,)
+Au lieu de pompe royale,
+Pour sa chambre nuptiale,
+J'ai cueilli la fleur des champs!
+C'est ce soir que je l'attends!!
+(Avec amour.)
+Ce soir au plus beau royaume,
+Je préfère l'humble chaume,
+Doux asile du plaisir,
+Où je veux vivre et mourir,
+Où Berthe sera toujours
+Et ma reine et mes amours!
+
+(Ensemble)
+
+JEAN DE LEYDE
+O joie! ô bonheur suprême!
+D'être aimé de ce qu'on aime,
+Je ne veux qu'elle ici bas!
+Loin de moi, portez vos pas!
+
+JONAS, MATHISEN E ZACHARIE
+Ah! quelle folie extrême!
+Dédaigner le rang suprême!!
+Marche avec nous, suis nos pas
+Et bientôt tu régneras!
+(Les anabaptistes sortent,)
+
+## Scène III
+JEAN DE LEYDE
+(seul..)
+Ils partent!.. grâce au ciel!.. leur funeste présence
+M'empêchait d'être heureux!
+(Remontant le théâtre,)
+Oui, demain, quand j'y pense,
+Demain mon mariage!... Ô riant avenir!..
+(S'approchant de la porte et des croisées du fond.)
+Eh!! mais, quel bruit...... retentit à cette heure!
+De loin d'ici n'entends-je pas
+Le galop des coursiers, les armes des soldats?
+Qui peut les amener dans mon humble demeure?
+
+## Scène IV
+(BERTHE, entrant en courant, pâle, nus pieds échevelée; elle court se jeter dans les bras de Jean.)
+
+JEAN DE LEYDE
+(poussant un cri)
+Berthe!.. ma bien aimée! ah! d'où vient ton effroi?
+
+BERTHE
+Des fureurs d'un tyran.. sauve-moi..... défends-moi!..!..
+fuir ses regards!..
+(JEAN lui montre sous l'escalier un enfoncement caché par)
+
+JEAN DE LEYDE
+(à Berthe avec désespoir.)
+
+BERTHE
+(près de l'escalier, et pendant que Jean regarde avec crainte au dehors.)
+D'effroi, je tremble encore!!
+Au trépas viens m'arracher,
+Dieu puissant, toi que j'implore!!
+A leurs yeux viens me cacher.
+(Un sergent et des soldats paraissent à la porte du fond, Berthe se cache dans l'enfoncement à droite.)
+(LES PRÉCÉDENTS, UN SERGENT D'ARMES ET DES SOLDATS.)
+
+LE SERGENT
+Par l'ordre de mon maître, et non loin de ces rives,
+Au château de Harlem, je menais deux captives,
+Quand près de ta chaumière, et dans un bois épais
+Dont les sombres détours l'ont cachée à ma vue,
+L'une soudain a fui!.. qu'est-elle devenue?
+Réponds?
+
+JEAN DE LEYDE
+Je n'en sais rien!..
+
+LE SERGENT
+(le regardant,)
+Si vraiment, tu le sais,
+Te taire est déjà trop d'audace!.…..
+Tu me la livreras!
+
+JEAN DE LEYDE
+(avec indignation,)
+Moi! moi! plutôt mourir!
+
+LE SERGENT
+(avec dédain,)
+Que m'importent tes jours? que veux-tu que j'en fasse?
+Mais ta mère, à l'instant à tes yeux va périr
+Si tu ne parles pas.
+(Le sergent remonte le théâtre et fait signe à ses soldats d'amener Fidès. Pendant ce temps Berthe, pale et tremblante, entr'ouvre le rideau à droite. Jean fait un pas vers elle, mais en ce moment on à trainé Fidès à la porte du fond, elle tombe à genoux en étendant les bras vers son fils; des soldats lèvent la hache sur sa tête. Jean se retourne et l'aperçoit; il pousse un cri, s'élance vers Berthe, la fait passer devant lui au moment où le sergent redescend le théâtre,)
+
+JEAN DE LEYDE
+(étendant ses mains suppliantes)
+Ma mère!!! grâce!!.. grâce!..!..
+
+LE SERGENT
+(souriant,)
+Ah!! le moyen est bon!.. vois! choisis?…
+
+JEAN DE LEYDE
+Ah!! tyran!!!!!!
+(Il reste quelques instants la tête cachée entre ses mains, et l'orchestre exprime les combats qui se livrent en lui,)
+
+LE SERGENT
+(voyant qu'il hésite,)
+Eh bien!
+
+JEAN DE LEYDE
+(relevant la tête avec fureur..)
+Va-t'en!..!.… va-t'en!..!..
+Par le ciel ou par satan.
+Va-t'en! Va-t'en!!
+Qu'entre nous deux, le ciel juge et décide,
+Et qu'il fasse sur toi tomber le parricide!
+(Le sergent reçoit dans ses bras Berthe à moitié évanouie; ses soldats l'entraînent, et Jean tombe hors de lui, sur la chaise à droite, près de la table. Fidès, qu'on a laissée libre, redescend le théâtre en chancelant..)
+
+## Scène V
+(JEAN, FIDÈS.)
+
+JEAN DE LEYDE
+(revenant à lui et se rappelant ce qui vient de se passer.)
+Ah! qu'ai-je dit! plutôt la mort. je la préfère,
+Courons!.…
+
+FIDÈS
+(tombant à ses genoux qu'elle embrasse.)
+Mon fils! mon fils! sois béni dans ce jour!
+Ta pauvre mère
+Te fut plus chère
+Que Berthe et que ton amour!
+Tu viens de donner pour ta mère
+Plus que ta vie, en donnant ton bonheur!
+Que jusqu'au ciel s'élève ma prière,
+Et sois béni, mon fils, béni dans le Seigneur!
+
+JEAN DE LEYDE
+(froidement.)
+Oui! j'ai fait mon devoir!
+
+FIDÈS
+(le regardant)
+O mortelles alarmes!
+Quel air morne et glacé! dans tes yeux point de larmes!
+Ta douleur n’ose-t-elle éclater devant moi?
+Mais, moi je viens, mon fils, pour pleurer avec toi!
+
+JEAN DE LEYDE
+(froidement.)
+A quoi bon murmurer et se plaindre, ma mère?
+Il faut bien obéir aux nobles, aux seigneurs;
+Nos femmes et nos biens, nos enfants sont les leurs!
+Nous devons, sous le joug, nous courber et nous taire.
+
+FIDÈS
+Je n'aime pas, mon fils, t’entendre ainsi parler!
+Quelque sombre projet t'agite?
+
+JEAN DE LEYDE
+Non, ma mère!
+Il est tard!.. le repos est pour vous nécessaire!...
+(Avec impatience.)
+Laissez-moi!
+Je le veux!
+
+FIDÈS
+Ah! tu me fais trembler!
+Je te laisse!
+(Avec tendresse.)
+A demain!
+
+JEAN DE LEYDE
+(d'un air froid et calme)
+A demain!
+(Fidès entre dans la chambre à droite.)
+(Avec force.)
+O furies!
+Qui déchirez mon cœur, venez, guidez mon bras!
+Le ciel ne tonne pas sur ces têtes impies!
+A moi donc de punir, à moi donc leur trépas!
+Qui faut-il immoler?.. qui frapper?.. tous!!! je jure
+De laver dans leur sang ma honte et mon injure!
+Dans leur sang! mais comment?..
+(On entend dans le fond le psaume des trois anabaptistes.)
+Ah! c'est Dieu qui m'entend!.…. Dieu qui me les envoie
+Pour servir ma vengeance et me livrer ma proie!
+(Il va à la porte du fond qu’il ouvre doucement.)
+
+## Scène VI
+(JONAS, MATHISEN, ZACHARIE, JEAN)
+
+JEAN DE LEYDE
+(à demi-voix.)
+Entrez; ma mère dort! entrez et parlez bas.
+Dans mes rêves tantôt, lisant le rang suprême,
+Ne m'avez-vous pas dit: suis-nous! tu régneras?
+
+JONAS
+Et nous t’offrons encore un diadème!
+
+JEAN DE LEYDE
+Roi!
+
+JONAS
+Gémissant sous le joug et sous la tyrannie,
+Nos frères d'Allemagne attendent le Messie
+Qui doit briser leurs fers! prêts à se soulever
+Au seul nom du prophète
+Que Dieu leur a promis, et que j’ai su trouver!
+
+JEAN DE LEYDE
+Que dites-vous?
+
+JONAS
+Le ciel dont je suis l'interprète,
+Le ciel nous a lui-même, à des signes certains,
+Révélé cet élu marqué par les destins!
+Jean! Dieu t'appelle! Jean! le ciel cette nuit même
+Ne t’a-t-il pas dicté sa volonté suprême!
+
+JEAN DE LEYDE
+(troublé)
+Tu dis vrai!
+
+JONAS
+Bien souvent te brisant sous sa loi,
+N'est-ce pas son esprit qui s'empare de toi?
+
+JEAN DE LEYDE
+Tu dis vrai!
+
+JONAS
+Ne sais-tu pas qu'en France, une chaste héroïne
+Qu’inspiraient, comme toi, de saintes visions,
+Jeanne d'Arc a sauvé son pays.
+
+JEAN DE LEYDE
+Oui, marchons
+Sur nos tyrans la vengeance divine!
+
+JONAS
+Viens alors, viens avec nous, mon frère
+Au nom d'un dieu vengeur,
+
+(Ensemble)
+
+ZACHARIE
+Oui! c'est Dieu qui t’appelle et t’éclaire!
+A tes yeux a brillé sa lumière,
+En tes mains il remet sa bannière.
+Avec elle apparais dans nos rangs,
+Et des grands cette foule si fière
+Va par toi se réduire en poussière,
+Car le ciel t'a choisi sur la terre
+Pour frapper et punir les tyrans!
+
+JEAN DE LEYDE
+(à demi-voix.)
+Oui! le Dieu qui m'appelle et m'éclaire
+A souvent dans la nuit solitaire
+A mes yeux fait briller sa lumière!
+O mon Dieu! j'obéis, je me rends!
+Oui! j'irai sous la sainte bannière
+A la voix les réduire en poussière!
+Car ton bras m'a choisi sur la terre
+Pour frapper et punir les tyrans!
+
+JONAS, MATHISEN E ZACHARIE
+O sainte extase
+Qui nous embrase
+D'un vain amour brise les nœuds
+Viens! Dieu t’appelle,
+Palme immortelle,
+Pour toi descends du haut des cieux!
+
+ZACHARIE
+Envoyé du ciel, songe bien désormais
+
+JEAN DE LEYDE
+(aux trois anabaptistes)
+Un seul... un seul instant de grâce!
+
+JONAS, MATHISEN E ZACHARIE
+Que tout lien terrestre est brisé pour jamais!
+
+tu ne verras plus ton foyer ni ta mère!
+Voici l'heure!.. viens, suis nos pas
+
+JEAN DE LEYDE
+mère! Prêt à partir, qu'au moins son fils l'embrasse
+(Il fait un pas dans la chambre et revient vivement.)
+
+MATHISEN
+Elle n'est plus pour toi qu'une étrangère!
+
+JEAN DE LEYDE
+Non, si je l'embrassais, je ne partirais pas!
+Adieu, tout mon bonheur!
+
+JONAS
+ou renonçons, amis, à nos projets!
+
+JEAN DE LEYDE
+sans voir ma mère!
+
+JONAS E MATHISEN E ZACHARIE
+(à demi-voix et l'entraînant.)
+Et la vengeance!
+Et l'espérance
+De voir tomber nos oppresseurs!
+Il le faut, Dieu le veut!
+faut, Dieu le veut:
+
+JEAN DE LEYDE
+(entraîné par eux et tendant les bras vers la chambre à droite et à demi-voix.)
+Ma mère!
+Ah! pour grâce dernière
+
+JONAS E MATHISEN E ZACHARIE
+(l'entraînant toujours.)
+Et la couronne
+Que le ciel donne
+A ses élus, à ses vengeurs!
+
+JEAN DE LEYDE
+(CAVATINE)
+de m'éloigner que je la voie encor!
+(S'approchant de la porte à droite.)
+Du silence!.. elle dort!
+(Il avance la tête et écoute.)
+pendant son sommeil, murmure une prière!
+(de même, Écoutant plus attentivement.)
+Ma mère!
+pour moi qu'elle prie!
+(ENSEMBLE)
+(Écoutant et répétant à mesure les paroles.)
+Oui, pour moi son enfant!
+
+JONAS E MATHISEN E ZACHARIE
+O sainte extase
+Qui nous embrase
+
+JEAN DE LEYDE
+son enfant la fuit et la délaisse!..
+non... partez sans moi! je reste à sa vieillesse!
+mère est le seul bien qui me reste à présent!
+
+JONAS E MATHISEN E ZACHARIE
+Viens le guider dans les combats!
+(à demi-voix.)
+Oui, Dieu t'appelle
+Et la vengeance!!!
+Soldat fidèle
+Et l'espérance
+Entends sa voix et suis nos pas!
+De voir tomber nos oppresseurs!
+Viens, suis nos pas!
+
+JEAN DE LEYDE
+(regardant toujours à droite avec douleur et regret.)
+(que l'on entraîne.)
+mère! Adieu, ma mère
+(de même.)
+Et ma chaumière!
+Je ne dois plus vous voir, hélas!
+
+JONAS E MATHISEN E ZACHARIE
+Et la couronne
+Que le ciel donne
+À ses élus! à ses vengeurs!
+
+JEAN DE LEYDE
+O mon village!
+O douce image!
+(de même.)
+Oui, dans mon cœur tu resteras!
+mère!
+(Ils entraînent Jean, la toile tombe.)
+
+# Acte troisième
+(Le camp des anabaptistes dans une forêt de la Westphalie. En face du spectateur, un étang glacé qui s'étend à l'horizon, et se perd dans les brouillards et les nuages. A droite et à gauche, une antique forêt dont les arbres bordent un côté de l'étang; de l'autre côté de l'étang, les tentes des anabaptistes. Le jour est sur son déclin. On entend dans le lointain un bruit de combat qui augmente et se rapproche. Des soldats anabaptistes se précipitent sur le théâtre par la droite; des femmes et des enfants sortant du camp, accourent à leur rencontre au moment où un autre groupe de soldats entre par la gauche, traînant, enchaînés, plusieurs prisonniers, hommes et femmes richement vêtus, hauts barons et dames châtelaines des environs, un moine, des enfants, etc.)
+
+## Scène première
+CORO
+(Les anabaptistes.)
+Du sang! que Judas succombe!
+Du sang! dansons sur leur tombe!
+Du sang! voilà l'hécatombe
+Que Dieu vous demande encor!
+Frappez l'épi dès qu'il s'élève
+Frappez le chêne dans sa sève
+Qu'ils tombent tous sous notre glaive,
+Car Dieu l'a dit, Dieu veut leur mort!
+
+TUTTI
+(levant leurs bras au ciel.)
+Gloire au Dieu des élus!
+
+CORO
+(Les anabaptistes.)
+Du sang! que Judas succombe!
+Du sang! dansons sur leur tombe!
+Etc., etc.
+(Les femmes et les enfants dansent autour des prisonniers qu'on a amenés au milieu du théâtre et qui tombent à genoux; les haches sont levées sur leurs têtes.)
+
+## Scène II
+(LES PRÉCÉDENTS, MATHISEN)
+
+MATHISEN
+(se plaçant devant les prisonniers et s'adressant aux soldats.)
+Arrêtez!
+
+CORO
+(Des chefs anabaptistes, à Mathisen.)
+Quoi! ton cœur connaît la pitié!
+
+MATHISEN
+(prenant Zacharie à part.)
+(montrant les prisonniers.)
+Mais ces nobles seigneurs peuvent payer rançon
+Qu'on les épargne!..
+
+CORO
+Il a raison!…
+(On emmène les prisonniers vers le camp qui est à gauche. En ce moment on entend, vers la droite, une marche brillante. C'est Zacharie revenant du combat avec un groupe d'anabaptistes.)
+
+## Scène III
+(LES PRÉCÉDENTS, ZACHARIE, SOLDATS ANABAPTISTES)
+
+ZACHARIE
+Aussi nombreux que les étoiles
+Ou bien que les flots de la mer,
+En chasseurs, qui tendraient leurs toiles
+Contre les aigles du désert,
+Vers nos phalanges immortelles,
+Venaient les païens courroucés!…
+Où donc sont-ils, les infidèles?
+Où donc sont-ils?.. Ils ont fui, dispersés!
+Comme le sable, au désert! Dispersés!
+Dispersés!
+Tous, dispersés!
+Couvrant les monts, couvrant les plaines,
+Leurs chars qu'on voyait défiler,
+Pour nous lier traînaient des chaînes,
+Des roseaux pour nous flageller!
+Pour nous punir, pauvres esclaves,
+Ces vaillants guerriers sont venus!
+Où sont-ils, ces guerriers si braves
+Où donc sont-ils? Ils ne sont plus!
+
+CORO
+(Peuple.)
+Et les méchants couvraient la terre,
+Et leurs forfaits sont expiés!
+Et le prophète en sa colère,
+Les renversa tous sous nos pieds!
+(A la fin de ce couplet, les soldats anabaptistes, accablés de fatigue, se sont assis ou étendus sur la neige pour se reposer.)
+
+MATHISEN
+(La nuit commence à descendre sur la forêt; les paysans et paysannes ont repris leurs patins, et on les voit au loin disparaître sur l'étang glacé.)
+Voici la fin du jour! Nos fidèles soldats
+Depuis l'aurore ont tous combattu!..
+
+ZACHARIE
+(aux anabaptistes.)
+Livrez-vous au repos, frères, voici la nuit.
+Pour la gloire!
+(Les anabaptistes s'éloignent. On place des sentinelles; des patrouilles partent pour voler autour du camp.)
+
+MATHISEN
+Aux estomacs à jeun elle ne suffit pas,
+
+ZACHARIE
+Voici venir pour eux les fruits de la victoire!
+Sur cet étang glacé, de tous les environs,
+De nombreux pourvoyeurs, le front haut, le pied leste,
+Accourent vers le camp:
+C'est la manne céleste
+Qui vient réconforter nos pieux bataillons.
+(On voit dans le fond du théâtre, défiler, sur l'étang glacé, des traîneaux attelés de chevaux, des petites voitures à quatre roues chargées de provisions: la fermière est assise sur la banquette de devant, et un homme debout, derrière elle, pousse le traîneau. Des hommes, des femmes et des enfants, portant sur leur tête des paniers ou des pots de lait, sillonnent l'étang glacé dans tous les sens et abordent auprès du camp.)
+
+CORO
+(Anabaptistes.)
+Voici les laitières,
+Lestes et légères,
+Sur leurs têtes fières,
+Portant leurs fardeaux;
+Leurs pieds avec grâce
+Effleurant la glace
+Sans laisser de trace
+Glissent sur les flots.
+
+CORO
+(Paysans et paysannes.)
+Pour vous nous quittons nos cabanes,
+Pour vous servir nous venons en ce lieu!
+Achetez! achetez! loin de nous les profanes!
+Nous ne vendons qu'aux soldats du vrai Dieu!
+
+CORO
+(Anabaptistes.)
+Voici les fermières,
+Lestes et légères,
+Etc., etc.
+(Les anabaptistes courent recevoir les provisions qu'on leur apporte et offrent en échange aux pourvoyeurs et aux jeunes filles des étoffes précieuses, des vases de prix, entassés dans le camp. Les jeunes filles, ont défait leurs patins, se mettent à danser, pendant que les soldats anabaptistes, qui se sont assis, boivent et mangent, servis par leurs femmes et leurs enfants.)
+(Le théâtre change et représente la tente de Zacharie, une table, des sièges, etc., etc.)
+
+## Scène IV
+(ZACHARIE, MATHISEN, entrant ensemble par l'ouverture que les rideaux relevés forment au fond de la tente.)
+
+ZACHARIE
+(allant à lui.)
+Ainsi que je l'avais prescrit,
+Tu reviens de Munster!…
+
+MATHISEN
+J'ai sommé de se rendre
+Son gouverneur, le vieil Oberthal!
+
+ZACHARIE
+Qu'a-t-il dit?
+
+MATHISEN
+Le château de son fils, par nous réduit en cendre
+L'a rendu furieux; il ne veut rien entendre!
+
+ZACHARIE
+L'impie!…
+Il a beau faire, il cédera bientôt!
+
+MATHISEN
+Oui, mais en attendant, si Munster nous résiste,
+C'en est fait, dès demain, du dogme anabaptiste,
+Car l'empereur accourt!
+
+ZACHARIE
+Il faut donner l'assaut!
+Prends trois cents de nos gens! saisissons l'avantage
+De la nuit....
+
+MATHISEN
+(hésitant.)
+Mais pourtant...
+
+ZACHARIE
+C'est l'arrêt du Très-Haut!!
+C'est l'ordre du prophète! Enflamme leur courage!
+Promets-leur, en son nom, la gloire et le pillage!
+(prenant à part Mathisen.)
+Et toi pendant ce temps.
+(Il lui parle bas et lui remet un papier cacheté.)
+Va! tu m'entends!
+(Mathisen sort par la droite.)
+
+## Scène V
+ZACHARIE
+(regardant du côté où est la tente du prophète.)
+Idole populaire! utile à nos desseins,
+Et qu'après le succès renverseront nos mains!…
+J'ignore quel projet. quel remords le tourmente;
+Mais Jean depuis hier, retiré sous sa tente,
+Refuse de paraître!..
+
+## Scène VI
+ZACHARIE
+Du reste chrétien
+(JONAS ET PLUSIEURS SOLDATS SE PRÉSENTENT A L'ENTRÉE DE LA TENTE, AMENANT LE COMTE D'OBERTHAL.)
+reste, en chrétien frère, frère,
+
+ZACHARIE E MATHISEN
+(allant à la table et versant du vin dans trois verres.)
+
+JONAS
+(s'adressant à Zacharie.)
+Versez, versez, frères!
+Le doux choc des verres
+Fait les cœurs sincères
+Et les vrais amis!
+Un voyageur errant
+nous avons surpris aux environs du camp!
+
+LE COMTE D'OBERTHAL
+(avec embarras. A part.)
+dans la nuit et dans ce bois immense...
+Prudence et mystère...
+
+JONAS
+Est-il bien sincère?
+Si par un faux frère
+Nous étions trahis!!
+Il venait, a-t-il dit, se joindre à nous
+
+ZACHARIE
+Avance!
+
+LE COMTE D'OBERTHAL
+(à part.)
+Infâme repaire!
+
+ZACHARIE
+Est-ce vrai qu'en nos rangs tu venais t'engager?
+
+LE COMTE D'OBERTHAL
+(à part.)
+Race sanguinaire,
+Au ciel et sur terre
+Soyez tous maudits!
+Laissons-lui son erreur! seul moyen, je le pense,
+pénétrer plus tard à Munster sans danger!
+J'y consens, mon frère.
+Oui, le ciel m'éclaire:
+Sous votre bannière
+Sous votre bannière
+Je dois être admis!
+Que faut-il faire?
+
+JONAS
+Tu veux le savoir?
+
+LE COMTE D'OBERTHAL
+Je veux le savoir!
+
+JONAS
+Puisque tu persistes,
+Des anabaptistes
+Pour prendre Munster l'invincible,
+Avec nous à l'instant tu marcheras!
+
+LE COMTE D'OBERTHAL
+J'irai! J'irai!!
+
+JONAS
+(va chercher au fond de la tente un broc et des verres qu'il place sur la table.)
+
+LE COMTE D'OBERTHAL
+Qui?
+
+ZACHARIE
+Le vieil Oberthal!
+
+LE COMTE D'OBERTHAL
+(à part.)
+Mon père!...
+
+JONAS
+(lui versant à boire.)
+Massacré!
+
+LE COMTE D'OBERTHAL
+(à part.)
+Juste ciel!...
+
+JONAS
+Et son fils, si nous pouvons le prendre,
+Aux créneaux des remparts par nous sera pendu!
+
+ZACHARIE
+Le paysan et sa cabane
+En tout temps tu respecteras!
+
+LE COMTE D'OBERTHAL
+Je le jure!
+
+JONAS
+Abbaye ou couvent profane
+Par le feu tu purifieras!
+
+LE COMTE D'OBERTHAL
+Je le jure!
+
+JONAS
+Tu le jures?…
+Ou baron, ou marquis ou comte,
+Au premier chêne tu pendras!!
+
+LE COMTE D'OBERTHAL
+(avec indignation.)
+Qui? moi?
+
+ZACHARIE
+(avec colère.)
+Par la Bible, veux-tu
+Jurer avec nous de le pendre?
+
+LE COMTE D'OBERTHAL
+Je le jure!
+
+ZACHARIE
+que soit leur compte,
+leurs beaux écus d'or tu prendras!
+
+LE COMTE D'OBERTHAL
+Je le jure!…
+
+JONAS E ZACHARIE
+C'est bien!… c'est entendu!
+(ENSEMBLE)
+Verse, verse, frère,
+Puisque Dieu t'éclaire;
+Sous notre bannière
+Tu seras admis!
+Embrassons-nous, frères,
+Le doux choc des verres,
+Fait les cœurs sincères
+Et les vrais amis!
+Le ciel nous éclaire!
+Réjouis-toi, frère,
+A notre bannière
+Que tu vois d'ici.
+O destin prospère,
+Tu seras, j'espère, j'espère,
+Pendu par un frère
+Et par un ami!
+
+LE COMTE D'OBERTHAL
+Verse, verse, frère,
+Oui, le ciel m'éclaire;
+Sous votre bannière
+Je dois être admis!
+O Dieu tutélaire
+Châtiera, j'espère
+De pareils bandits!
+(A part.)
+Infâme repaire,
+Race sanguinaire,
+O Dieu tutélaire,
+Au ciel et sur terre
+Ta juste colère
+Soyez tous maudits!
+Châtiera, j'espère,
+De pareils bandits!
+
+ZACHARIE
+(à Jonas.)
+Mais pourquoi dans l'ombre
+Demeurer ainsi?
+Chassons la nuit sombre
+Qui nous couvre ici.
+
+JONAS
+(Tirant de sa poche un briquet qu'il se met à battre.)
+La flamme scintille,
+Et grâce à ce fer,
+Du caillou pétille
+Et jaillit l'éclair.
+(Il allume une lampe qui est sur la table.)
+O douce rencontre,
+Qui sans doute ici
+L'un à l'autre montre
+Les traits d'un ami!
+(Les soldats qui étaient en sentinelles à la porte de la tente sont accourus au bruit et entraînent Oberthal.)
+
+ZACHARIE
+Qu'on le mène au supplice!...
+(Réfléchissant.)
+Ah! qu'un moine l'escorte!
+
+JONAS
+Sans consulter le prophète!
+
+ZACHARIE
+(avec impatience.)
+Il n'importe!
+(Apercevant Jean qui entre dans la tente par la droite.)
+C'est lui!... va-t'en.. va-t'en..
+(Jonas sort par le fond. Jean entre par la droite, l'air pensif et la tête baissée.)
+
+## Scène VII
+(A la lueur de la lampe qui vient de s'allumer tous trois se reconnaissent.)
+
+JONAS
+O ciel!!
+C'est lui!!
+
+LE COMTE D'OBERTHAL
+(à part.)
+Brigand!
+
+JONAS
+Oberthal!
+Cet infâme!
+
+LE COMTE D'OBERTHAL
+Mon sommelier, fils de satan!
+
+JONAS
+Mon ancien maître, mon tyran!
+
+LE COMTE D'OBERTHAL
+Vous! que tous deux l'enfer réclame
+
+JONAS
+Toi qui fis couler notre sang!
+
+ZACHARIE
+(s'approchant de Jean.)
+Quel air pensif et soucieux,
+Quand le guerrier prophète, inspiré par les cieux
+Apparaît dans sa gloire à l'Allemagne entière
+Comme l'ange vengeur que la France révère!…
+
+JEAN DE LEYDE
+Jeanne d'Arc sur ses pas fit naître des héros,
+Et je n'ai sur les miens traîné que des bourreaux!
+
+ZACHARIE
+Dans le sang des tyrans ils vengent nos injures!
+
+JEAN DE LEYDE
+(se parlant à lui-même et portant la main à son cœur.)
+Alors donc, ô mon cœur, d'où vient que tu murmures,
+Et pourquoi sous mes pieds cet abîme de feu?
+(A Zacharie.)
+Oui, je doute de vous, de moi-même et de Dieu.
+Je n'irai pas plus loin!
+
+## Scène VIII
+ZACHARIE
+Qu'oses-tu dire?
+(JEAN, OBERTHAL, Soldats au fond du théâtre en dehors de la tente.)
+
+JEAN DE LEYDE
+(à part, regardant Oberthal.)
+je veux voir ma mère!
+(A Oberthal.)
+Le ciel à moi te livre!
+
+ZACHARIE
+Ou plutôt son trépas!
+Car si tu la revois, ne t'en souvient-il pas.
+l'intérêt du ciel, à l'instant elle expire!
+
+LE COMTE D'OBERTHAL
+Il est juste!... mon crime
+A mérité la mort; du haut de mes créneaux,
+
+JEAN DE LEYDE
+(se levant et jetant son épée.)
+Pour m'immoler. d'abord reprenez donc ce fer!
+vous le rends, adieu! L'Allemagne enchaînée
+libre par mon bras; ma tâche est terminée!
+
+ZACHARIE
+a sacré dans Reims le roi qui lui fut cher;
+tu dois être un jour couronné dans Munster!
+
+JEAN DE LEYDE
+(avec force.)
+Ma tâche est terminée,
+n'irai pas plus loin!
+
+LE COMTE D'OBERTHAL
+Berthe, pure et chaste victime,
+Pour sauver son honneur, s'élança dans les flots!!
+
+JEAN DE LEYDE
+élança dans les flots!
+Morte!
+(avec fureur.)
+
+LE COMTE D'OBERTHAL
+Non!... et touché du remords qui m'accable,
+Dieu voulut épargner ce forfait au coupable!
+Des flots il sauva Berthe!
+
+JEAN DE LEYDE
+(vivement.)
+Et comment, parle?
+
+LE COMTE D'OBERTHAL
+Hier,
+Un de mes gens prétend l'avoir vue à Munster.
+
+ZACHARIE
+(derrière lui, à part et portant la main à son poignard.)
+Par Satan et l'enfer!…
+
+JEAN DE LEYDE
+(avec force.)
+A Munster! à Munster!
+
+## Scène IX
+LE COMTE D'OBERTHAL
+J'allais implorer d'elle
+Et du ciel mon pardon; en tes mains, me voilà!
+J'ai tout dit, frappe:
+(Le comte d'Oberthal la tête baissée, conduit par JONAS et des soldats, traverse le théâtre au fond en dehors de la tente. Le moine qui a paru à la première scène est à côté d'Oberthal et l'exhorte; à ses côtés deux soldats portent des torches.)
+
+JEAN DE LEYDE
+(aux soldats qui s'avancent la hache levée.)
+Épargnez l'infidèle!
+(se retournant, A part.)
+Berthe sur lui prononcera!
+
+TUTTI
+va ce prisonnier?
+
+JONAS
+A la mort!
+(Les soldats emmènent Oberthal.)
+
+## Scène X
+ZACHARIE
+(aux soldats.)
+Qu'il vous suive!
+
+JEAN DE LEYDE
+(seul.)
+(avec fierté.)
+Remparts, que ma pitié n'osait réduire en cendre,
+Vous, qui me cachez Berthe, il faudra me la rendre.
+Qui peut dire: Il mourra, si moi, je dis: Qu'il vive!
+Et vous, à qui je dois sa vie et mon bonheur,
+lui fais grâce!...
+Un aussi grand miracle ouvre mes yeux, Seigneur,
+(Reconnaissant à la lueur des torches Oberthal qui entre dans la tente, il recule avec horreur.)
+Et je ne doute plus!… Lumières éternelles,
+Je vous suis! Guidez-moi vers Munster
+
+ZACHARIE
+Oberthal!…
+(avec ironie.)
+
+## Scène XI
+ZACHARIE
+Ton courroux
+lui fait-il grâce encor?
+
+JEAN DE LEYDE
+Laisse-nous! laisse-nous!
+(Zacharie et Jonas sortent.)
+(MATHISEN accourant effrayé et entrant par la gauche de la tente.)
+
+MATHISEN
+O terreur!
+
+JEAN DE LEYDE
+Qu'est-ce donc? dans le camp, d'où vient cette rumeur?
+
+MATHISEN
+(effrayé, montrant Zacharie.)
+C'est lui
+
+JEAN DE LEYDE
+(à Zacharie, Jonas et Mathisen.)
+
+MATHISEN
+seul, peux désarmer ces cohortes rebelles,
+portes de Munster, des guerriers sont sortis,
+les nôtres par eux mis en fuite et détruits...
+
+JEAN DE LEYDE
+(adressant aux soldats.)
+Perfides que mon bras
+Devrait punir!... Et vous, insensés que vous êtes,
+Depuis quand au trépas ai-je voué vos têtes,
+Sans y marcher devant vous?
+Courons!..
+(Suivi de Mathisen, il se précipite par la gauche hors de la tente. Le théâtre change et représente de nouveau le camp des anabaptistes.)
+
+## Scène XII
+CORO
+(les soldats accourant en désordre.)
+Trahis, trahis,
+Par lui, Munster nous fut promis.
+Il dut par nous être conquis!
+Il nous disait: la palme est prête,
+quand il prédit sa conquête.
+Nos soldats lâchement
+Sont livrés à nos ennemis!
+mort! la mort au faux prophète!
+mort! la mort au faux prophète!
+(Jean paraît en ce moment.)
+
+JEAN DE LEYDE
+(s'adressant aux soldats.)
+Qui vous a, sans mon ordre, entraînés aux combats?
+
+CORO
+(montrant Mathisen.)
+C'est lui!
+
+JEAN DE LEYDE
+Du Dieu qui, dans ses mains, tenait les palmes prêtes
+Votre rébellion excita le courroux!
+Pour obtenir de lui la victoire… à genoux!
+Peuple impie, à genoux!
+Et sous son bras vengeur, coupables, courbez-vous.
+(Tous se mettent à genoux.)
+(PRIÈRE avec CHOEUR)
+
+TUTTI
+Seigneur, qui vois notre faiblesse,
+Dans la cendre mon front s'abaisse
+Car ton appui m'est retiré!
+Seigneur, exauce ma prière,
+Seigneur, apaise ta colère,
+Pardonne à ton peuple égaré!
+(On entend dans le lointain un bruit de clairons et de trompettes.)
+
+JEAN DE LEYDE
+Écoutez! écoutez! les clairons font entendre.
+Sur les murs de Munster, leurs défis orgueilleux!
+Dieu m'inspire.. Marchons!… sur vos fronts glorieux
+La victoire va descendre!
+
+CORO
+(Premier chœur.)
+Oui, c'est l'élu! c'est le fils du Seigneur!
+
+JEAN DE LEYDE
+(à part, avec amour.)
+Berthe sera sauvée!
+(Haut avec exaltation.)
+Oui, je serai vainqueur!
+
+CORO
+(Deuxième chœur.)
+Du haut des remparts de Munster
+Jaillissent la foudre et le fer!
+
+JEAN DE LEYDE
+(Avec un délire religieux et comme inspiré.)
+(HYMNE DE TRIOMPHE)
+Et toi qui m'apparais, Dieu puissant! Dieu vengeur!
+
+CORO
+le ciel fait, sur notre tête,
+Mugir et tomber la tempête!
+
+JEAN DE LEYDE
+et des anges,
+Je dirai les louanges
+Comme David ton serviteur!
+Car Dieu m'a dit: Ceins ton écharpe
+Et conduis-les dans le salut.
+(CAVATINE)
+Réveille-toi, ma harpe!
+Réveille-toi, mon luth!
+Victoire! c'est Dieu qui m'envoie;
+Que sa bannière se déploie,
+Que les monts tressaillent de joie
+Et disent la gloire des cieux!
+La main qui lance le tonnerre
+Réduit les remparts en poussière!
+L'Éternel est roi sur la terre,
+L'Éternel est victorieux!
+
+CORO
+Victoire! c'est Dieu qui l'envoie
+Que sa bannière se déploie,
+Que les monts tressaillent de joie
+Et disent la gloire cieux
+Réduit les remparts en poussière:
+L'Éternel est roi sur la terre
+L'Éternel est victorieux!
+
+JEAN DE LEYDE
+(Regardant le jour qui va paraître au fond.)
+En marche! en marche! et combattez sans crainte,
+Car Dieu nous suit de ses regards!
+En marche! en marche! et devant l'Arche sainte,
+Munster, tomberont les remparts!
+(L'armée des anabaptistes se range en bataille et commence par défiler. Dans ce moment, le brouillard qui couvrait l'étang et la forêt, se dissipe; le soleil brille et laisse apercevoir dans le lointain, au-delà de l'étang glacé, la ville et les remparts de Munster, que Jean leur montre de la main. L'armée pousse des cris de joie, et incline devant lui ses bannières. La toile tombe.)
+Guerriers, que la trompette
+Annonce leur défaite;
+Que le clairon répète mon chant
+triomphant
+
+# Acte quatrième
+
+(Une place publique de la ville de Munster. A droite, la porte de l'hôtel de ville de Munster; plusieurs marches y conduisent. Plusieurs rues aboutissent à la place publique. Au lever du rideau, plusieurs bourgeois, portant des sacs d'argent ou des vases précieux, montent les marches de l'hôtel de ville; d'autres descendent les mains vides. Plusieurs arrivent par les différentes rues, s'avancent au bord du théâtre et forment des groupes. Ils regardent autour d'eux avec inquiétude et se parlent à voix basse.)
+
+## Scène première
+(ENSEMBLE)
+
+CORO
+(à voix basse)
+Courbons notre tête,
+Craignons le trépas!
+Courbons notre tête!
+Craignons le trépas!
+(Voyant les soldats qui redescendent du palais et criant à haute voix:)
+(Voyant vers le fond une patrouille de soldats anabaptistes et criant à haute voix:)
+Vive le Prophète!
+Vivent ses soldats!
+Vive le Prophète!
+Vivent ses soldats!
+(A voix basse.)
+(A demi-voix sur le devant du théâtre.)
+A bas le Prophète!
+A bas le Prophète!
+A bas ses soldats!
+A bas les soldats!
+
+CORO
+(plusieurs bourgeois)
+Ils ont d'assaut pris notre ville,
+Nos murailles fument encor!
+Et chacun doit, bourgeois docile,
+Donner son argent et son or,
+Sinon la mort!
+
+TUTTI
+(avec terreur, à voix basse)
+la mort!
+
+## Scène II
+(Pendant ce dernier chœur, une mendiante est entrée et s'est assise sur une borne au fond du théâtre. Les bourgeois prêts à quitter la place publique s'approchent d'elle.)
+
+CORO
+(premier bourgeois)
+Assise sur cette humble pierre,
+Femme, que fais-tu là? redoute leur colère!
+
+FIDÈS
+(sortant la tête de son capuchon)
+Pourquoi? quels biens pourraient m'être ravis?
+Qu'a-t-on à perdre, alors qu'on a perdu son fils?
+
+CORO
+(un bourgeois, à un de ses voisins)
+quelle nouvelle?
+
+CORO
+(l'autre bourgeois)
+Elles sont des plus tristes!
+Prophète ou Satan qui vient pour nous damner,
+Dans nos murs va, dit-on, se faire couronner
+Comme roi des anabaptistes!
+
+CORO
+(bourgeois)
+es-tu sûr?
+Chacun le dit ici!
+Et quand donc?
+Aujourd'hui!
+
+(ROMANCE)
+(1er COUPLET)
+
+FIDÈS
+Donnez pour une pauvre âme,
+Ouvrez-lui le paradis!
+Donnez à la pauvre femme
+Qui prie, hélas! pour son fils!
+Au sein de votre richesse,
+Donnez, seigneur opulent!
+Donnez pour dire une messe,
+Hélas! à mon pauvre enfant!
+
+(2e COUPLET)
+
+FIDÈS
+J'ai faim, j'ai bien froid...! mais n'importe.
+tombe est plus froide encor!.…
+Et moi, bientôt glacée et morte.
+Qui donc priera pour mon sort!
+donnez pour son âme!
+Ouvrez-lui le paradis!
+à la pauvre femme,
+pleure, hélas! sur son fils!
+
+CORO
+(premier bourgeois, montrant l'hôtel de ville)
+C'est l'heure, on nous attend, et si nous différons,
+Il y va de nos jours!
+(Donnant, ainsi que plusieurs bourgeois, quelques pièces de monnaie à Fidès.)
+Tiens! tiens!
+
+FIDÈS
+(de même)
+Merci!
+(La cloche sonne de nouveau.)
+
+## Scène III
+(Un jeune pèlerin qui sort de la rue à droite, et marche avec peine.)
+
+FIDÈS
+Un pauvre pèlerin!... La fatigue, mon frère, vous accabler?
+
+BERTHE
+Dieu! quelle est cette voix?
+
+FIDÈS
+Berthe! Berthe! ces traits!
+
+BERTHE
+Fidès!.. ma bonne mère!
+
+FIDÈS
+Sous ces habits. c'est toi que je revois!
+(Elles se jettent dans les bras l'une de l'autre, s'embrassent et semblent s'interroger sur la ritournelle du duo suivant.)
+
+(CAVATINE)
+
+BERTHE
+Pour garder à ton fils le serment qui m'engage,
+Vainement j'ai cherché le trépas dans les flots!
+Un pêcheur m'a portée expirante au rivage,
+des soins généreux m'ont cachée aux bourreaux!
+Et plus tard j'ai couru j'ai revu ta chaumière!.…
+sont-ils?.. où sont-ils? Disparus pour jamais!
+Vers Munster j'ai tourné mon espoir! Là naguère
+Mon aïeul, vieux soldat, fut gardien du palais!
+Seule, à pied... j'ai bravé les dangers, la misère!
+Cet humble habit l'éloignait de mes pas!
+Et j'accours!.. je te vois! mon amie et ma mère!
+Guide-moi vers ton fils!.. conduis-moi dans ses bras!
+
+FIDÈS
+(à part)
+Pauvre fille!.. comment faire
+Pour t'apprendre ma misère,
+Pour te dire qu'une mère
+D'un fils pleure le trépas!
+
+BERTHE
+(avec joie et vivacité)
+Près de ton fils conduis-moi, bonne mère;
+Viens, hâtons-nous! bonheur! ô transport!
+
+FIDÈS
+Mon fils!...
+
+BERTHE
+(voyant son trouble)
+En quels lieux est-il donc?
+Courons!!!
+
+FIDÈS
+(sanglotant)
+Il est mort!
+
+BERTHE
+(poussant un cri)
+(Moment de silence et de consternation.)
+
+FIDÈS
+Un matin, je trouvai dans mon humble logis,
+Des habits teints de sang. c'étaient ceux de mon fils.
+Une voix s'écria: Le ciel voulait sa tête,
+Tu ne le verras plus! c'est l'arrêt du Prophète!
+
+BERTHE
+Qui? lui! ce monstre, ce tyran!
+Imposteur, qui remplit l'Allemagne de sang...
+Et partout, devant lui, soulève la tempête!.…
+(avec désespoir)
+Il a tué mon fils!...
+
+(DUO)
+
+BERTHE
+Dernier espoir, lueur dernière,
+Qui pour jamais ont disparu!
+Que faire encor sur cette terre?
+Mon bien-aimé, je t'ai perdu!
+Punissons leurs forfaits!
+Si je puis seulement entrer dans son palais...
+
+FIDÈS
+Hélas! tu ne peux rien, pauvre fille!
+
+BERTHE
+Peut-être!
+(Berthe se précipite vers une des rues à gauche qui conduit au palais, Fidès, qui ne peut courir aussi vite, la suit de loin en tendant les bras vers elle.)
+
+FIDÈS
+Eh! que veux-tu?
+
+BERTHE
+Frapper le traître!
+
+(ENSEMBLE)
+
+BERTHE
+(avec exaltation)
+Dieu me guidera!
+Dieu m'inspirera!
+Sa voix immortelle
+M'anime et m'appelle!
+Ma seule espérance
+Est dans la vengeance...
+Jean! réveille-toi!
+Viens! marche avec moi!
+
+FIDÈS
+Prions même pour le méchant!
+
+BERTHE
+Pour ce cruel point de clémence.
+Je lui dois que la vengeance!
+
+FIDÈS
+Te rendra-t-il ton enfant?
+
+BERTHE
+C'est sauver l'Allemagne entière,
+Que du tyran la délivrer!
+
+FIDÈS
+Peut-être a-t-il aussi sa mère,
+Qui, comme moi, va le pleurer!
+
+BERTHE
+Non, non, j'en ai fait le serment!
+Jean! tu seras vengé!
+
+FIDÈS
+Comment?
+
+BERTHE
+Adieu donc!
+
+FIDÈS
+(continuant)
+ma fille!... Reste encor! Oh! ma
+
+BERTHE
+A la mort!
+Dieu me guide!
+J'y compte! Dieu me guidera!
+Dieu m'inspirera!
+Sa voix immortelle
+M'invite et m'appelle!
+Ma seule espérance
+Est dans la vengeance!.…
+Jean! réveille-toi!
+Viens!.. marche avec moi!
+
+(Le théâtre change et représente la cathédrale de Munster. Une partie du cortége est censée déjà entrée; l'autre moitié continue à défiler; au fond de l'église des trabans de la garde du prophète forment la haie. Marche des grands électeurs portant l'un la couronne, l'autre le sceptre, autre la main de justice, celui-ci le sceau de l'Etat, et d'autres les ornements impériaux. Jean paraît après eux, la tête nue et habillé en blanc. Il traverse la nef principale et se rend dans le chœur au maître-autel qui est dans le fond à droite et qu'on ne voit pas. Le peuple, qui est sur le devant du théâtre, veut se précipiter sur ses pas. Il est repoussé par les trabans dans les chapelles latérales. Tous disparaissent. Fidès, qui vient d'entrer, est seule à gauche, à genoux, sur le devant du théâtre, ne s'occupant pas de ce qui se passe autour d'elle, et plongée dans la rêverie et la prière. Tout à coup, on entend un grand bruit d'orgues, de clairons et de trompettes. C'est le moment du couronnement.)
+
+CORO
+(en dehors)
+Domine salvum fac regem nostrum, prophetam!
+
+FIDÈS
+(levant la tête)
+Que Dieu sauve le roi prophète!
+Disent-ils.., Ce sont là leurs vœux!
+Et moi, j'appelle sur sa tête
+La juste vengeance des cieux!
+(Priant)
+Grands dieux, exaucez ma prière!
+Qu'errant, misérable et proscrit,
+Il soit châtié sur la terre!
+Que dans le ciel, il soit maudit!
+
+CORO
+Domine salvum fac regem nostrum prophetam!
+
+FIDÈS
+Oh! Judith nouvelle,
+Que s'accomplisse ton dessein!
+Qu'en ta main, le glaive étincelle,
+Et de leur roi frappe le sein!
+
+CORO
+Domine salvum fac regem nostrum, prophetam!
+(Les orgues jouent de nouveau. Les enfants de chœur et les jeunes filles entrent en chantant sur la marche suivante. Derrière eux, le peuple s'avance et couvre tout le théâtre.)
+
+CORO
+(peuple)
+Le voilà, le roi prophète!
+Le voilà, le fils de Dieu!
+A genoux!.…. courbez la tête,
+Devant son sceptre de feu!
+
+(ENSEMBLE)
+
+CORO
+(peuple)
+En son sein, aucune femme
+Ne l'a porté ni conçu!
+Fils de Dieu, divine flamme,
+Rayon du ciel descendu.
+
+FIDÈS
+Qu'entends-je? ô ciel! et quel mystère!
+Faut-il en croire un tel aveu?
+Lui qui pour nous descend sur terre!
+Lui! l'envoyé.. le Fils de Dieu!
+
+CORO
+(peuple)
+Le voilà, le roi prophète!
+Le voilà, le fils de Dieu!
+A genoux!.. courbez la tête
+Devant son sceptre de feu!
+
+CORO
+(anabaptistes, s'adressant à Fidès)
+Fraude coupable et mensongère
+Que punira le Fils de Dieu!.…
+Ne brave pas notre colère!.…
+Va-t'en, va-t'en de ce saint lieu!
+
+(Sur le haut du grand escalier paraît Jean, couvert des habits impériaux, le sceptre en main, la couronne en tête. Derrière lui Jonas, Zacharie, Mathisen et ses principaux officiers. A son aspect tout le monde se prosterne. Seul, debout, au milieu de cette multitude, Jean descend lentement quelques marches d'un air pensif; puis il porte sa main à sa couronne et dit en se rappelant la prédiction du deuxième acte.)
+
+JEAN DE LEYDE
+Jean! tu régneras!!! oui... c'est donc vrai! je suis
+L'élu, Le fils de Dieu
+(En ce moment Fidès, qui est sur le devant du théâtre, à droite, vient de se relever. Elle seule et Jean se trouvent debout dans l'église. Elle regarde le nouveau roi et pousse un cri.)
+
+FIDÈS
+Mon fils!!!
+(Jean tourne les yeux de son côté, lui tend les bras et veut courir vers elle; mais au cri de Fidès, tout le peuple qui était à genoux s'est relevé, et s'éloigne avec indignation de cette femme sacrilége. Mathisen et Jonas se sont approchés d'elle et tirent leurs poignards; Mathisen, qui est près de Jean, lui dit à voix basse,)
+
+MATHISEN
+Si tu parles,
+(Lui montrant Fidès)
+Sa mort!
+
+JEAN DE LEYDE
+(avec effroi et modérant son émotion, il se retourne vers sa mère et dit froidement.)
+Quelle est cette femme?
+
+FIDÈS
+(avec indignation)
+Qui je suis ?...
+Moi! qui je suis ?... Je suis la pauvre femme
+Qui t'a nourri, t'a porté dans ses bras!
+Qui t'a pleuré, t'appelle, te réclame,
+Qui n'aime enfin que toi seul ici-bas!..
+Et toi! tu ne me connais pas!
+L'ingrat ne me connaît pas!
+
+JEAN DE LEYDE
+(s'avançant vers le peuple dont les murmures augmentent)
+Quelque erreur abuse son âme.
+J'ignore, ainsi que vous, ce que veut cette femme!
+
+FIDÈS
+Ce que je veux. ce que veut cette femme!
+Elle voudrait. te pardonner, hélas!
+Elle voudrait, même au prix de son âme,
+Un seul instant te presser dans ses bras!
+Et toi!.. tu ne me connais pas!
+L'ingrat ne me reconnaît pas!
+
+(ENSEMBLE)
+
+CORO
+(peuple, montrant Jean)
+L'élu du ciel, le saint Prophète,
+Ne serait-il qu'un imposteur?
+Malheur à lui! que sur sa tête
+Éclate enfin notre fureur!
+
+CORO
+(anabaptistes, menaçant Fidès)
+C'est trop souffrir, divin Prophète,
+Et son blasphème et son erreur!
+
+JONAS
+Livrez-la nous! que sur sa tête
+Eclate enfin notre fureur!
+(A la fin de cet ensemble, Jonas et les anabaptistes, qui ont entouré Fidès, lèvent le poignard sur sa tête.)
+
+JONAS
+(avec fureur, prêt à frapper)
+Infâme! Dieu nous commande son trépas!
+
+JEAN DE LEYDE
+(s'élançant vers lui avec effroi)
+Arrêtez!..
+
+FIDÈS
+(avec joie)
+Il prend ma défense!
+
+JEAN DE LEYDE
+Qu'on respecte ses jours! Ne voyez-vous donc pas
+Que cette femme est en démence!
+(Fidès s'éloigne avec indignation.)
+Un miracle peut seul lui rendre la raison!
+
+CORO
+(bourgeois, avec ironie)
+Tout est possible au roi-prophète!
+
+JEAN DE LEYDE
+Que Dieu m'inspire donc!
+(S'approchant de Fidès.)
+Femme, à genoux!
+
+FIDÈS
+(avec fierté)
+Qui? moi?
+(Jean fait un geste impérieux. Elle s'incline.)
+
+JEAN DE LEYDE
+(posant la main sur la tête de sa mère)
+Que la sainte lumière
+Descende sur ton front, insensée, et t'éclaire!
+(Avec intention.)
+Tu chérissais ce fils dont je t'offre les traits!
+
+FIDÈS
+Si je l'aimais!
+
+JEAN DE LEYDE
+bien, que maintenant vers moi ton œil se lève!.…
+Et vous qui m'écoutez, peuple, levez le glaive!
+(Tous les assistants tirent leur épée et Jean continue en montrant Fidès.)
+je suis son enfant, si je vous ai trompés,
+Punissez l'imposteur!.. Voici mon sein... frappez!
+(S'adressant à voix haute à Fidès.)
+Suis-je ton fils?
+
+CORO
+(peuple, à Fidès)
+Parlez sans crainte et sans obstacle,
+
+FIDÈS
+(à part, se tordant les mains de désespoir)
+Mon fils! on va l'assassiner!
+(troublée et regardant Jean dont les yeux rencontrent les siens)
+(Passant au milieu du théâtre et avec force,)
+la lumière brille à mes yeux obscurcis!
+Peuple, je vous trompais!.. Ce n'est pas là mon fils
+(Avec douleur,)
+Je n'en ai plus!
+
+CORO
+(peuple, poussant un cri)
+Miracle!
+O sublime spectacle!
+Sa voix rend la raison aux insensés…
+
+FIDÈS
+(seule, à droite du théâtre et pleurant)
+C'est lui! c'est lui qu'il faut abandonner
+Pour le sauver!
+(Jean parle bas à un officier, lui donne un ordre en désignant Fidès et s'éloigne en jetant un dernier regard sur sa mère.)
+Mon Dieu! veillez sur lui!
+
+CORO
+(peuple, entourant Jean qui part)
+Miracle!
+Domine, salvum fac regem nostrum, Prophetam!
+
+FIDÈS
+(seule à part et poussant un cri)
+Et Berthe!.… Berthe! ciel!.. qui veut l'assassiner,
+(En voyant Jean qui s'éloigne et qu'elle ne peut rejoindre.)
+(Elle veut se précipiter sur les pas de Jean, Zacharie, Mathisen et Jonas l'arrêtent.)
+
+CORO
+(peuple, se précipitant sur les pas du Prophète)
+Miracle!
+
+# Acte cinquième
+(Le théâtre représente un caveau voûté dans le palais de Munster. A gauche du spectateur, un escalier en pierre par lequel on descend dans le caveau. Au fond, au milieu du mur, une dalle saillante sur laquelle des caractères sont tracés. A droite, sur le premier plan, une porte en fer donnant sur la campagne.)
+
+## Scène première
+(ZACHARIE, MATHISEN ET JONAS, tous trois debout au lever du rideau.)
+
+ZACHARIE
+(s'adressant à Jonas.)
+(RÉCITATIF.)
+Ainsi vous l'attestez?
+
+JONAS
+Oui, redoublant d'efforts,
+Vers Munster l'empereur s'avance et s'apprête
+A foudroyer ses murs.
+
+ZACHARIE ET MATHISEN
+Comment fuir la tempête?
+
+JONAS
+(baissant la tête et tirant un parchemin de sa poche.)
+Il offre sauve-garde à nous, à nos trésors,
+Si nous lui livrons le Prophète!
+Qu'en dites-vous?
+
+ZACHARIE, MATHISEN ET JONAS
+(Tous les trois se regardent un instant sans répondre, puis croisent les bras sur leur poitrine et disent en baissant la tête.)
+Du ciel la volonté soit faite!
+
+ZACHARIE ET MATHISEN
+(regardant vers l'escalier à gauche.)
+Au haut de ces degrés ont brillé des flambeaux!
+
+JONAS
+(leur montrant la porte de fer à droite qu'il ouvre.)
+Venez... par cette issue on sort de ces caveaux:
+(Tous trois sortent par la porte à droite qu'ils referment. Apparaissent sur les marches de l'escalier à gauche, plusieurs soldats, l'un tient un flambeau, les autres entraînent Fidès. Les soldats montrent à Fidès un banc de pierre, lui font signe de s'asseoir et remontent par l'escalier; tout cela s'exécute sur la ritournelle du morceau suivant.)
+
+## Scène II
+FIDÈS
+(seule.)
+O prêtres de Baal, où m'avez-vous conduite?
+(Regardant autour d'elle.)
+Quoi! les murs d'un cachot!... quoi! l'on retient mes pas
+Quand Berthe de mon fils a juré le trépas?
+(Marchant avec égarement.)
+Laissez-moi! laissez-moi! du complot qu'on médite
+Laissez-moi! laissez-moi!
+Je veux le préserver!... c'est mon fils, c'est mon
+Non, non!... il ne l'est plus! Devant toi, dieu puissant,
+Et devant tes autels!.. il renia sa mère!!!
+Que sur son front coupable éclate le tonnerre!
+Frappe, toi qui punis tous les enfants ingrats!..
+(Poussant un cri d'effroi et levant les bras vers le ciel.)
+Non, non, grâce pour lui! Dieu! suspends ta colère!
+(CAVATINE.)
+Mon cœur est désarmé!
+Mon courroux m'abandonne,
+Ta mère te pardonne;
+Adieu, mon bien-aimé!
+Je t'ai donné mon cœur, je t'ai donné mes vœux,
+Et maintenant, pour que tu sois heureux,
+S'il te faut, s'il te faut ma vie,
+Je viens te la donner, et mon âme ravie
+Ira, priant pour toi, t'attendre dans les cieux,
+Mon courroux m'abandonne,
+Mon cœur est désarmé!
+Adieu, je te pardonne;
+Adieu, mon bien-aimé!
+
+## Scène III
+UN OFFICIER
+(descendant par l'escalier à gauche.)
+Femme, prosterne-toi devant ton divin maître.
+Le roi prophète à tes yeux va paraître.
+
+FIDÈS
+(avec joie.)
+Il vient! je vais le voir!
+O doux espoir!...
+(CAVATINE.)
+Comme un éclair, ô vérité,
+Que ta flamme,
+Du fils ingrat, du révolté
+Frappe l'âme!
+Qu'il soit dompté soudain
+Comme l'airain
+Par le feu!
+ta céleste grâce enfin son âme
+Rends-lui son ange!
+Esprit divin, descends vainqueur;
+De tes rayons perce son cœur.
+Par le crime
+Sous ses pas
+Que le noir abîme
+Ne s'ouvre pas!
+Ah! ma victoire est certaine
+Et je ramène;
+Avec ferveur
+Mon fils au sein d'un dieu sauveur.
+
+## Scène IV
+JEAN DE LEYDE
+(habillé comme au quatrième acte, mais enveloppé d'un manteau, et la couronne sur la tête, fait un signe à l'officier qui s'éloigne.)
+(tombant malgré lui à ses pieds.)
+Ah! pardon pour un fils égaré!
+
+FIDÈS
+Mon fils! je n'en ai plus! le fils que j'ai pleuré
+Etait pur. Mais celui que la terre déteste,
+Toi, que poursuit la colère céleste,
+Toi, dont les mains sont empreintes de sang,
+Tu n'es plus rien pour moi!... va-t'en, va-t'en!
+Loin de mon cœur et de mes yeux, va-t'en!
+
+JEAN DE LEYDE
+Ma mère, hélas! me maudit, me déteste,
+Et son courroux est le courroux céleste!
+Autour de moi cachez ces flots de sang,
+Image horrible!.. éloigne-toi... va-t'en!
+Ah! de mon cœur, remords vengeur... va-t'en!
+Ah! c'est mon seul amour qui m'a rendu coupable.
+Je ne voulais d'abord, en ma juste fureur,
+Que venger le trépas de Berthe et son honneur.
+Et puis le sang versé nous rend impitoyable;
+Ces maîtres orgueilleux, ces tyrans insensés,
+J'ai voulu les punir!
+
+FIDÈS
+Tu les as surpassés!
+Aucun d'eux n'eût osé, sacrilége et faussaire,
+Se dire fils du ciel et renier sa mère?
+Et toi, Prophète, à la terre funeste,
+Toi qui bravas la colère céleste,
+Sourd à l'honneur comme à la voix du sang,
+Ingrat!... je te maudis, va-t'en! va-t'en!
+Loin de mon cœur et de mes yeux, va-t'en!
+(Jean se précipite à ses pieds en cachant sa tête dans ses mains.)
+Eh bien! si le remords s'éveille dans ton âme,
+Et si tu veux encore être digne de moi,
+Renonce à ton pouvoir, à ceux qui t'ont fait roi!
+
+JEAN DE LEYDE
+(Déserter mes soldats!..)
+
+FIDÈS
+C'est Dieu qui te réclame!
+
+JEAN DE LEYDE
+Par eux je fus vainqueur!
+
+FIDÈS
+Par eux tu fus infâme!!
+
+JEAN DE LEYDE
+mère!
+
+FIDÈS
+(avec dignité.)
+Moi, ta mère!.. il faut me le prouver!
+Jean, et fils du ciel, tu n'es plus dans ce temple
+Où debout, tu m'osais braver;
+(levant la main au ciel.)
+maintenant que Dieu seul nous contemple,
+A genoux!
+
+JEAN DE LEYDE
+Ils diront que j'ai fui!...
+
+FIDÈS
+Vers le ciel, vers l'honneur!
+Elle existe et te garde un éternel amour!
+
+JEAN DE LEYDE
+Protégé par vous deux, vous dites vrai, ma mère
+Le ciel pourra m'absoudre un jour!
+
+FIDÈS
+A la voix de la mère
+Le ciel peut se rouvrir!
+Dieu n'a plus de colère
+Devant le repentir!
+(ENSEMBLE.)
+Par lui... je te l'atteste,
+Tes crimes s'oubliront,
+Et le pardon céleste
+Descendra sur ton front!
+
+JEAN DE LEYDE
+Il en est temps encor?
+Moi si longtemps rebelle!
+Etc., etc.
+(Il retire de sa tête la couronne, qu'il pose sur la table de pierre, près de lui.)
+
+FIDÈS
+Il en est temps encor!
+Sois à l'honneur fidèle!
+Etc., etc.
+oui, mon fils! ce nom si tendre,
+cœur est prêt à te le rendre!
+tendresse.
+fils!.. mon fils!...
+Tu vas quitter ce palais.
+
+JEAN DE LEYDE
+Je le jure!
+
+FIDÈS
+chercherons tous deux quelque retraite obscure,
+de tous oublié, près de moi tu vivras!
+
+JEAN DE LEYDE
+Berthe?
+
+FIDÈS
+Mon fils!
+Dès demain elle suivra nos pas!
+(ENSEMBLE.)
+(avec entraînement.)
+Il en est temps encor,
+Sois à ma voix fidèle;
+De toi dépend ton sort!
+Le Dieu du ciel t'appelle:
+Si la vertu par lui
+Obtient noble couronne,
+Au repentir aussi
+Ce Dieu clément la donne!
+
+JEAN DE LEYDE
+Quoi! je pourrais encor
+Moi, si longtemps rebelle,
+Changer enfin mon sort!
+A lui Dieu me rappelle!
+Oui, oui, je crois en lui!
+La céleste couronne
+Au repentir aussi
+Ce Dieu clément la donne!
+
+## Scène V
+(LES PRÉCÉDENTS, BERTHE, habillée de blanc et tenant un flambeau à la main. Berthe entre par la porte à droite.)
+
+BERTHE
+(S'avançant vers le mur du fond et touchant la dalle de pierre qui s'ouvre.)
+Voici le souterrain! Et la dalle de pierre
+
+JEAN DE LEYDE
+(à part.)
+O ciel!
+
+FIDÈS
+(allant à elle.)
+Berthe!
+
+BERTHE
+(poussant un cri.)
+Fidès!
+
+FIDÈS
+Ici que viens-tu faire?
+
+BERTHE
+(s'adressant à Fidès.)
+Par mon aïeul, gardien du palais de Munster,
+Je savais les amas de salpêtre et de fer
+Cachés dans ce caveau!
+(Montrant le flambeau qu'elle tient.)
+Cette flamme propice
+Peut, en quelques instants, embraser l'édifice!
+Ce Prophète et les siens, et moi-même avec eux!
+
+TUTTI
+Que dit-elle? grands dieux!
+(Se retournant avec effroi vers Jean.)
+
+BERTHE
+(apercevant Jean et poussant un cri.)
+Ah! qu'ai-je vu?
+(Courant à lui avec ivresse.)
+Mon bien aimé... C'est toi qui m'es rendu
+existe?.. partons! Dieu vous guide et m'éclaire!
+(étonnée.)
+Lui!
+(à Jean.)
+Combien ma douleur fut amère,
+Je t'ai cru tombé sous les coups
+De ce Prophète sanguinaire... Partons.
+
+FIDÈS
+Ne maudis personne!
+J'ai retrouvé mon fils, la haine m'abandonne!
+(s'élançant pour la faire taire.)
+O ciel!
+
+BERTHE
+(à Jean qu'elle entraîne.)
+Loin du tyran. Viens! Dirige nos pas!
+
+JEAN DE LEYDE
+(qui est placé entre les deux femmes, retient sa mère, et lui dit à voix basse.)
+Taisez-vous! Pitié! ne me trahissez pas!
+
+BERTHE
+Ce monstre en horreur à la terre,
+Ce monstre aux enfers destiné!
+
+JEAN DE LEYDE
+(bas à sa mère, pendant que Berthe remonte le théâtre.)
+Ah! vous m'aviez trompé, ma mère!
+Le ciel ne m'a pas pardonné!
+
+BERTHE
+(ENSEMBLE.)
+(revenant près de Jean qu'elle presse contre son cœur.)
+Quel ange a préservé ta vie?
+Qui t'a soustrait à sa furie?
+A son regard qui porte le trépas?
+Loin de la ville,
+Qu'un humble asile
+Qu'un sort tranquille,
+Comble nos vœux!
+Douce retraite,
+Sombre et discrète,
+Qui nous permette
+De vivre heureux!
+
+JEAN DE LEYDE
+(courant ouvrir la porte à droite.)
+Partons!... Cette porte secrète
+Donne sur la campagne, et nous permet de fuir!
+
+FIDÈS
+(voulant les faire taire.)
+Berthe!
+(écoutant près l'escalier à gauche.)
+On vient! On vient!...
+
+JEAN DE LEYDE
+(bas à sa mère avec désespoir.)
+Ne me trahissez pas.
+
+BERTHE
+(avec effroi se tenant près de Jean.)
+O ciel! être heureuse et mourir!
+
+FIDÈS
+(à Berthe.)
+Si l'on nous entendait!
+
+JEAN DE LEYDE
+(la pressant contre son cœur.)
+Va, ne crains rien!.. Je sauverai ta tête!
+(à sa mère, pendant que Berthe remonte le théâtre.)
+Qu'elle ignore mon crime.
+Si je perds son amour, si je perds son estime,
+Croyez-le bien, je n'y survivrai pas!
+
+BERTHE
+(avec terreur.)
+Si c'était le Prophète!
+(Entourant de ses bras Jean qui tressaille.)
+O ciel!
+(regardant avec attention du côté de l'escalier.)
+Non! Personne
+(Redescendant et revenant près de Jean.)
+Si tu savais
+Qu'au péril de mes jours, de mon honneur, peut-être,
+J'ai pénétré dans ce palais!
+Pour venger ton trépas, pour immoler ce traître!
+
+JEAN DE LEYDE
+(avec désespoir.)
+Qui l'a trop bien mérité!
+(Berthe le regarde avec effroi et avec étonnement.)
+
+BERTHE
+(avec conviction, et lui saisissant la main.)
+N'est-ce pas?
+Mais que du moins le ciel, à défaut de mon bras...
+
+FIDÈS
+(vivement.)
+Ah! ne le maudis point!
+
+## Scène VI
+(LES PRÉCÉDENTS, UN OFFICIER, suivi de plusieurs soldats, descend précipitamment par l'escalier à gauche.)
+
+UN OFFICIER
+(courant près de Jean.)
+On t'a trahi!
+Par ruse, en ce palais, s'est glissé l'ennemi!
+(s'adressant toujours à Jean.)
+Ils veulent t'immoler au milieu de la fête
+De ton couronnement... Viens les punir, Prophète.
+
+BERTHE
+(à ce mot pousse un cri terrible.)
+Ah!!
+(Elle s'éloigne vivement de Jean qu'elle contemple avec effroi.)
+Fuis!.. Que ta main coupable
+N'approche pas de moi!
+spectre épouvantable!
+terre, entr'ouvre-toi?
+(À Jean qui fait un pas vers elle.)
+Ton sceptre fut un glaive,
+Tes droits sont des forfaits!
+Et le sang qui s'élève
+Nous sépare à jamais!
+Fuis!... Que ta main coupable
+N'approche pas de moi!
+
+JEAN DE LEYDE
+O tourment effroyable!
+O terre, entr'ouvre-toi!
+Point de grâce au coupable!
+Plus de repos pour moi!
+Mon sceptre fut un glaive,
+Mes droits sont des forfaits!
+Et le sang qui s'élève
+Nous sépare à jamais!
+
+FIDÈS
+(ENSEMBLE.)
+O moment qui m'accable!
+Et d'horreur et d'effroi!
+Grâce pour le coupable!
+S'il le fut, c'est pour toi!
+Son pardon fut un rêve
+Qu'en mon cœur j'espérais;
+Mais le sang qui s'élève
+Les sépare à jamais!
+
+BERTHE
+Je t'aimais, toi que je maudis,
+Je t'aime encore peut-être. et m'en punis!
+(Elle se frappe d'un poignard et tombe dans les bras de Fidès. Jean pousse un cri et se jette à ses pieds. Berthe tourne ses regards de Jean, prend la main de Fidès et lui dit en montrant son fils.)
+
+BERTHE
+Séparés à jamais sur terre,
+Qu'il se repente, ô ma mère!
+Pour que je puisse au moins le revoir dans les cieux!
+
+JEAN DE LEYDE
+(avec désespoir.)
+O tourment effroyable!
+O terre, entr'ouvre-toi!
+Point de grâce au coupable!
+Plus de repos pour moi!
+Mon sceptre fut un glaive,
+Mes droits sont des forfaits!
+Et le sang qui s'élève
+Nous sépare à jamais!
+
+FIDÈS
+O tourment qui m'accable
+Et d'horreur, et d'effroi,
+pour le coupable!
+S'il le fut, c'est pour toi!
+Son pardon fut un rêve
+Qu'en mon cœur j'espérais,
+Mais le sang qui s'élève
+Les sépare à jamais!
+
+BERTHE
+O sceptre épouvantable!
+O terre, entr'ouvre-toi!
+
+JEAN DE LEYDE
+(Aux soldats leur faisant signe d'emmener sa mère et Berthe.)
+Morte!.. Morte!.. Partez. Moi je reste en ces lieux!
+(Reprenant la couronne qui est restée sur la table de pierre et la remettant sur son front.)
+
+FIDÈS
+(voulant entraîner Jean.)
+l'as promis. Partons! viens, il faut nous presser!
+
+JEAN DE LEYDE
+Je reste pour punir les coupables!
+je reste à présent! à la mort je me livre!
+
+FIDÈS
+(qu'on entraîne malgré ses efforts.)
+Mon fils!
+
+JEAN DE LEYDE
+sait mes forfaits, qu'ai-je besoin de vivre?
+m'avait maudit, Dieu devait l'exaucer!
+(aux soldats leur montrant Fidès.)
+Veillez sur elle. Adieu ma mère, adieu,
+
+FIDÈS
+(qu'on entraîne.)
+Mon fils!
+
+JEAN DE LEYDE
+(regardant la porte qui vient de se refermer sur Fidès.)
+Elle est sauvée!... Allons!
+(Il regarde le caveau que Berthe a montré au commencement de la scène et dit après un instant de réflexion en se désignant lui-même.)
+Oui, tous seront punis!
+(Jean remonte vivement par l'escalier à gauche. Le théâtre change.)
+(La grande salle du palais de Munster. Une table placée sur une estrade s'élève au milieu du théâtre. On monte de chaque côté par des degrés. Autour de l'estrade circulent des pages, des valets portant des vins et des corbeilles chargées de fruits. Au fond, à droite et à gauche de grandes grilles en fer conduisant en dehors du palais. Jean est assis, seul, pâle et triste devant une table couverte de mets, de vins et de fleurs, où étincellent des vases d'or. De jeunes filles le servent, d'autres dansent autour de la table, pendant que des anabaptistes, hommes et femmes, célèbrent les louanges du Prophète. De tous côtés des flambeaux étincellent, des lustres brillent au plafond.)
+
+CORO
+O la céleste fête!
+Hourra! hourra! gloire au Prophète!
+Venez près du Prophète;
+A ses élus, transports joyeux!
+La récompense est prête
+Hourra! hourra! plaisir et fête!
+Et l'enfer vous attend!
+A nous les voluptés des cieux!
+(Les danses et les chants redoublent. Plusieurs officiers qu'on a vus à la scène précédente, dans le souterrain, montent à gauche et à droite les degrés de la table et viennent, à voix basse, apporter des nouvelles au Prophète.)
+
+JEAN DE LEYDE
+(aux officiers.)
+Ils viennent! dites-vous?
+(A l'un des officiers à gauche.)
+Tu sais mes ordres!.. va!
+(L'officier descend les marches de l'escalier et sort. Jean s'adressant aux officiers qui sont à droite.)
+dès qu'en ce palais, entreront leurs soldats,
+ces grilles de fer se ferment sur ce gouffre
+jailliront bientôt et l'airain et le soufre!..
+hâtez-vous de fuir, loin de ces lieux maudits,
+Vous, mes seuls... mes derniers amis!
+(Les officiers descendent et disparaissent; Jean se lève, saisit une coupe, et s'adressant aux anabaptistes qui l'entourent.)
+(levant sa coupe.)
+Versez! que tout respire
+L'ivresse et le délire!
+Que tout cède à l'empire
+De ce nectar brûlant
+
+CORO
+Ah! la céleste fête!
+(Zacharie, Jonas et Mathisen qui entrent en ce moment par la grille à gauche.)
+
+JEAN DE LEYDE
+Compagnons du Prophète,
+La récompense est prête
+Et le ciel vous attend!
+(Il fait signe à Jonas, à Mathisen et à Zacharie de s'asseoir près de lui.)
+O vous, mes ministres de mort!
+A qui je dois ce sceptre auguste,
+Venez!.. car je suis un roi juste,
+Venez et partagez mon sort!
+(Mathisen, Jonas et Zacharie montent se placer aux côtés du Prophète.)
+Versez! que tout respire
+L'ivresse et le délire!
+Que tout cède à l'empire
+De ce nectar brûlant!
+(De droite et de gauche les portes s'ouvrent. On voit s'élancer l'épée à la main l'évêque de Munster, l'électeur de Westphalie, les principaux officiers de l'armée impériale et les princes de l'empire. D'un autre côté entrent les anabaptistes qui ont livré le Prophète, et qui viennent se ranger autour de Zacharie.)
+
+ZACHARIE
+(montrant Jean et s'adressant aux princes de l'empire.)
+Je le livre en vos mains.
+
+JEAN DE LEYDE
+(les regardant sans quitter la table, et levant sa coupe.)
+(le regardant avec fierté.)
+Merci, Judas nouveau!
+(On entend fermer en dehors les grandes grilles du fond, les seules par lesquelles on puisse sortir de la salle.)
+(à voix haute.)
+Que ces portes d'airain soient celles du tombeau!
+
+ZACHARIE, MATHISEN ET JONAS
+Le tyran est à nous!
+
+JEAN DE LEYDE
+A Dieu seul j'appartien!
+
+LE COMTE D'OBERTHAL
+Il est en mon pouvoir!
+
+JEAN DE LEYDE
+Vous êtes tous au mien!
+(Une grande explosion se fait entendre, un pan de muraille s'écroule au fond du théâtre; et les flammes se font jour de tous côtés.)
+(s'adressant aux anabaptistes épouvantés qui voudraient et ne peuvent fuir.)
+Vous traîtres!..
+(A Oberthal et à tous les princes de l'empire.)
+Vous tyrans, que j'entraîne en ma chute,
+Dieu dicta notre arrêt!.. et moi, je l'exécute!
+(Un second pan de mur s'écroule.)
+Tous coupables!.. et tous punis!!
+(En ce moment une femme les cheveux épars, et le corps sanglant, se fait jour à travers les décombres, et vient tomber dans les bras de Jean, qui pousse un cri en reconnaissant sa mère.)
+Ah!
+
+FIDÈS
+Oui... c'est moi
+Qui viens te pardonner et mourir avec toi!
+
+JEAN DE LEYDE
+Versez! que tout respire
+L'ivresse et le délire!
+Que tout cède à l'empire
+De ce nectar brûlant!
+(ENSEMBLE.)
+O la sanglante fête!
+Compagnons du Prophète
+La récompense est prête
+Et l'enfer vous attend!
+
+LE COMTE D'OBERTHAL
+(Oberthal et les seigneurs.)
+O fureur! O délire!
+Contre nous tout conspire!
+(S'adressant à chacun des anabaptistes.)
+C'est toi qu'il faut maudire,
+Impie et mécréant!
+Le feu gagnant le faîte
+Nous ferme la retraite!
+Ah! notre mort s'apprête
+Et l'enfer nous attend!
+
+ZACHARIE, MATHISEN ET JONAS
+O fureur! O délire!
+Contre nous tout conspire!
+(S'adressant à chacun des seigneurs.)
+C'est toi qu'il faut maudire,
+Implacable tyran!
+Le feu gagnant le faîte
+Nous ferme la retraite!
+Ah! notre mort s'apprête
+Et l'enfer nous attend!
+
+FIDÈS
+Cessez de le maudire!
+Repentant il expire!
+venez luire;
+Tombez, palais fumant!
+(L'incendie, qui a redoublé, éclate dans toute sa fureur; Jean s'est jeté dans les bras de sa mère, qui élève ses yeux vers le ciel. Tout s'embrase; le palais s'écroule. La toile tombe.)

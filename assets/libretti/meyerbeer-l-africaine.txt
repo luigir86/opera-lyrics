@@ -1,0 +1,2582 @@
+title: L'Africaine
+composer: Giacomo Meyerbeer
+librettist: Eugène Scribe
+year: 1865
+source: https://www.loc.gov/item/2010657827/
+license: Pubblico dominio (Library of Congress, Music Division); trascrizione CC0
+
+# Acte premier
+(La salle du conseil du roi de Portugal, à Lisbonne. Portes au fond. Portes latérales. A droite, le fauteuil du président, placé sur une estrade. A droite et à gauche les sièges des conseillers.)
+
+## Scène première
+(INÈS et ANNA entrent.)
+
+INÈS
+(avec agitation.)
+Que dis-tu? chez le roi mon père entre à l'instant?
+Il m'ordonne en ces lieux d'attendre sa présence?
+
+ANNA
+Pour un objet, dit-il, d'une haute importance.
+
+INÈS
+Que me veut-on? Je crains. D'un noir pressentiment
+Mon esprit est troublé... je ne puis m'y soustraire.
+Hélas! Vasco toujours absent...
+
+ANNA
+Vous l'attendez encor après deux ans?
+
+INÈS
+J'espère.
+Si je n'espérais plus, ah! je ne vivrais pas!
+L'existence sans lui, ce serait le trépas!
+C'est pour moi que Vasco, s'éprenant de la gloire,
+Du grand marin Diaz partageant les travaux,
+Affrontant les vents et les flots,
+Vogue avec lui vers des pays nouveaux.
+Ma main sera pour lui le prix de la victoire:
+Protégé par l'amour, Vasco triomphera.
+Il reviendra!
+Je le sens là.
+Le chant d'adieu,
+De sa voix douce et tendre,
+A toute heure, en tout lieu
+Je crois l'entendre!
+Sous mon balcon, la nuit qu'il nous quitta,
+Les yeux en pleurs, ainsi Vasco chanta:
+(Romance.)
+Adieu, rive du Tage,
+Où j'ai reçu le jour;
+Adieu, charmant rivage,
+Où j'ai connu l'amour.
+Pour celle qui m'est chère
+Seront mes derniers vœux.
+Et vous, brise légère,
+Portez-lui mes adieux.
+Amours de l'enfance
+Si chers à nos cœurs,
+Rêves d'espérance,
+Charmes de l'absence,
+Ah! sans vous je meurs!
+
+## Scène II
+(Les PRÉCÉDENTS, DON DIÉGO, puis DON PEDRO.)
+
+INÈS
+(allant au-devant de don Diégo.)
+Mon père, par votre ordre...
+
+DON DIÉGO
+Inès, tu dois savoir
+Qu'obéir à mes lois est ton premier devoir;
+D'un glorieux époux, dans sa bonté suprême,
+Pour toi le souverain a fait le choix lui-même:
+C'est don Pédro!
+
+INÈS
+Qui? lui! Jamais, jamais, mon père!
+
+DON DIÉGO
+Le roi le veut, ainsi que moi; crains ma colère!
+(Baissant la voix.)
+A ce brillant hymen immole un fol amour
+Pour ce jeune homme obscur...
+
+INÈS
+(avec feu.)
+Il sera grand un jour!
+Son esprit noble et fier.
+
+DON DIÉGO
+L'a conduit à sa perte.
+(A don Pédro, à qui un huissier a remis à son entrée en scène des papiers qu'il parcourt.)
+Faut-il croire les bruits répandus ce matin,
+Qui de Bernard Diaz nous annoncent la fin?
+
+DON PÉDRO
+Ses plans ont échoué. L'ouragan africain
+A brisé ses vaisseaux contre une île déserte.
+
+INÈS
+(vivement.)
+Et lui-même a péri?
+
+DON PÉDRO
+Son sort est incertain.
+
+INÈS
+(tremblante.)
+Et Vasco de Gama, son compagnon fidèle,
+A-t-il pu se soustraire à cette mort cruelle?
+
+DON PÉDRO
+(avec dédain.)
+Gama? Qui prend souci de pareils inconnus?
+Pourtant parmi les morts
+(Lui donnant le rapport.)
+regardez.
+(INÈS jette un coup d'œil sur le papier.)
+
+INÈS
+Il n'est plus!
+(Terzettino.)
+Loin de ta patrie,
+Quand tu perds la vie,
+Ta mort d'une amie
+Fait couler les pleurs!
+Amours de l'enfance,
+Si chers à nos cœurs,
+Avec vous je meurs!
+
+DON DIÉGO
+(bas à Inès.)
+Ou par devoir ou par prudence,
+Cachez ce trouble et ces douleurs.
+(Montrant don Pédro.)
+Craignez surtout qu'il ne s'offense
+De voir ainsi couler vos pleurs.
+
+DON PÉDRO
+(à part.)
+D'où vient ce trouble qui m'offense?
+En montrant de telles douleurs
+Elle éveille ma défiance,
+Et je suis blessé de ces pleurs!
+(Inès sort.)
+
+DON PÉDRO
+La nouvelle qu'on nous apporte
+Peut-elle donc ainsi troubler ses sens émus?
+Croirais-je qu'un regret, qu'un souvenir?...
+
+DON DIÉGO
+Qu'importe?
+Craint-on le souvenir d'un rival qui n'est plus?
+(Des huissiers annoncent l'arrivée des membres du conseil.)
+
+## Scène III
+(DON DIÉGO, DON PÉDRO, LE GRAND INQUISITEUR, LES ÉVÊQUES, DON ALVAR ET LES AUTRES CONSEILLERS.)
+(Don Pédro monte au fauteuil du président; don Diégo s'assied près de lui: les autres Conseillers forment un demi-cercle. Le grand Inquisiteur est à droite et don Alvar à gauche.)
+
+LE GRAND INQUISITEUR E CORO
+(les évêques.)
+Toi que le monde révère,
+Seigneur, viens nous inspirer!
+Que ta céleste lumière
+Brille pour nous éclairer!
+O mon Dieu, sois notre guide
+Au sein de l'obscurité!
+C'est en toi seul que réside
+La force et la vérité.
+
+DON PÉDRO
+(se levant.)
+Depuis qu'aux Espagnols, nos éternels rivaux,
+Colomb ouvrit un monde et des trésors nouveaux,
+Par une audacieuse et riche découverte
+Le noble Emmanuel, notre maître et seigneur,
+Veut signaler son règne.
+
+LE GRAND INQUISITEUR
+(avec humeur.)
+Ou courir à sa perte!
+
+DON PÉDRO
+Déjà le Portugais, hardi navigateur,
+D'une route nouvelle osant tenter la chance,
+Où grondait la tempête a placé l'espérance.
+
+LE GRAND INQUISITEUR
+Vain et fatal espoir! on s'est trop tôt flatté
+De franchir les écueils de ce cap redouté;
+Le bruit court que Diaz, par les flots en furie,
+A vu sur ces rochers son escadre engloutie.
+
+DON PÉDRO
+Pour lui porter secours et connaître son sort
+Le roi nous réunit... Quel avis est le vôtre?
+
+DON ALVAR
+(se levant.)
+Un seul! on n'en peut donner d'autre:
+Pour Diaz prions... Dieu l'a frappé de mort!
+(Don Pédro et les autres Conseillers.)
+
+DON ALVAR
+Un marin du nombreux équipage,
+Échappé presque seul à la mer en courroux,
+Qui, pour vous annoncer ce funeste naufrage,
+Sollicite l'honneur d'être admis devant vous.
+
+DON PÉDRO
+(aux huissiers.)
+Qu'il entre!
+(Deux huissiers sortent par la porte du fond. Don Pédro à don Alvar.)
+Quel est-il?
+
+DON ALVAR
+Ardent, audacieux.
+
+DON PÉDRO
+Son nom?
+
+DON ALVAR
+Vasco de Gama.
+
+DON PÉDRO E DON DIÉGO
+(à part.)
+Lui! grands dieux!
+
+## Scène IV
+(Les PRÉCÉDENTS, VASCO DE GAMA.)
+(Vasco salue avec respect les membres du conseil; don Pédro lui fait signe de parler, et don Alvar l'encourage des yeux et de la main.)
+
+VASCO DE GAMA
+J'ai vu, nobles seigneurs, rouler dans les abîmes
+Notre chef, nos soldats. cœurs vaillants et sublimes
+Frémissant de colère, au moment de mourir,
+D'apercevoir de loin, sans l'avoir pu franchir,
+Ce géant de la mer, ce cap de la Tempête,
+Du pied touchant le gouffre et le ciel de sa tête.
+J'ai gravi ces rochers et ce sol ignoré
+Où nul Européen encor n'a pénétré.
+Que de fois ces déserts et ces rives sauvages,
+Ces récifs dangereux et ces nouvelles plages...
+
+DON ALVAR
+Par vous, pauvre exilé, furent, hélas! maudits!
+
+VASCO DE GAMA
+(avec exaltation.)
+Non, non; mais explorés, et qui seront conquis
+Par nous... j'en crois Dieu qui m'inspire.
+(Remettant un mémoire à don Pédro.)
+Que cet écrit, seigneurs, par vous soit consulté;
+Que le roi, grâce à vous, me confie un navire,
+Et bientôt, franchissant cet écueil redouté,
+Du commerce et des mers je vous promets l'empire.
+A vous nouveaux climats, trésors, prospérité!...
+
+LE GRAND INQUISITEUR
+(avec ironie.)
+Et... votre part?
+
+VASCO DE GAMA
+A moi? c'est l'immortalité!
+
+(Ensemble.)
+
+DON ALVAR E CORO
+(les jeunes conseillers.)
+C'est l'assurance du génie!
+Elle présage le succès.
+Dans l'intérêt de la patrie,
+Il faut accueillir ses projets.
+
+DON PÉDRO E DON DIÉGO
+Tant de confiance est folie
+Lui seul peut croire à son succès.
+Ce serait trahir la patrie
+Que d'accueillir de tels projets.
+
+VASCO DE GAMA
+Croyez-moi, je vous en supplie.
+Oui, je vous réponds du succès.
+Dans l'intérêt de la patrie,
+Daignez accueillir mes projets.
+(Don Pédro fait signe à Vasco de se retirer pendant la délibération du conseil.)
+
+VASCO DE GAMA
+Encore un mot, seigneurs, avant qu'on délibère:
+Je demande un vaisseau. Sans être téméraire,
+Je réponds du succès au roi comme à vous tous.
+Deux esclaves, qui sont d'une race inconnue,
+Sur le marché des noirs, avaient frappé ma vue,
+En Afrique. Ils sont là.
+
+LE GRAND INQUISITEUR
+Eh bien! que voulez-vous?
+
+VASCO DE GAMA
+De peuples ignorés ils prouvent l'existence.
+Sous le soleil d'Afrique ils n'ont pas pris naissance,
+Ni dans ce nouveau monde aux Espagnols soumis.
+Voyez-les!
+
+DON PÉDRO
+Devant nous, que tous deux soient admis.
+(Un huissier, sur un signe de don Pédro, fait entrer Sélika et Nélusko.)
+
+## Scène V
+(Les PRÉCÉDENTS, SÉLIKA, NÉLUSKO.)
+
+DON PÉDRO
+(à Sélika et à Nélusko.)
+Esclaves, approchez.
+
+DON DIÉGO
+(à Nélusko.)
+Parle avec confiance.
+
+DON PÉDRO
+De ton pays, dis-nous quel est le nom.
+(Nélusko secoue la tête d'un air farouche, Sélika se détourne avec fierté.)
+
+DON DIÉGO
+(à Nélusko.)
+D'où vient donc ce silence?
+
+DON PÉDRO
+Tu ne nous réponds pas?
+
+NÉLUSKO
+Non... non.
+
+DON PÉDRO
+(à Sélika.)
+Femme, à toi de répondre.
+
+SÉLIKA
+On nous prit sur les mers:
+Notre canot, longtemps assailli par l'orage,
+Flottait perdu, bien loin de l'île aux palmiers verts.
+
+VASCO DE GAMA
+De grâce! regardez:
+(Montrant Nélusko.)
+Les traits de ce visage,
+Ces vêtements, ce teint cuivré,
+Décèlent un peuple ignoré.
+
+DON ALVAR
+C'est vrai!
+(Tous font un signe d'assentiment.)
+
+DON DIÉGO
+(d'un ton impérieux.)
+Nommez votre patrie.
+
+VASCO DE GAMA
+Parle donc, Sélika! c'est Vasco qui t'en prie.
+
+SÉLIKA
+Je cède à sa voix qui supplie.
+Vous le voulez? eh bien!
+
+NÉLUSKO
+(bas à Sélika.)
+Tais-toi.
+Reine, de tes serments tu dois garder la foi.
+Esclave d'un tyran dont tu portes la chaîne,
+Pour être dans les fers, n'es-tu plus souveraine?
+Par les dieux que notre île adore, par Brahma,
+Ne trahis pas ton peuple, ô reine Sélika!
+
+DON PÉDRO
+Ta patrie, entends-tu? Femme, je parle en maître;
+Il faut enfin nous la faire connaître.
+
+SÉLIKA
+Ordres superflus!
+À toi de la nommer! moi, je n'en connais plus:
+L'esclave n'en a pas.
+
+NÉLUSKO
+(avec une rage contenue.)
+Lorsque vous marchandez
+Un bœuf pour le labeur, pourvu qu'il ait la taille,
+Que rudement chaque jour il travaille,
+C'est tout ce que vous demandez.
+Que vous importe donc d'où peut venir un homme,
+Qui n'est pour vous qu'une bête de somme?
+
+DON PÉDRO
+Quel orgueil indomptable!
+
+VASCO DE GAMA
+Inutiles efforts!
+Ils ne parleront pas. Cependant tout dévoile
+Qu'ils viennent de plus loin que l'Afrique, et des bords
+Où jamais l'Océan n'a porté notre voile.
+Ces pays inconnus, je les veux découvrir;
+Donnez-moi les moyens de vous les conquérir.
+
+DON PÉDRO
+C'est bien. Retirez-vous.
+(Vasco sort avec Sélika et Nélusko.)
+
+## Scène VI
+(LES MÊMES, excepté Vasco.)
+
+DON ALVAR
+(vivement.)
+Secondons sa vaillance!
+
+DON DIÉGO
+Déplorons sa démence!
+
+DON ALVAR
+C'est un brave officier!
+
+LE GRAND INQUISITEUR
+Privé de sa raison!
+
+DON ALVAR
+Qui ne voit que la gloire!
+
+DON DIÉGO
+Ou son ambition!
+
+LE GRAND INQUISITEUR
+Qu'avec sang-froid, seigneurs, on délibère.
+
+DON ALVAR
+Soit! parcourons d'abord ces cartes, ces dessins,
+Ces documents par lui remis entre vos mains.
+
+DON PÉDRO
+(parcourant les papiers que lui a remis Vasco.)
+Lisons...
+(A part.)
+O ciel! quelle lumière
+Soudain brille dans l'ombre et peut guider nos pas!
+
+DON DIÉGO
+Confier nos vaisseaux, nos trésors, nos soldats,
+À ce présomptueux que rien n'a fait connaître!
+
+CORO
+(une partie des conseillers, avec pitié.)
+Un insensé, sans doute!
+
+DON ALVAR
+(avec chaleur.)
+Un grand homme peut-être:
+
+LE GRAND INQUISITEUR
+On ne peut écouter un impie.
+
+DON ALVAR
+Un impie!
+Parce qu'un nouveau monde à lui s'est révélé!
+
+LE GRAND INQUISITEUR
+Soutenir qu'il existe est flagrante hérésie,
+Car en nos livres saints il n'en est pas parlé!
+
+DON ALVAR
+Et Christophe Colomb, qui brava l'anathème!...
+
+LE GRAND INQUISITEUR
+Et vous, jeune insensé, vous blasphémez vous-même!
+
+DON ALVAR
+Moi, je sers mon pays!
+
+LE GRAND INQUISITEUR
+Et vous offensez Dieu!
+Et quant à ces écrits, qu'ils soient livrés au feu.
+
+TUTTI
+Oui! oui! — Non! non! — Qu'osez-vous dire?
+Écoutez-nous! — C'est du délire!
+
+(Ensemble.)
+
+DON PÉDRO, LE GRAND INQUISITEUR, DON DIÉGO E CORO
+(les vieux conseillers.)
+C'est un outrage, une insulte!
+Pourquoi ces cris, ce tumulte?
+Chacun ici ne consulte
+Que l'honneur et le devoir.
+Écoutez! faites silence!
+Et pour notre expérience
+Ayez de la déférence!
+Avec l'âge est le savoir.
+
+DON ALVAR E CORO
+(les jeunes conseillers.)
+C'est un outrage, une insulte!
+De ces cris, de ce tumulte
+Je me ris et ne consulte
+Que l'honneur et le devoir.
+De quel droit l'expérience
+Veut-elle imposer silence?
+C'est par trop d'intolérance;
+L'âge n'est pas le savoir.
+
+TUTTI
+(Tous ensemble se levant.)
+Aux voix! aux voix!
+Et de l'honneur n'écoutons que les lois!
+
+LE GRAND INQUISITEUR E CORO
+(les évêques.)
+Toi que le monde révère,
+Seigneur, viens nous inspirer!
+Que ta céleste lumière
+Brille pour nous éclairer!
+O mon Dieu, sois notre guide
+Au sein de l'obscurité!
+C'est en toi seul que réside
+La force et la vérité!
+(Quand les votes sont recueillis, on fait rentrer Vasco.)
+
+## Scène VII
+(Les mêmes, Vasco.)
+
+DON PÉDRO
+(à Vasco.)
+Le conseil souverain, qui pour le roi commande.
+Au nom des intérêts entre ses mains placés,
+A repoussé votre demande.
+Et vos projets, comme insensés.
+
+VASCO DE GAMA
+(avec indignation.)
+Insensés!... dites-vous. C'est ainsi que naguère.
+Par son propre pays, comme moi repoussé,
+Cet immortel Génois, qu'aujourd'hui l'on révère.
+Par les sages d'alors fut traité d'insensé!
+
+DON PÉDRO
+Silence, téméraire!
+
+VASCO DE GAMA
+(hors de lui.)
+Oh! non! je parlerai.
+Je vous juge à mon tour, et je vous flétrirai!...
+Si la gloire de la patrie,
+Par vous est lâchement trahie,
+Tribunal aveugle et jaloux,
+La honte un jour retombera sur vous!
+
+TUTTI
+(se levant excepté don Alvar.)
+Il faut punir!
+
+DON ALVAR
+Non pas! indulgence et pardon!
+
+LE GRAND INQUISITEUR
+Pour un pareil outrage, éternelle prison!
+De son orgueil juste salaire.
+
+VASCO DE GAMA
+Oui! vous avez raison, devenez mes bourreaux.
+Vous qui redoutez la lumière,
+Enfermez-la dans les cachots,
+De peur que, malgré vous, elle ne vous éclaire!
+
+(Ensemble.)
+
+CORO
+Impie et mécréant,
+Et rebelle insolent!
+De nous son sort dépend!
+Qu'on l'arrête à l'instant;
+Et que, dans son courroux,
+Le ciel venge, par nous,
+La majesté des lois,
+La justice et nos droits!
+
+VASCO DE GAMA
+D'impie et de rebelle,
+En vain, je suis traité;
+D'avance, j'en appelle
+A la postérité.
+Pour confondre l'envie
+Et sa vaine fureur,
+J'ai pour moi la patrie
+Et l'avenir vengeur!
+
+DON ALVAR
+D'impie et de rebelle,
+En vain il est traité.
+Pour Vasco, j'en appelle
+A la postérité.
+Pour confondre l'envie
+Et sa vaine fureur,
+J'invoque la patrie
+Et l'avenir vengeur!
+
+LE GRAND INQUISITEUR
+(à Vasco.)
+Par ma voix, Dieu lui-même,
+Plein d'un juste courroux,
+Prononce l'anathème!...
+Anathème sur vous!
+
+CORO
+Anathème sur vous!
+
+# Acte deuxième
+(Un cachot de l'Inquisition à Lisbonne. Au fond, à gauche, un banc. Au milieu du cachot un pilier massif; sur ce pilier une carte géographique.)
+
+## Scène première
+(VASCO DE GAMA, dormant étendu sur le banc, SÉLIKA.)
+
+SÉLIKA
+(regardant Vasco.)
+Toujours son sommeil agité
+Par des rêves de gloire et d'immortalité!
+Depuis un mois entier dans ces sombres cachots,
+Personne, excepté moi, ne pense à toi, mon maitre.
+A toi. qui ne vois pas mon trouble et mes sanglots…
+Et qui n'aurais pour eux que du mépris peut-être
+
+VASCO DE GAMA
+(rêvant.)
+O ma patrie!
+
+SÉLIKA
+Il pense à son pays...
+Et le mien!
+(Regardant Vasco.)
+pour lui, je l'oublie.
+
+VASCO DE GAMA
+(de même.)
+O ma douce compagne!
+
+SÉLIKA
+(avec émotion.)
+Écoutons… je frémis!
+
+VASCO DE GAMA
+(de même.)
+Inès, ma seule amie!
+
+SÉLIKA
+Inès! Qu'ai-je entendu? L'amour que je ressens,
+Pour une autre il l'éprouve!… O douleur!
+(Vasco, toujours rêvant.)
+Il gémit! Malgré moi vers lui mon cœur s'élance.
+De sa souffrance
+Je me sens mourir.
+Puisse le calme revenir
+Dans ton cœur agité, toi qui, voyant mes larmes,
+Pour m'acheter, vendis tout, jusques à tes armes!..
+Que les doux refrains
+De nos bords lointains
+Bercent tes chagrins!
+(Air du Sommeil.)
+Sur mes genoux, fils du soleil,
+Enfant, dors sans alarmes;
+Le frais lotus, d'un doux sommeil
+Sur toi verse les charmes.
+Le ramier frémit;
+La brise gémit;
+L'étoile scintille dans l'ombre;
+Le Bengali dit
+Son chant dans la nuit.
+Sommeille en paix dans le bois sombre.
+Sur mes genoux, fils du soleil,
+Enfant, dors sans alarmes;
+Le frais lotus, d'un doux sommeil
+Sur toi verse les charmes.
+(Regardant Vasco.)
+Quel doux sommeil!
+Mon cœur faiblit.. Ah! que mes pleurs
+Ne trahissent pas mes douleurs
+Que n'ai-je été par les flots engloutie,
+Quand la tempête m'entraina!
+Il n'eût pas torturé ma vie,
+Le maitre étranger qui dort là!
+Eteins, Brahma,
+Les flammes de mon cœur
+Qui font, hélas! mes maux... et mon bonheur!
+
+VASCO DE GAMA
+(rêvant.)
+L'orage approche, compagnons!…
+
+SÉLIKA
+Il s'éveille… vite chantons:
+Sur mes genoux, fils du soleil,
+Dors, dors sous la verdure...
+Pour mieux bercer ton doux sommeil
+Ma voix tout bas murmure...
+Il dort plus calme. hélas!
+Mes pleurs, ne le réveillez pas.
+O remords! je regrette à peine,
+Auprès de toi, mon beau pays,
+Et mon palais de souveraine,
+Et tous mes dieux que j'ai trahis!
+Hélas, je t'aime!
+Et malgré moi,
+Mon bien suprême,
+Vasco, c'est toi!
+(Elle penche sa tête vers lui, et ses lèvres vont effleurer son front, quand elle aperçoit Nélusko entrant par la droite; elle se relève et se cache derrière le pilier.)
+
+## Scène II
+(NÉLUSKO, à droite; VASCO, endormi; SÉLIKA, cachée.)
+
+NÉLUSKO
+(entrant en rêvant et les yeux baissés.)
+Pour l'honneur de notre souveraine,
+Il le faut! — il le faut, pour elle et pour ma haine!
+Il est là.
+(Regardant.)
+Mais que vois-je?.. il sommeille…
+(Hésitant.)
+Ah! j'ai tort:
+Mais je ne puis frapper un ennemi qui dort.
+N'importe!
+
+SÉLIKA
+(se jetant au-devant de Nélusko.)
+O ciel! que veux-tu faire?
+C'est un prisonnier comme nous;
+C'est un compagnon de misère
+
+NÉLUSKO
+C'est un chrétien, je les déteste tous.
+
+SÉLIKA
+Il fut notre sauveur, il est là sans défense.
+
+NÉLUSKO
+Nous lui fûmes vendus... Voilà tous ses bienfaits,
+A prix d'or, au marché!... pour l'acheteur jamais
+L'objet vendu n'eut de reconnaissance.
+
+SÉLIKA
+C'est vrai. Mais, touché de mes pleurs,
+Lorsque je le priai, les yeux baignés de larmes,
+De ne pas séparer, du moins dans leurs malheurs,
+Ceux qu'avaient réunis tant de jours de douleurs,
+Il vendit pour m'avoir ses bijoux et ses armes.
+C'est à lui que je dois, dans notre triste sort,
+De retrouver encor la patrie adorée;
+Sans lui de Nélusko ta reine séparée
+Serait plus malheureuse encor!
+Et toi, noble guerrier, souillant tes mains d'un crime,
+Tu veux assassiner ce maitre magnanime!..
+Il fut pour nous humain et généreux,
+Tu dois le reconnaitre.
+
+NÉLUSKO
+Cela se peut. mais c'est un maitre!
+
+SÉLIKA
+(avec intention.)
+Quoi! pas d'autres motifs ?...
+
+NÉLUSKO
+Peut-être.
+
+SÉLIKA
+(avec dignité.)
+Achève.. je le veux!
+
+NÉLUSKO
+(Air.)
+Fille des rois, à toi l'hommage
+Que te doit ma fidélité;
+Ni le malheur, ni l'esclavage,
+N'ôtent rien à ta majesté.
+Je vois, sous d'autres cieux, en nos jours fortunés,
+Ces prêtres, ces guerriers, devant toi prosternés.
+Ah! le front qui devait porter le diadème
+Ne peut plus se courber que devant Dieu lui-même!
+Et, lorsqu'en cette prison,
+(Montrant Vasco.)
+Auprès de ce tyran...
+
+SÉLIKA
+Eh bien, encor!
+
+NÉLUSKO
+(rencontrant un regard irrité de Sélika.)
+Pardon!
+Fille des rois, à toi l'hommage
+Que te doit ma fidélité;
+Ni le malheur ni l'esclavage
+N'ôtent rien à ta majesté.
+(Montrant Vasco.)
+Mais pour lui, pour ce chrétien,
+Reine, songes-y bien.
+Quand l'amour m'entraine,
+Ou bien quand la haine,
+Ardente et soudaine,
+Me tient en éveil,
+En mes sens fermente
+Flamme dévorante,
+Qui, chez nous, s'augmente
+Aux feux du soleil!
+(A démi-voix.)
+Il existe un secret que j'ai cru découvrir,
+Et, ma crainte fût-elle vaine,
+Je l'ai juré.
+(Montrant Vasco.)
+celui-ci doit périr,
+Pour l'honneur de ma souveraine!
+Quand l'amour m'entraine,
+Ou bien quand la haine,
+Ardente et soudaine,
+Me tient en éveil,
+En mes sens fermente
+Flamme dévorante,
+Qui, chez nous, s'augmente
+Aux feux du soleil!
+Redoutant ma colère,
+Qu'il tremble pour son sort!
+(Regardant Sélika qui le prie à mains jointes.)
+Car pour lui ta prière
+Est un arrêt de mort.
+(S'avançant vers Vasco pour le frapper.)
+A lui la mort!
+
+SÉLIKA
+(voyant que son bras est trop faible pour retenir Nélusko s'élance vers Vasco en s'écriant:)
+Maitre, réveille-toi.
+(Nélusko s'arrête et cache son poignard.)
+
+VASCO DE GAMA
+(se réveillant.)
+Qu'est-ce donc?
+
+SÉLIKA
+(montrant la table.)
+Ton repas
+Que t'apportait ton esclave fidèle.
+
+VASCO DE GAMA
+(à Nélusko.)
+Laisse-nous.
+(Voyant qu'il reste immobile.)
+N'entends-tu pas?
+(Nélusko sort lentement en jetant un dernier regard sur Sélika.)
+
+NÉLUSKO
+Dieux puissants! vous souffrez qu'il soit servi par elle!
+
+## Scène III
+(Vasco, Sélika.)
+
+VASCO DE GAMA
+(brusquement.)
+Pourquoi me réveiller?
+
+SÉLIKA
+Je voulais vous servir.
+
+VASCO DE GAMA
+(à part.)
+Quand je voyais briller
+Ces pays inconnus.
+
+SÉLIKA
+(timidement.)
+Le maître veut-il boire?
+
+VASCO DE GAMA
+(brusquement.)
+Non.
+(A part.)
+Lorsque j'entendais au loin ces cris de gloire:
+A Vasco de Gama, gloire! à lui l'univers!
+Vainqueur!… libre!
+(Regardant autour de lui.)
+Et soudain s'éveiller dans les fers!
+(Duo.)
+Vainement leur aveugle rage
+M'enchaine en ces lieux ténébreux;
+Je veux, brisant mon esclavage,
+Revoir Inès, revoir les cieux!
+(Il retombe dans sa rêverie et contemple sur le pilier la carte géographique où sont tracées les côtes de l'Afrique depuis le détroit de Gibraltar jusqu'au cap de Bonne-Espérance.)
+
+SÉLIKA
+Venez soutenir mon courage,
+Dieux protecteurs de mes aïeux!
+Chassez de mon cœur son image
+Et cachez mon trouble à ses yeux.
+
+VASCO DE GAMA
+(regardant toujours la carte.)
+Terrible et fatal promontoire,
+Que nul n'a pu doubler encor,
+De te franchir j'aurai la gloire!
+(Indiquant la gauche.)
+De ce côté.
+
+SÉLIKA
+(qui s'est approchée et qui regarde derrière son épaule.)
+Non pas! c'est courir à la mort.
+
+VASCO DE GAMA
+(étonné.)
+Que dis-tu?
+
+SÉLIKA
+Mais par là... sur la droite. est une ile,
+Une île immense.
+
+VASCO DE GAMA
+O ciel!
+
+SÉLIKA
+Pays aimé des dieux!
+C'est de là que mon canot fragile,
+Surpris par le typhon sur une mer tranquille,
+Longtemps battu par les flots furieux,
+Fut enfin entrainé sur le sol d'esclavage…
+
+VASCO DE GAMA
+(vivement.)
+Je l'avais dit. oui, voilà le passage.
+Grâce à toi, j'en suis sûr! le ciel comble mes vœux.
+(Ensemble.)
+
+VASCO DE GAMA
+(pressant Sélika dans ses bras.)
+Combien tu m'es chère,
+Ange tutélaire,
+Par qui la lumière
+Enfin m'arriva!
+O service immense,
+Que, dans sa constance,
+Ma reconnaissance
+Jamais n'oubliera!
+
+SÉLIKA
+(tout émue des transports que lui témoigne Vasco.)
+Quoi! je lui suis chère!
+O douce chimère,
+Qui, dans ma misère,
+Longtemps m'abusa!
+Sa reconnaissance
+M'enivre et, d'avance,
+D'amour... d'espérance
+Mon cœur bat déjà!
+
+VASCO DE GAMA
+(avec chaleur.)
+Auprès de moi tu resteras toujours.
+
+SÉLIKA
+Hé quoi! toujours?
+
+VASCO DE GAMA
+Et nous verrons tous deux de meilleurs jours.
+
+SÉLIKA
+De meilleurs jours!
+
+VASCO DE GAMA
+Et ce pays, tu le connais donc bien?
+
+SÉLIKA
+Mais c'est le mien.
+
+VASCO DE GAMA
+Climats nouveaux? et des peuples nombreux?
+
+SÉLIKA
+Peuples heureux.
+
+VASCO DE GAMA
+Et puis, là-bas, en remontant le bord?…
+
+SÉLIKA
+D'autres encor.
+
+VASCO DE GAMA
+D'autres pays? d'autres peuples encor?
+
+SÉLIKA
+Encor!
+
+VASCO DE GAMA
+Encor! encor!
+
+(Ensemble.)
+
+VASCO DE GAMA
+Combien tu m'es chère,
+Ange tutélaire,
+Par qui la lumière
+Enfin m'arriva!
+O service immense,
+Que, dans sa constance,
+Ma reconnaissance
+Jamais n'oubliera!
+
+SÉLIKA
+Quoi! je lui suis chère!
+O destin prospère,
+Qu'hélas ma misère
+Longtemps implora!
+Sa reconnaissance
+M'enivre et, d'avance,
+D'amour... d'espérance
+Mon cœur bat déjà!
+(Pendant la fin de l'ensemble, la porte du cachot s'est ouverte, don Pédro et Inès sont entrés au moment où Vasco tient Sélika dans ses bras.)
+
+## Scène IV
+(Les mêmes, DON PÉDRO, INÈS et NÉLUSKO.)
+
+DON PÉDRO
+(à Inès, lui montrant Vasco et Sélika.)
+On nous l'avait bien dit. et le hasard propice
+Vous en donne la preuve.
+
+VASCO DE GAMA
+(hors de lui.)
+En croirai-je mes yeux?
+Inès, ma bien-aimée!…
+
+SÉLIKA
+(poussant un cri de douleur.)
+(Traversant le théâtre et s'avançant vers elle d'un air menaçant.)
+Dans ces lieux!
+(Vasco l'arrêtant lui fait signe de se taire. Sélika regarde Inès avec un sentiment d'envie, et dit à part en regardant ses mains à elle même).
+Qu'elle est blanche! et quel froid dans mes veines se glisse.
+
+INÈS
+(avec émotion.)
+J'avais appris que, pour toujours,
+Dans ces cachots funèbres,
+Vasco, vous traineriez vos jours,
+Plongé dans les ténèbres.
+Le roi, par nous sollicité,
+Vous accorde la liberté.
+
+VASCO DE GAMA
+La liberté!
+Bonheur suprême!
+
+INÈS
+(regardant don Pédro.)
+De plus... j'avais voulu... vous l'annoncer, moi-même.
+(Lui remettant un parchemin revêtu du sceau royal.)
+L'ordre est formel!… adieu!
+(Prenant la main de don Pédro.)
+Sortons.
+
+VASCO DE GAMA
+(s'élançant pour la retenir.)
+Non! non! J'ai deviné, j'ai compris vos soupçons.
+(Montrant Sélika.)
+Cette esclave.
+
+INÈS
+Par vous en Afrique achetée.
+
+VASCO DE GAMA
+(vivement.)
+Ne m'est rien qu'une esclave. et votre âme irritée
+D'un seul mot s'apaisera.
+Elle est à vous, Inès.
+
+SÉLIKA
+(avec indignation.)
+O ciel!
+
+VASCO DE GAMA
+Je vous la cède,
+Je vous la donne.
+
+NÉLUSKO
+(vivement.)
+Et moi?
+
+VASCO DE GAMA
+Toi de même, suis-la.
+(A part.)
+Ah! tout ce que je possède,
+Pour un seul regard de ses yeux!
+
+SÉLIKA
+(à part.)
+L'ingrat!
+
+INÈS
+(de même.)
+Le malheureux
+(Ensemble.)
+
+VASCO DE GAMA
+Pour moi plus de misère!
+Un regard de ses yeux
+Fait oublier la terre,
+Et me transporte aux cieux!
+
+DON PÉDRO
+Bien qu'un destin prospère
+Ait comblé tous mes vœux,
+Je ne puis, sans colère,
+Voir leurs derniers adieux.
+
+INÈS
+Ah! le destin contraire
+Vient de briser nos nœuds
+Je n'ose, en ma misère,
+Sur lui lever les yeux.
+
+NÉLUSKO
+Ah le destin prospère
+Vient de briser leurs nœuds!
+(A Sélika.)
+Sois courageuse et fière.
+Allons, quittons ces lieux.
+
+SÉLIKA
+Insultant ma misère,
+Il me vend en ces lieux.
+Ah! cachons ma colère
+Et ma honte à ses yeux.
+
+DON PÉDRO
+Eh bien, nous acceptons.
+(Montrant Sélika et Nélusko.)
+Tous deux, je vous les paye...
+(A Inès.)
+Et maintenant partons.
+
+VASCO DE GAMA
+(étonné.)
+Que dites-vous?
+
+DON PÉDRO
+Du roi, la bonté paternelle
+Confie à mes talents, ou du moins à mon zèle
+La gloire de tenter ce passage hardi
+Où plus d'un fol orgueil échoua jusqu'ici.
+
+VASCO DE GAMA
+(avec indignation.)
+Vous! à qui j'ai remis, d'une main insensée,
+Le fruit de mes périls, mes labeurs, ma pensée!
+
+DON PÉDRO
+Vains projets. dans la flamme et dans l'oubli tombés.
+
+VASCO DE GAMA
+Gloire qui m'appartient et que vous dérobez!…
+
+NÉLUSKO
+(bas à don Pédro.)
+Tu l'obtiendras par moi...
+(Montrant Sélika.)
+Conduis-nous sur ta flotte,
+Et je te servirai de guide et de pilote.
+
+DON PÉDRO
+(le regardant et à demi-voix.)
+J'y comptais bien en t'achetant.
+(A haute voix.)
+Le roi
+Des régions découvertes par moi
+M'a nommé gouverneur.
+
+NÉLUSKO
+(à part avec ironie.)
+D'avance!
+
+DON PÉDRO
+Aujourd'hui même.
+(A Inès.)
+Allons, sortons d'ici;
+Mon escadre appareille.
+Votre main.
+
+VASCO DE GAMA
+De quel droit?
+
+DON PÉDRO
+De celui
+Par un serment suprême,
+Que j'ai reçu du ciel.
+Devant l'autel, son sort au mien vient d'être uni
+
+VASCO DE GAMA
+(regardant Inès.)
+Sa femme! Dieu!
+
+INÈS
+(à demi-voix à Vasco.)
+Pour vous qu'on disait infidèle,
+Et pour vous soustraire aux horreurs
+De cette prison éternelle,
+Ma main je l'ai donnée. et loin de vous. je meurs!
+(Ensemble.)
+
+VASCO DE GAMA
+O trop cruelle surprise
+Puis-je croire qu'elle brise
+Nos serments, la foi promise,
+Et trahisse ainsi l'honneur!
+Et pourtant. il le proclame,
+Il l'a dit. elle est sa femme.
+Quelle trahison infâme!
+Ah! malheur! sur moi malheur!
+
+DON PÉDRO
+(regardant Vasco.)
+Rien n'égale sa surprise,
+De douleur son cœur se brise.
+Moi, le sort me favorise
+Et me comble de bonheur!
+C'en est fait, elle est ma femme.
+Un rival en vain réclame;
+Je me ris, au fond de l'âme,
+D'une impuissante fureur.
+
+INÈS
+(regardant Vasco.)
+Immobile. de surprise,
+De douleur son cœur se brise.
+J'ai trahi la foi promise;
+Plus d'espoir, plus de bonheur!
+(Regardant don Pédro.)
+Mais l'honneur parle et réclame,
+C'en est fait, je suis sa femme,
+Et cette coupable flamme
+Doit s'éteindre dans mon cœur.
+
+SÉLIKA
+Immobile de surprise,
+De regret son cœur se brise;
+Et l'ingrat, qui me méprise,
+Ne saurait voir ma douleur.
+En vain mon orgueil réclame,
+Je sens, au fond de mon âme,
+La colère qui m'enflamme
+Tomber devant son malheur.
+
+NÉLUSKO
+Ah! Brahma me favorise.
+Ce Vasco, son cœur se brise;
+Sa fureur que je méprise
+Vient redoubler mon bonheur.
+Dieux, qui remplissez mon âme
+De la haine qui m'enflamme,
+Livrez cette race infàme
+Aux coups de mon bras vengeur!
+
+INÈS
+(à Vasco.)
+Sois libre, et reçois mes adieux!
+La gloire au loin t'appelle;
+Elle te sera plus fidèle.
+Reviens moins malheureux.
+Que le destin qui nous opprime
+Ne prenne que moi pour victime!
+Toi, toujours à l'honneur soumis,
+Aux bords nouveaux par toi conquis
+Deviens l'honneur de ton pays!
+(Don Pédro emmène Inès. Vasco tombe anéanti sur un siége. Sélika veut s'élancer vers lui; mais Nélusko la retient et l'entraîne sur les pas de don Pédro. Elle jette en s'éloignant un dernier regard de douleur et d'amour sur Vasco.)
+
+# Acte troisième
+(Le Théâtre représente la coupe d'un vaisseau dans sa largeur. Elle offre aux yeux des spectateurs le premier pont et l'intérieur du second. Sur le premier pont s'élèvent les mâts et au fond la dunette derrière laquelle on aperçoit la mer. Le second pont, éclairé par une lampe, est partagé en deux compartiments, dont l'un est la chambre d'Inès, l'autre celle de l'Amiral.)
+
+## Scène première
+(NÉLUSKO et PLUSIEURS MATELOTS, couchés sur le tillac qu'éclairent les premiers rayons du soleil levant. INÈS, étendue sur un hamac dans la chambre à gauche; elle est entourée de ses femmes, dont SÉLIKA fait partie. Dans la chambre du côté droit, DON PÉDRO assis près d'une table couverte d'instruments de marine et de cartes qu'il consulte.)
+
+SÉLIKA E CORO
+(Les femmes.)
+Le rapide et léger navire
+Glisse sur les flots caressants;
+L'air du matin que l'on respire
+Porte le calme dans nos sens.
+
+DON PÉDRO
+Sur la marche de mon navire
+Veillons avec des soins constants:
+Au but il me faut le conduire,
+Malgré la tempête et les vents.
+
+CORO
+(Les matelots.)
+Le rapide et léger navire
+Glisse sur les flots caressants;
+L'air du matin que l'on respire
+Porte le calme dans nos sens.
+(Coup de canon qui annonce l'heure du réveil à bord. Tous les matelots se lèvent.)
+
+CORO
+(Les matelots.)
+Voyez-vous l'aurore
+Qui déjà colore
+La cime des flots.
+Debout, l'équipage!
+Allons, à l'ouvrage!
+Debout, matelots!
+(Le soleil est levé. On sonne la cloche pour la prière du matin. Tout le monde se met à genoux: les matelots et les officiers, sur le premier pont; Inès et ses femmes dans le second.)
+
+CORO
+(Les matelots.)
+O grand saint Dominique,
+Effroi de l'hérétique,
+Protége mon retour!
+Et je veux, chaque jour,
+Redire ton cantique,
+O grand saint Dominique!
+(Ensemble.)
+
+SÉLIKA E INÈS
+Céleste providence,
+Par ton divin secours,
+Viens finir ma souffrance,
+En terminant mes jours!
+
+CORO
+(Les femmes d'Inès.)
+Céleste providence,
+Par ton divin secours,
+Viens calmer sa souffrance
+Et protége ses jours
+
+CORO
+(Les matelots.)
+O grand saint Dominique,
+Effroi de l'hérétique,
+Protége mon retour!
+Et je veux, chaque jour,
+Redire ton cantique,
+O grand saint Dominique!
+
+CORO
+(Plusieurs matelots, à Nélusko, d'un ton railleur.)
+Il est franchi ce cap terrible!
+Et les flots qui baignent ce bord
+Ne nous offrent qu'un lac paisible.
+
+NÉLUSKO
+(à part.)
+Attendez. attendez encor.
+
+CORO
+(D'autres matelots, de même, à Nélusko.)
+Et le géant de la tempête,
+Votre farouche Adamastor,
+Ne gronde pas sur notre tête.
+
+NÉLUSKO
+(à part.)
+Attendez. attendez encor.
+
+## Scène II
+(Les mêmes, DON ALVAR, entrant dans la chambre de DON PÉDRO.)
+
+DON PÉDRO
+Ah! c'est vous, don Alvar?
+
+DON ALVAR
+Excusez ma présence.
+Mais je veux à votre prudence
+Confier mes soupçons.
+
+DON PÉDRO
+Parlez donc.
+
+DON ALVAR
+Amiral,
+Ce pilote étranger doit nous être fatal.
+En lui je crains de voir un traître.
+De trois vaisseaux, par vous commandés, l'un déjà
+A sombré... le second sur des rocs se brisa.
+
+DON PÉDRO
+Mais le nôtre, du moins, je dois le reconnaitre,
+A, grâce à Nélusko, franchi victorieux
+Le cap de la Tempête et ses flots furieux.
+A lui me confiant, ainsi qu'à mon étoile,
+Le premier, sur ces mers, je me suis élancé.
+
+DON ALVAR
+Non. Un autre, de loin, vous avait devancé.
+Et l'on peut voir encor d'ici sa blanche voile
+S'enfuir en nous traçant la route sur les flots.
+
+DON PÉDRO
+Quel est-il?
+
+DON ALVAR
+De ces mers, disent nos matelots,
+C'est l'ange protecteur.
+
+DON PÉDRO
+Ou bien le mauvais ange?
+
+DON ALVAR
+Il faut le suivre.
+
+DON PÉDRO
+Il faut l'éviter.
+
+NÉLUSKO
+Le vent change.
+Aux voiles!... Hâtez-vous! voyez à l'horizon
+Les signes précurseurs du terrible typhon.
+Au nord!... tournez au nord!… ou, sinon, le trépas!
+(Pendant ces derniers mots, don Pédro et don Alvar sont montés sur le premier pont.)
+
+DON ALVAR
+(à don Pédro, lui montrant Nélusko.)
+Et vous êtes certain qu'il ne nous trahit pas?
+
+NÉLUSKO
+(à don Pédro.)
+Moi! qui vous ai guidés!... moi qui t'ai fait connaître
+Les papiers et les plans de Vasco de Gama!
+
+DON PÉDRO
+Il dit vrai.
+
+DON ALVAR
+(à don Pédro.)
+Qui trahit ainsi son premier maitre
+Peut trahir le second. Par ses conseils déjà
+Deux vaisseaux ont péri.
+
+NÉLUSKO
+Le géant des tempêtes,
+Adamastor, les avait condamnés;
+Et bientôt son courroux va fondre sur vos têtes,
+Si vous ne changez pas de route et n'inclinez
+Vos voiles vers le nord.
+
+DON ALVAR
+Où veux-tu nous conduire?
+
+NÉLUSKO
+Soyez sans crainte.
+
+DON PÉDRO
+Eh bien! dirige le navire.
+(Les matelots et les mousses se mettent à la manœuvre. Le vaisseau vire de bord. Nélusko pousse un cri de triomphe.)
+
+NÉLUSKO
+(à part.)
+Je vois au loin l'ouragan qui s'avance.
+Nous suivons un chemin qui mène à la vengeance.
+Ces parages pour moi ne sont pas inconnus:
+Les canots de notre ile sont souvent venus.
+
+NÉLUSKO
+(chantant.)
+Tra la! la la la la.
+
+CORO
+(Les matelots.)
+Nélusko, que chantes-tu là?
+
+NÉLUSKO
+Je redis la chanson du géant des tempêtes,
+Qui menace vos têtes,
+Du terrible Adamastor,
+Qui sur vous fait planer la mort.
+
+CORO
+(Les matelots.)
+La légende d'Adamastor!
+
+NÉLUSKO
+(Ballade.)
+(1er couplet.)
+Adamastor, roi des vagues profondes,
+Au bruit des vents apparait sur les ondes.
+Et que son pied vous heurte sur les eaux,
+Malheur à vous, navire et matelots
+A la lueur des feux et des éclairs,
+Le voyez-vous? c'est le géant des mers.
+Soudain l'abime engloutit vos vaisseaux.
+Mort à l'impie!… et la mort sous les flots!
+(Poussant un éclat de rire strident.)
+Ah! ah!
+(Regardant les matelots qui l'entourent.)
+Ah! vous tremblez..
+(Ensemble.)
+
+NÉLUSKO
+Aux voiles! aux cordages!
+Conjurez les orages
+Sur nos fronts suspendus,
+Ou vous êtes perdus!
+
+CORO
+(Les matelots.)
+Aux voiles! aux cordages!
+Conjurons les orages
+Sur nos fronts suspendus,
+Ou nous sommes perdus.
+
+DON PÉDRO
+(à don Alvar, lui montrant la pleine mer.)
+Regardez. regardez: n'est-ce pas un prestige?
+Ce vaisseau qui fuyait naguère à l'horizon
+Soudain change de route. et vers nous se dirige.
+
+NÉLUSKO
+(riant.)
+Pour mieux fuir le danger.
+
+TUTTI
+(montrant Nélusko.)
+Le pilote a raison.
+
+NÉLUSKO
+(2e couplet.)
+Ah! vous bravez, insensés que vous êtes,
+Adamastor, le géant des tempêtes.
+Adamastor au marin imprudent
+Lance un défi, porté par l'ouragan;
+A la lueur des feux et des éclairs,
+Le voyez-vous? c'est le géant des mers.
+Soudain l'abime engloutit vos vaisseaux...
+Mort à l'impie!... et la mort sous les flots!
+(Riant.)
+Ah! ah! Ah! vous tremblez…
+(Ensemble.)
+
+NÉLUSKO
+Aux voiles! aux cordages!
+Conjurez les orages
+Sur vos fronts suspendus,
+Ou vous êtes perdus!
+
+CORO
+Aux voiles! aux cordages!
+Conjurons les orages
+Sur nos fronts suspendus,
+Ou nous sommes perdus!
+
+CORO
+(Un matelot, du haut de la dunette.)
+Un navire, portant pavillon portugais,
+A détaché vers nous une barque légère;
+Elle avance. elle approche.
+
+NÉLUSKO
+(à part.)
+Un avis salutaire
+Viendrait-il, juste ciel! renverser mes projets?
+
+## Scène III
+(Les mêmes, VASCO DE GAMA.)
+
+NÉLUSKO
+(à part.)
+Mon ancien maître ici! quel sort contraire!
+
+DON ALVAR
+(courant à Vasco et lui serrant la main.)
+Vasco! vers ces pays lointains,
+En même temps que nous qui vous a pu conduire?
+
+VASCO DE GAMA
+Aidé de mes amis, au prix de tous mes biens,
+J'ai frété ce navire.
+
+DON PÉDRO
+(avec ironie.)
+Pour nous suivre.
+
+VASCO DE GAMA
+Avant vous Dieu m'a fait arriver.
+
+DON PÉDRO
+C'est donc alors pour nous braver?
+
+VASCO DE GAMA
+Non, seigneur; mais pour vous sauver.
+(Don Pédro ordonne à tout le monde de se retirer.)
+
+## Scène IV
+(VASCO DE GAMA, DON PÉDRO.)
+
+VASCO DE GAMA
+Quel destin, ou plutôt quel aveugle délire,
+Vous conduit vers l'écueil fatal
+Où don Bernard Diaz, mon vaillant amiral,
+Est venu briser son navire?
+C'est peu des récifs ennemis,
+Vous verrez, contre vous, surgir de ces rivages
+D'innombrables canots dont les guerriers sauvages
+Viendront de vos vaisseaux vous ravir les débris.
+(Don Pédro, avec ironie.)
+
+VASCO DE GAMA
+Du péril où le sort vous entraine
+On peut encor se préserver;
+Et Portugais, malgré ma haine,
+Je viens à vous pour vous sauver.
+
+DON PÉDRO
+(Avec défiance.)
+Comment! c'est moi que votre haine
+D'un tel danger veut préserver?
+
+VASCO DE GAMA
+Les fils de la même patrie,
+Entre eux se doivent secourir.
+Hâtez-vous: la mer en furie
+Ne vous permettra plus de fuir.
+
+DON PÉDRO
+(avec ironie.)
+Est-ce bien pour moi tant de zèle?
+N'est-ce pas pour une autre?…
+
+VASCO DE GAMA
+Eh bien! oui, c'est pour celle
+Que j'adorais: Inès, que j'ai juré
+De sauver. dussé-je avec elle
+Arracher à la mort un rival abhorré!
+(Ensemble.)
+
+DON PÉDRO
+Je vois votre perfidie!
+C'est au nom de la patrie
+Que par vous serait ravie
+Une femme à son époux.
+N'irritez pas dans mon âme
+La colère qui m'enflamme!
+Mais mon honneur le réclame,
+Je l'ordonne.. éloignez-vous.
+
+VASCO DE GAMA
+Une lâche perfidie
+Vainement me l'a ravie.
+Je lui dois toujours ma vie,
+En dépit de son époux.
+Si l'amour que j'ai dans l'âme
+De colère vous enflamme,
+Et si votre honneur réclame,
+(Portant la main à son épée.)
+Ordonnez… je suis à vous.
+
+DON PÉDRO
+Insensé! ta jeunesse oublie
+Que, seul, je règne sur mon bord;
+Et l'imprudent qui me défie
+A déjà mérité la mort.
+
+VASCO DE GAMA
+D'un noble Portugais est-ce là le langage?
+
+DON PÉDRO
+Je pourrais te punir par le glaive des lois!
+
+VASCO DE GAMA
+Vous invoquez la loi, quand il faut du courage!
+
+DON PÉDRO
+Tu me braves encore!
+
+VASCO DE GAMA
+Et tu trembles, je crois?
+(Ensemble.)
+
+DON PÉDRO
+Je contiens à peine
+Ma rage et ma haine.
+J'ai soif de ton sang.
+Tremble que ta vie,
+En ce jour n'expie
+L'outrage et l'affront
+Dont rougit mon front
+
+VASCO DE GAMA
+Je contiens à peine
+Ma trop juste haine:
+Mon courroux croissant
+A soif de son sang.
+Ta main ennemie
+Doit prendre ma vie
+Pour venger l'affront
+Dont rougit ton front!
+(Tirant son épée.)
+Défends-toi! défends-toi!
+
+DON PÉDRO
+(appelant.)
+Soldats, à moi!
+
+## Scène V
+(Les PRÉCÉDENTS, DON ALVAR, NÉLUSKO, MATELOTS et SOLDATS; puis INÈS, SÉLIKA et les FEMMES.)
+(Les matelots et les soldats accourus, à l'appel de don Pédro, se précipitent sur Vasco, qu'ils désarment.)
+
+DON PÉDRO
+(aux soldats qui retiennent Vasco.)
+Au grand mât du vaisseau qu'on l'attache;
+Que les balles de vos mousquets
+Nous en fassent justice!
+
+VASCO DE GAMA
+Lâche!
+C'est aux lois de l'honneur qu'ainsi tu satisfais?
+
+INÈS E SÉLIKA
+(chacune d'elles à part.)
+C'est lui! c'est lui!
+
+DON PÉDRO
+(aux soldats, leur montrant Vasco.)
+La mort!
+
+INÈS E SÉLIKA
+(se jetant à genoux.)
+Que ma voix vous fléchisse!
+
+DON PÉDRO
+Soldats, qu'on obéisse!
+(Le temps s'est troublé, l'orage a grondé d'abord dans le lointain, puis s'est approché davantage.)
+
+DON ALVAR E CORO
+Aux voiles! aux cordages!
+Voici les orages!
+(A ce moment, un bruit effroyable se fait entendre. Le vaisseau vient de donner sur des récifs.)
+
+NÉLUSKO
+Tremblez tous! nous bravons ton orgueil:
+Grâce à moi, ton vaisseau vient de toucher l'écueil!
+
+## Scène VI
+(Une foule d'Indiens s'élancent sur le pont. En un instant don Pédro, don Alvar, les matelots, qui dans le désordre du naufrage n'ont pu se mettre en défense, sont désarmés et renversés.)
+
+NÉLUSKO
+(aux Indiens.)
+A vous, mes compagnons, à vous nos ennemis!
+Sur ces récifs je vous les ai conduits.
+(Ensemble.)
+
+INÈS E CORO
+(Les femmes.)
+Grand Dieu! calmez votre courroux!
+Et dans le ciel recevez-nous!
+
+CORO
+(Indiens.)
+Brahma! Brahma!
+Force et courage
+Aux enfants de Siva!
+Brahma!
+Gloire et pillage
+Il nous accordera!
+Ni paix, ni trêve
+Aux chrétiens que voilà!
+Sous notre glaive
+Tout tombera
+(Les Indiens reconnaissant Sélika.)
+Ah! Sélika!
+(Une partie des Indiens est prosternée aux pieds de Sélika, d'autres ont levé le fer sur don Pédro et les Portugais enchaînés. Ils vont les frapper. Un geste de Sélika les arrête.)
+
+# Acte quatrième
+(Le théâtre représente à gauche l'entrée d'un temple d'architecture indienne: à droite, un palais; au fond, des monuments somptueux.)
+
+## Scène première
+(SÉLIKA, NÉLUSKO, Le GRAND PRÊTRE DE BRAHMA, BRAHMES, MALGACHES ET INDIENS de diverses castes.)
+(Marche, cortège, ballet.)
+
+NÉLUSKO
+(à Sélika.)
+Nous jurons par Brahma,
+Par Wichnou, par Siva,
+Ces dieux dont l'Indoustan révère la puissance,
+Nous jurons obéissance
+A la fille de nos rois.
+
+CORO
+Nous jurons obéissance
+A la fille de nos rois.
+
+NÉLUSKO
+Et Sélika, par nos mains couronnée
+Jure, vous l'entendez, le maintien de nos lois!
+(Sélika étend la main sur le livre d'or.)
+Sur ce livre sacré, dans ce temple autrefois
+Déposé par Brahma.
+
+SÉLIKA
+(à part avec inquiétude.)
+Quelle est ta destinée,
+Vasco?
+(Regardant tour à tour le grand Prêtre et Nélusko.)
+Je tremble. et n'ose interroger.
+(Un coup de tam-tam se fait entendre, il est suivi d'un grand cri. Sélika se lève.)
+
+LE GRAND PRÊTRE DE BRAHMA
+(à Sélika.)
+Jamais, tu l'as juré, jamais nui étranger
+Ne souillera de sa présence impie
+Le sol sacré de la patrie.
+
+NÉLUSKO
+Reine, le glaive saint vient de les égorger
+
+SÉLIKA
+(cherchant à cacher son émotion.)
+Ciel! tous!
+
+CORO
+(Un guerrier, bas à Nélusko.)
+Hors un seul, qu'au fond de leur navire
+Ils avaient enchainé.. lui seul encor respire.
+
+NÉLUSKO
+(à part, avec colère.)
+Vasco, peut-être!
+(Au Guerrier, à voix basse.)
+Cours; qu'on l'immole à l'instant.
+(Le Guerrier sort.)
+
+LE GRAND PRÊTRE DE BRAHMA
+(à Sélika.)
+Aux autels de nos dieux, la couronne t'attend:
+(Il entre avec Sélika et les prêtres dans le temple.)
+
+NÉLUSKO
+(aux Indiens qui sont près de lui.)
+Amis, suivons notre reine.
+(Fausse sortie; on entend du tumulte)
+Quel est ce bruit?
+
+CORO
+(Un brahme.)
+De ces chrétiens l'on traîne
+Les femmes à la mort.
+
+NÉLUSKO
+J'ai décidé leur sort.
+Vers le mancenillier, au sombre et noir feuillage,
+Dans les bosquets sacrés
+(S'adressant aux soldats.)
+allez, guidez leurs pas.
+Leurs membres fatigués, sous ce tranquille ombrage,
+Trouveront le sommeil...... ainsi que le trépas.
+(Il sort du même côté que Sélika.)
+
+## Scène II
+(VASCO suivi de quelques soldats.)
+
+VASCO DE GAMA
+(admirant tout ce qui l'entoure.)
+(Air.)
+Oui, les voilà, ce n'est plus un mensonge,
+Ces bords heureux que je voyais en songe!
+Ce jour découvre enfin à mes sens étonnés
+Les climats inconnus que j'avais devinés.
+Salut, salut, Ô nouveau monde,
+Cieux transparents, riches pays......!
+Soleil, dont la clarté m'inonde !!
+Je t'ai vu! Vasco t'a conquis!
+O terre en merveilles féconde,
+À nous, tes trésors et tes biens!
+Beau paradis sorti de l'onde,
+Désormais tu nous appartiens !!
+
+## Scène III
+(VASCO DE GAMA, BRAHMES et SOLDATS.)
+
+CORO
+(l'entourant et le menaçant.)
+Qu'à frapper le fer s'apprête
+Encor!
+Que l'écho vengeur répète:
+La mort!
+
+VASCO DE GAMA
+(revenant à lui.)
+Que disent-ils? mourir!.. Dans quel moment, hélas!
+Mourir vainqueur !! sans que rien ici-bas,
+O douloureux martyre!
+Me survive et proclame mon nom!…
+(S'adressant à ceux qui l'entourent.)
+Vous ne le voudrez pas?... non...... non !!
+Conduisez-moi vers ce navire
+Dont la voile brille à vos yeux;
+A mes amis laissez-moi dire
+Que le succès comble mes vœux:
+Qu'en montrant la route nouvelle
+Qui de la vieille Europe aura brisé les fers,
+Je lui lègue gloire étérnelle
+Et le sceptre de l'univers!!
+Pitié pour ma mémoire,
+Vous à qui j'ai recours
+Ne prenez que mes jours,
+Et laissez-moi la gloire!
+Tous les tourments que votre haine assemble
+Ont, pour moi, moins de cruauté;
+Car c'est mourir deux fois que perdre ensemble
+La vie et l'immortalité!
+Pitié pour ma mémoire,
+Vous à qui j'ai recours!
+Ne prenez que mes jours,
+Et laissez-moi la gloire!
+
+CORO
+(l'entraînant.)
+Qu'à frapper le fer s'apprête
+Encor!
+Que l'écho vengeur répète:
+La mort! la mort!
+(Tous ont levé la hache et vont frapper Vasco).
+
+## Scène IV
+(Les PRÉCÉDENTS, SÉLIKA, suivie de NÉLUSKO, du GRAND-PRÊTRE et de toute sa cour.)
+
+SÉLIKA
+(du haut des marches du temple, apercevant Vasco.)
+Arrêtez!
+
+VASCO DE GAMA
+Sélika!
+(A la voix de Sélika, les soldats s'arrêtent, Sélika court à Vasco.)
+
+VASCO DE GAMA
+(à voix basse.)
+C'est toi que je revois,
+Toi, qui vers moi descends, déesse protectrice
+
+SÉLIKA
+(de même.)
+Est-ce donc la première fois?
+
+NÉLUSKO
+(à demi-voix à Sélika.)
+Voulez-vous le soustraire au supplice!..
+
+LE GRAND PRÊTRE DE BRAHMA
+(à voix haute.)
+Et, pour un inconnu, braver ici les lois
+Qu'aux pieds des saints autels vient de jurer ta voix!!
+
+TUTTI
+Oui, mort aux étrangers! que la loi s'accomplisse!
+
+LE GRAND PRÊTRE DE BRAHMA
+Par mes ordres déjà, jusques aux femmes, tous
+Ont expiré sous nos coups!
+
+VASCO DE GAMA
+(avec désespoir.)
+Inès!
+
+NÉLUSKO
+(le regardant.)
+Elle n'est plus.
+
+VASCO DE GAMA
+Inès, tu m'es ravie!
+Eh bien, prenez ma vie !!
+(Se tournant vers les brahmes.)
+Frappez donc!
+
+SÉLIKA
+(à part, regardant Vasco avec douleur.)
+Ah! cruel!
+
+LE GRAND PRÊTRE DE BRAHMA
+A l'étranger la mort!
+
+SÉLIKA
+(prenant la main de Vasco.)
+Et si ce n'était pas un étranger?
+
+VASCO DE GAMA
+Qu'entends-je?
+
+SÉLIKA
+(à demi-voix.)
+Silence! et permets-moi de te sauver encor;
+Tu m'oublieras après!...!
+(Au grand prêtre et au peuple.)
+Si, par un sort étrange,
+Il était notre frère?
+
+TUTTI
+O ciel!
+
+SÉLIKA
+Si le destin,
+Par des liens que rien ne peut détruire
+A moi l'avait uni?
+
+NÉLUSKO
+(à part.)
+Dieu !! qu'ose-t-elle dire?
+
+SÉLIKA
+Oui, votre reine, esclave au rivage lointain,
+A vu sauver par lui son honneur... et ma main,
+(A Nélusko.)
+Tu le sais, fut sa récompense.
+(à voix basse.)
+Toi seul pourrais me démentir..
+Mais songes-y… s'il meurt, je veux mourir!
+(A voix haute, se tournant vers les prêtres et vers le peuple.)
+Peuple, en votre présence,
+Oui, Nélusko peut l'attester encor.
+
+LE GRAND PRÊTRE DE BRAHMA
+(vivement.)
+Devant nos dieux et sur le livre d'or.
+(Sur un signe du grand prêtre, un brahme va chercher le livre sacré, sur lequel Sélika a prêté serment à la première scène.)
+
+NÉLUSKO
+(hésitant et regardant Sélika.)
+(Cavatine.)
+L'avoir tant adorée,
+Et, dévouement fatal!
+Je l'aurai donc livrée
+Aux bras de mon rival !!
+Non, je ne puis....
+(Il rencontre un regard suppliant de Sélika.)
+Encor ce sacrifice!
+Que Nélusko périsse
+Ainsi que son honneur!
+
+TUTTI
+Réponds.
+
+NÉLUSKO
+Allons, comblons sa joie......
+Qu'heureuse, elle me voie
+Mourir... de son bonheur!
+(En ce moment on présente à Nélusko le livre d'or).
+
+LE GRAND PRÊTRE DE BRAHMA E CORO
+Réponds.... réponds?…
+
+NÉLUSKO
+(faisant un effort sur lui-même.)
+Eh bien, je jure devant vous,
+Je jure..... qu'elle l'aime..... et qu'il est son époux.
+
+TUTTI
+Son époux!
+(Tous s'inclinent devant Vasco.)
+
+NÉLUSKO
+(seul debout et à part.)
+L'avoir tant adorée
+Et, dévouement fatal!
+C'est moi qui l'ai livrée
+Aux bras de mon rival!
+(Il sort précipitamment.)
+
+SÉLIKA
+(avec joie.)
+Il est sauvé !!
+
+LE GRAND PRÊTRE DE BRAHMA
+(s'avançant au milieu du théâtre.)
+Peuple, écoutez ma voix:
+Les dieux de l'Indoustan, dont nous suivons les lois,
+Veulent que l'union sous d'autres cieux jurée
+Soit, devant nos autels, à jamais consacrée.
+
+SÉLIKA
+(s'approchant de Vasco qui vient de tressaillir, lui dit à voix basse et avec douleur:)
+Va, ne crains rien....
+
+LE GRAND PRÊTRE DE BRAHMA
+Brahma! Wichnou!! Siva!
+Vous, que toujours l'Inde adora,
+Gloire à vous!
+(A Vasco et à Sélika).
+Buvez ce philtre saint, ce breuvage si doux,
+Où du soleil vit la puissante flamme:
+Buvez, heureux époux,
+Qu'il remplisse votre âme
+De cet amour divin qui doit vous réunir,
+Et qui par la mort seule un jour pourra finir!
+(A Vasco).
+Bois étranger, pour que l'on te confie
+Le trésor que Brahma vient de rendre à nos vœux
+(A Sélika).
+Bois à ton tour: que le nœud qui vous lie
+Reste à jamais sous la garde des dieux!
+Ici, priez tous deux; nous au pied des autels
+Allons tous répéter nos hymnes solennels.
+(Il sort, suivi de tous à l'exception de Sélika et de Vasco.)
+
+## Scène V
+(Sélika, Vasco.)
+
+VASCO DE GAMA
+(chancelant et cherchant en vain à retrouver ses idées.)
+Quel trouble!... quel vertige!...
+La raison m'abandonne… où suis-je?
+À mes regards un voile a couvert le passé,
+Qui s'enfuit loin de moi comme un rêve effacé!
+
+SÉLIKA
+Le vaisseau de don Pédro est brisé.
+
+VASCO DE GAMA
+Je le sais.
+
+SÉLIKA
+Et tous ses compagnons immolés.
+
+VASCO DE GAMA
+Je le sais.
+
+SÉLIKA
+Mais en mer on peut voir encore ton navire,
+Où tes amis tremblants et par toi délaissés,
+Impatients, t'attendent..
+
+VASCO DE GAMA
+Je le sais.
+
+SÉLIKA
+L'hymen que ton salut me force de souscrire,
+O Vasco!! tu le peux accepter sans effroi...
+Car, reçu par nos dieux, il n'engage que moi.
+Mais l'époux de la reine est libre et parle en maitre.
+Dès demain, dès ce soir peut-être,
+Sur ma pirogue il peut, rejoignant ses amis,
+Fuir ces climats, regagner son pays.
+
+VASCO DE GAMA
+Quel délire inconnu soudain vient me saisir!
+Des maux que je souffrais je perds le souvenir...
+Mes yeux sont éblouis, d'enivrantes clartés
+Et de désirs nouveaux mes sens sont agités!
+
+SÉLIKA
+Adieu, fuis loin de nous, fuis avec ta victoire;
+Laisse-moi le malheur.
+
+VASCO DE GAMA
+Non, je ne le puis croire....
+Reine, à toi, le malheur?
+
+SÉLIKA
+(avec douleur.)
+Tu n'as jamais compris
+Qu'on puisse aimer, souffrir et mourir de sa peine....
+
+VASCO DE GAMA
+Qu'entends-je? et quelle erreur fut si longtemps la mienne!
+Quel voile te cachait à mes yeux?
+
+SÉLIKA
+Le mépris.
+
+VASCO DE GAMA
+Tais-toi !! c'est blasphémer!... jamais nulle mortelle
+À mes regards charmés ne s'offrit aussi belle.
+(La contemplant avec amour.)
+Et de ton œil de feu la dévorante ardeur,
+Comme un rayon de flamme a passé dans mon cœur
+Te quitter à présent.... jamais!
+
+SÉLIKA
+Erreur fatale!
+Ne m'as-tu pas déjà vendue à ma rivale?
+
+VASCO DE GAMA
+Ah! ne m'accable pas! je suis à tes genoux,
+O Sélika, pardonne à ton époux!
+
+SÉLIKA
+Ciel! que dis-tu?
+(Ensemble.)
+
+SÉLIKA
+Vers toi, mon idole,
+Tout mon cœur s'envole;
+Ta douce parole
+Me fait tressaillir.
+Ma faiblesse augmente:
+Par ta voix touchante,
+D'amour frémissante,
+Je me sens fléchir!
+
+VASCO DE GAMA
+Vers toi, mon idole,
+Tout mon cœur s'envole;
+Et, pour toi, j'immole
+Ma gloire à venir,
+D'amour frémissante,
+Mon âme est brûlante;
+L'espoir et l'attente
+Me font tressaillir!
+Oui! je t'aime!... je t'aime!!
+
+SÉLIKA
+Ah! ne dis pas ce mot... il m'égare moi-même!!
+
+VASCO DE GAMA
+Devant ton Dieu, devant le mien,
+Sois ma femme!
+
+SÉLIKA
+Songes-y bien!
+Car moi, si je suis ton épouse,
+Je le sens, je serai jalouse
+De tout!... même... d'un souvenir
+Qu'à jamais de ton cœur il te faudrait bannir!!
+En aurais-tu la force?
+
+VASCO DE GAMA
+Oui, près de toi
+J'oublierai tout!
+
+SÉLIKA
+A moi!... toujours à moi!...
+(Ensemble.)
+
+SÉLIKA
+Vers toi, mon idole,
+Oui, mon cœur s'envole!!
+Je t'aime et j'immole
+Jusqu'au souvenir.
+Mon délire augmente:
+D'amour frémissante,
+Mon âme est brûlante;
+Je me sens mourir!
+
+VASCO DE GAMA
+Vers toi, mon idole,
+Oui, mon cœur s'envole!!
+Et pour toi j'immole
+Ma gloire à venir!
+Mon délire augmente:
+D'amour frémissante
+Mon âme est brûlante;
+Je me sens mourir!
+
+## Scène VI
+(Les mêmes, LES PRÊTRES et LE PEUPLE.)
+
+LE GRAND PRÊTRE DE BRAHMA
+(élevant les mains sur Vasco et Sélika qui s'inclinent devant lui.)
+Triple divinité redoutable au parjure
+De ces époux reçois les vœux!
+Par Siva, l'âme de la nature,
+Soyez unis! soyez heureux!!
+
+TUTTI
+Soyez unis! soyez heureux!
+(Les femmes entourent Sélika, lui mettent sur la tête une couronne de fleurs et la couvrent d'un voile. D'autres forment autour d'elle avec leurs voiles un rempart transparent.)
+
+CORO
+Rempart de gaze,
+Cachez le feu qui les embrase!
+Que, dès ce jour,
+Constante ivresse, dans le silence,
+Les récompense
+De leur amour!
+(Vasco contemple la reine avec amour; tout à coup un chant lointain arrive à son oreille.)
+
+INÈS E CORO
+(en dehors.)
+Adieu...... rive du Tage,
+O regrets superflus!
+Amis de mon jeune âge,
+Vous ne me verrez plus!
+
+VASCO DE GAMA
+(tressaillant.)
+Quel prodige! quelle magie!
+Les chants si doux de la patrie,
+Pour moi, descendent-ils des cieux?
+Inès...... ton ombre fidèle
+Dans les airs m'adresse-t-elle
+Encor ses derniers adieux!
+(Ne pouvant résister à son émotion, il veut s'élancer du côté où se fait entendre le chœur des femmes, mais un groupe de jeunes filles l'entoure et l'entraîne vers Sélika, qui en ce moment se dirige vers son palais sous les voûtes de gaze fermées par les voiles des Bayadères.)
+
+CORO
+Remparts de gaze,
+Cachez le feu qui les embrase!!
+Que dès ce jour,
+Constante ivresse, dans le silence,
+Les récompense
+De leur amour!
+
+# Acte cinquième
+(Les jardins de la reine. Arbres des tropiques; masses de fleurs et de fruits. A gauche l'entrée du palais.)
+
+## Scène première
+(SÉLIKA, INÈS, entourée de soldats.)
+
+SÉLIKA
+Quoi se peut-il?... par lui déjà trahie!…
+Vasco! voilà donc ton serment!…
+L'ingrat!… Un instant avilie,
+Je reprends tous mes droits. Ce n'est plus maintenant
+L'épouse, mais la reine.... une reine outragée,
+Qui redevient ton juge et qui sera vengée:
+Ta lâche perfidie aura son châtiment.
+(se tournant vers Inès.)
+Avant que ma vengeance ordonne ton supplice,
+Approche, esclave, et réponds-moi.
+Par quelle trahison ou par quel artifice,
+Ce perfide était-il, en ces lieux, près de toi?
+
+INÈS
+Mourante, je fuyais, il s'offrit à ma vue.
+
+SÉLIKA
+Et que te disait-il, tremblant et l'âme émue?
+
+INÈS
+Il disait que l'hymen venait d'unir vos jours,
+Qu'à vous étaient son existence
+Et ses serments et sa reconnaissance.
+
+SÉLIKA
+Et pourtant il t'aime toujours!
+
+INÈS
+Non! et que votre cœur, ô reine, lui pardonne!
+N'écoutant que l'honneur, hélas! il m'abandonne…
+Il me fuit à jamais!...
+
+SÉLIKA
+(avec douleur et colère.)
+Il t'aimera toujours!
+
+INÈS
+A vos yeux, si tel est son crime,
+Tombe sur moi votre courroux!
+Il est juste, il est légitime,
+Et je l'implore à vos genoux!
+Oui, c'est, ma seule prière:
+Quand on n'a plus de bonheur sur la terre,
+A des maux sans espoir quand nos jours sont livrés,
+Mieux vaut mourir!... frappez!
+(Regardant Sélika, qui jusque-là est restée immobile et la tête baissée.)
+O reine!... vous pleurez!
+(Ensemble.)
+
+SÉLIKA
+(à part.)
+Voilà, voilà tous mes tourments!
+Pauvre femme! pauvre victime!
+Comment, hélas! lui faire un crime.
+De tous les maux que je ressens?
+
+INÈS
+Oui, voilà ce que je ressens!
+Je vous l'ai dit, voilà mon crime.
+Vengez-vous! frappez la victime,
+Délivrez-la de ses tourments!
+
+SÉLIKA
+Tu sens donc, en pensant à celui qui t'est cher....
+
+INÈS
+Et l'amour et la haine en mon âme indécise!
+
+SÉLIKA
+(portant la main à son cœur.)
+Et puis là... là... comme une main de fer...
+
+INÈS
+Qui me torture et qui me brise!
+(Ensemble.)
+
+SÉLIKA
+Voilà tout ce que je ressens!
+Pauvre femme! pauvre victime!
+Que je la plains! car son seul crime
+Est de souffrir tous mes tourments!
+
+INÈS
+Oui, voilà ce que je ressens
+Je vous l'ai dit, voilà mon crime!
+Vengez-vous! frappez la victime,
+Délivrez-la de ses tourments!
+
+SÉLIKA
+O longue souffrance
+Qui déjà commence!
+Et mon cœur balance
+A s'en délivrer!
+Pour briser mes chaînes,
+Dieu qui vois mes peines,
+Daigne m'inspirer!
+
+INÈS
+O longue souffrance
+Qui déjà commence!
+Et son cœur balance
+A m'en délivrer!
+Pour briser mes chaînes,
+Dieu qui voit mes peines,
+Daigne l'inspirer!
+
+## Scène II
+(Les PRÉCÉDENTS, NÉLUSKO, suivi de plusieurs soldats.)
+
+SÉLIKA
+(aux soldats, montrant Inès.)
+Emmenez cette esclave.
+(Les soldats emmènent Inès.)
+(A Nélusko.)
+Et toi, loin de ces lieux
+Guide Vasco.
+
+NÉLUSKO
+Quoi, libre?
+
+SÉLIKA
+(écrivant sur ses tablettes.)
+Oui. Tous les deux!…
+Tu vas à l'instant les conduire
+Vers ce navire
+Qu'en mer on aperçoit encor.
+Et puis. écoute bien: quand, monté sur son bord,
+Il partira. remets-lui ces tablettes.
+Pas avant!.. tu m'entends!
+
+NÉLUSKO
+(avec joie.)
+Ah! livrez-les sans crainte entre mes mains discrètes.
+Ce jour heureux qui finit mes tourments,
+O reine, vous rendra le bonheur et la gloire!
+
+SÉLIKA
+Et lorsque pour jamais tu verras de nos bords
+S'éloigner leur vaisseau... viens me trouver alors
+A ce rocher terrible et sur ce promontoire
+Qui domine les flots,
+
+NÉLUSKO
+Ah! n'en approchez pas!
+Là, s'il vous en souvient, s'étend l'immense ombrage
+Du noir mancenillier, de l'arbre du trépas.
+Malheur à qui s'assoit sous son fatal feuillage!
+
+SÉLIKA
+Ne crains rien... laisse-moi.
+
+NÉLUSKO
+Malheur à l'imprudent
+Qui respire ses fleurs au parfum enivrant!
+Un instant il se croit aux régions célestes,
+Extase mensongère et dangereux transport
+Qui conduit par degré du délire à la mort!
+
+SÉLIKA
+De ces rameaux funestes
+J'éloignerai mes pas... Mais de ces lieux
+On découvre la mer, et c'est ce que je veux.
+(Nélusko sort par la droite et Sélika rentre dans le palais.)
+(Le théâtre change et représente un promontoire qui domine la mer. Un arbre occupe le milieu de la scène,)
+
+## Scène III
+SÉLIKA
+(seule, s'avance lentement jusqu'au bord de la mer qu'elle contemple quelque temps en silence.)
+D'ici je vois la mer, immense. et sans limite
+Ainsi que ma douleur!
+Et le flot furieux qui se brise et s'agite
+Hélas! comme mon cœur!
+(S'avançant vers le mancenillier.)
+O temple redoutable! ô dôme de feuillage,
+Qui balancez au loin vos funèbres rameaux!
+Je viens à vous! je viens chercher après l'orage
+Le calme, le sommeil et l'oubli de mes maux...
+Car votre ombre éternelle est l'ombre des tombeaux!
+(Cueillant les fleurs qui tombent des branches du mancenillier.)
+O riante couleur! ô fleur vermeille et belle!
+Viens sur le sein de l'épouse nouvelle!
+Sois ma parure!… sois mon bouquet nuptial!
+(Le regardant d'un air triste, puis le respirant.)
+Ton doux parfum, dit-on, donne un bonheur fatal,
+Dans les cieux entr'ouverts, un instant il fait vivre,
+Et puis, d'un long sommeil à jamais vous endort,
+Comme l'amour il nous enivre
+Et comme lui donne la mort.
+Ah! l'on dit vrai... ma tête et se trouble et s'égare…
+De mes sens enchantés quel délire s'empare!
+O douce extase!
+Transports heureux!
+L'amour m'embrase
+De tous ses feux!
+Divin délire!
+Accords joyeux!
+Oui, Dieu m'inspire…
+A mes regards s'ouvrent les cieux:
+Brahma m'apparaît radieux!
+Au sein de ce nuage
+Brillant et lumineux,
+De Vasco c'est l'image.
+C'est lui qui parait à mes yeux!
+Vasco, te voilà donc! ô délices suprêmes!
+Quand tu reviens, reviennent les beaux jours.
+Je m'abusais… n'est-il pas vrai? tu m'aimes!
+Oui, tu m'aimes toujours!
+Il l'a dit! il l'a dit! ô séduisante ivresse!
+O moment enchanteur!
+Dans ses bras il me presse,
+Je sens son cœur battre contre mon cœur!
+(Sélika, commençant à s'endormir, est tombée au pied du mancenillier.)
+
+CORO
+(Chœur aérien, que croit entendre Sélika dans son délire.)
+C'est ici le séjour
+De l'éternel amour.
+De ta constance
+Le ciel te récompense!
+Ici. toujours...
+Mêmes amours!
+
+SÉLIKA
+(levant les yeux vers le haut du mancenillier.)
+O céleste séjour,
+D'un éternel amour!
+(Le délire qu'elle éprouve lutte encore en elle contre le froid qui peu à peu l'engourdit et l'endort.)
+(On entend un coup de canon. A ce bruit, Sélika tressaille, ouvre ses yeux appesantis, regarde du côté de la mer, et apercevant le vaisseau qui s'éloigne, pousse un cri de douleur.)
+
+SÉLIKA
+C'était un songe!
+
+## Scène IV
+(Sélika, Nélusko.)
+
+NÉLUSKO
+O transports d'allégresse!
+Partis. partis! ils ont quitté ces lieux
+Voyez-vous leur navire?
+
+SÉLIKA
+Ah! rendez-moi les cieux!
+(Nélusko l'aperçoit, pousse un cri et court se jeter à ses pieds.)
+
+NÉLUSKO
+Reviens à toi, ma maîtresse adorée!
+Aux chants des noirs esprits, par ces fleurs enivrée,
+Tu t'endors!…
+(Sélika fait un geste d'adieu à Nélusko et lui ordonne de se retirer.)
+Reine infortunée,
+Tu veux mourir! Ma destinée
+Était de m'immoler pour toi!
+
+SÉLIKA
+Cher Nélusko.. pardonne-moi,
+
+NÉLUSKO
+Déjà sa main est froide et glacée! O terreur!
+C'est la mort!
+
+SÉLIKA
+Non! c'est le bonheur!
+(Elle expire les yeux tournés vers le ciel; dans le lointain, le chœur aérien reprend et semble accompagner son âme vers les cieux. Dans ce moment, une foule de peuple se précipite sur le théâtre, mais elle s'arrête effrayée, n'osant s'avancer sous l'ombrage du mancenillier. Nélusko reste seul à genoux près de Sélika qu'il soutient dans ses bras.)
+(Ensemble.)
+
+CORO
+(Le peuple, avec effroi.)
+N'approchez pas! n'approchez pas!
+Ces rameaux donnent le trépas!
+
+NÉLUSKO
+(avec amour et exaltation.)
+Auprès de toi je reste, hélas!
+Je veux partager ton trépas!
+
+CORO
+(Chœur aérien.)
+Pour elle s'ouvre le séjour
+Où règne un éternel amour!
+(Nélusko tombe expirant aux pieds de Sélika. Le navire paraît encore à l'horizon.)
