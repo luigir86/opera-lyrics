@@ -1,0 +1,3105 @@
+title: Les contes d'Hoffmann
+composer: Jacques Offenbach
+librettist: Jules Barbier
+year: 1881
+source: https://www.loc.gov/item/2010657107/
+license: Pubblico dominio (Library of Congress, Music Division); trascrizione CC0
+
+# Acte premier
+(La taverne de maitre Luther.)
+(Intérieur d'une taverne allemande. Au fond, à droite, en pan coupé, grande porte donnant sur la rue. A gauche, en pan coupé, une fenêtre à petits vitraux. Dans le milieu un large enfoncement rempli de petits tonneaux symétriquement rangés autour d'un tonneau colossal surmonté d'un petit Bacchus tenant une banderole qui porte cet exergue: " AU TONNEAU DE NUREMBERG. " — Au-dessus des tonneaux s'étagent des rayons garnis de flacons de toutes formes. Devant le grand tonneau un petit comptoir. Sur le premier plan à gauche un grand poële; à droite, une horloge de bois et une petite porte cachée dans la boiserie. Cette boiserie s'étend sur la muraille, tout autour de la salle, à hauteur d'homme. Çà et là des tables et des bancs.)
+
+## Scène première
+(Esprits, puis La Muse.)
+(Il fait nuit; la scène est éclairée par un rayon de lune.)
+
+CORO
+(Chœur invisible.)
+Glou! glou! glou! glou! je suis la bière
+
+CORO
+Glou! glou! glou! glou! je suis le vin!
+
+CORO
+Mon écume argente le verre.
+
+CORO
+Je le dore d'un flot divin!
+
+CORO
+Glou!
+
+CORO
+Glou!
+
+CORO
+Glou! glou! glou; nous sommes
+Les amis des hommes;
+Nous chassons d'ici
+Langueur et souci.
+Glou!
+(Quelques esprits sortent des tonneaux et dansent. — Le grand tonneau s'entr'ouvre et donne passage à la Muse qui saute lestement en scène pardessus le comptoir et se trouve éclairée par le rayon de lune. — Les esprits se groupent autour d'elle.)
+
+LA MUSE
+La vérité, dit-on, sortait d'un puits; la Muse,
+Si vous le permettez, sortira d'un tonneau,
+S'en remettant du soin de trouver son excuse
+A tous les gens de bien qui ne boivent pas d'eau.
+La Muse? direz-vous... quelle Muse?... une folle
+Qui s'est enamourée, au seuil d'un cabaret,
+D'un ingrat que les yeux d'une beauté frivole
+Vont asservir encore à leur perfide attrait!...
+Oui, j'aime cet Hoffmann dont j'ai séché les larmes,
+Alors que dans la vie, océan inconnu,
+S'élançant au hasard, sans boussole et sans armes,
+Il y brisait son âme et son cœur ingénu!...
+Et déjà je gardais son foyer solitaire,
+Quand cette femme encor vient s'offrir à ses yeux
+Et troubler des ardeurs stériles de la terre
+Cette âme où s'éveillait l'amour fécond des cieux!
+Elle est sur la scène; un peuple l'acclame;
+Le divin Mozart prête à ses accents
+Ce foyer menteur, cette ardente flamme
+Qui d'Hoffmann jadis embrasa les sens!
+Je veux qu'il répudie un amour qui m'outrage
+Et m'appartienne tout entier!
+Vous, flacons et tonneaux, secondez mon ouvrage;
+Votre ivresse fait oublier!
+(Elle disparaît avec les esprits dans les tonneaux.)
+
+CORO
+(invisible.)
+Glou! glou! glou! glou; nous sommes
+Les amis des hommes;
+Nous chassons d'ici
+Langueur et souci.
+Glou!...
+
+## Scène II
+(Luther, garçons de taverne, puis Lindorf et Andrès.)
+
+LUTHER
+(entrant suivi de ses garçons.)
+Allons! mes enfants, préparez cette salle! Le premier acte de Don Juan va finir ici nous allons recevoir, dans un moment, M. Hoffmann et ses joyeux amis.
+(A un de ses garçons.)
+Toi, Fritz, à tes casseroles!... Le souper pour dix heures précises, après la représentation. Il est à remarquer que, quand le souper se fait attendre, ces messieurs cassent la vaisselle! Affaire d'habitude!...
+(Les garçons éclairent et préparent la salle. Luther s'approche d'un garçon qui a ouvert la petite porte de droite et qui écoute.)
+Qu'est-ce que tu écoutes, toi? Tu te permets d'écouter la musique de Mozart! A tes chopes, drôle! à tes chopes!
+(Il le pousse par l'épaule. — A part.)
+C'est un prince russe qui fit ouvrir cette porte de communication entre le théâtre et ma taverne, pour n'avoir qu'un pas à faire de sa maîtresse à ma cave. Depuis ce temps-là, tous mes garçons veulent se faire ténors!... Je mettrai un verrou.
+(Il va pour fermer la porte et s'arrête.)
+Oh! oh! Voilà monsieur le conseiller Lindorf qui nous arrive en droite ligne des coulisses. Qu'a-t-il donc? il paraît agité.
+
+LINDORF
+(entrant précipitamment et poussant Andrès devant lui.)
+Le conseiller Lindorf, morbleu!... Tu ne connais pas le conseiller Lindorf?...
+
+LINDORF
+Tu ne l'as pas vu offrir des pastilles à ta divine maîtresse, là, tout à l'heure, derrière un portant de coulisse?
+
+ANDRÈS
+Non!
+
+LINDORF
+Des pastilles qu'elle a daigné trouver exquises?...
+
+ANDRÈS
+Non!
+
+LINDORF
+Eh bien! c'est moi!
+
+ANDRÈS
+Qui?
+
+LINDORF
+C'est moi qui suis Lindorf!
+
+LINDORF
+(l'imitant)
+
+LUTHER
+(intervenant, à Andrès.)
+Mais, mon ami, tout le monde connaît le conseiller Lindorf!... J'ai dans ma cave un vin qui porte son nom!...
+
+LINDORF
+(sans écouter Luther.)
+Adorable Stella!... Le regard qu'elle m'a jeté en me disant: " elles sont exquises!... " m'a brûlé le sang!...
+
+ANDRÈS
+(riant.)
+Hi!
+
+LUTHER
+(très gracieux.)
+Alors ce ne sera pas trop de deux bouteilles pour rafraichir monsieur le conseiller?...
+
+LINDORF
+Tout ce que tu voudras, mon ami! va! va!
+
+LUTHER
+(à un garçon.)
+Deux bouteilles pour monsieur le conseiller Lindorf!...
+(Aux autres garçons.)
+Par ici, vous autres!
+(Il sort avec ses garçons.)
+
+## Scène III
+(Lindorf, Andrès.)
+
+LINDORF
+Dis-moi! à Milan, d'où elle vient...
+
+LINDORF
+Elle a fait tourner bien des têtes, n'est-ce pas?
+
+ANDRÈS
+Dame!
+
+LINDORF
+Est-ce qu'on peut lui résister?
+
+LINDORF
+Une voix de rossignol!...
+
+LINDORF
+Et des yeux!...
+
+LINDORF
+Aussi tendres que le cœur, sans doute?
+
+LINDORF
+Crois-tu qu'elle aime quelqu'un?...
+(Andrès, sans répondre, fait glisser son pouce sur son index.)
+Hein?...
+(Même geste d'Andrès.)
+Plaît-il?...
+(Andrès se frappe la paume de la main avec le pouce.)
+Ah! très bien!...
+(Lui donnant de l'argent.)
+Tiens! voilà dix thalers. — Aime-t-elle
+
+LINDORF
+Enfer! n'importe! Son nom?
+
+ANDRÈS
+(avec indignation.)
+(Il fait de nouveau glisser son pouce sur son index.)
+
+LINDORF
+Comment, encore!
+(Lui donnant de l'argent.)
+Tiens, arabe! dix et dix font vingt. — Son nom?...
+
+ANDRÈS
+(lui montrant une lettre qu'il tient à la main.)
+
+LINDORF
+(lisant la suscription de la lettre.)
+Hoffmann!... J'en étais sûr! Je ne te demande pas cette lettre, tu ne me la donnerais pas.
+
+LINDORF
+Mais tu me la vendrais peut-être avec plaisir?
+
+LINDORF
+(lui offrant de l'argent.)
+Dix thalers pour la lettre?
+
+ANDRÈS
+Non!
+
+LINDORF
+(levant sa canne.)
+
+ANDRÈS
+Oui!
+(Il prend l'argent et donne la lettre.)
+
+LINDORF
+Il me ruine, ce gredin-là!... Va-t-en au diable!
+
+ANDRÈS
+(Il sort.)
+
+## Scène IV
+LINDORF
+(seul.)
+Voyons si la maîtresse est aussi monosyllabique que le valet. Ce que je fais n'est pas délicat, mais je suis habitué à ces façons d'agir. D'ailleurs, j'ai payé la lettre; donc elle est à moi.
+(Il ouvre la lettre et en tire une petite clef.)
+Tiens! une clef!
+(Lisant.)
+" Cher Hoffmann, te souviendras-tu de m'avoir aimée? Me pardonneras-tu ce que je t'ai fait souffrir? Voici la clef de ma loge. " — Ah! ah! je suis plus heureux que je ne croyais. — " Je t'attends dans deux heures, après la représentation. Tu peux te venger; je t'aime. Stella. " — Oh! les femmes! les femmes! Celle-ci a rencontré au début de sa vie un de ces cœurs simples qui se donnent tout entiers et elle en a fait bon marché. Aujourd'hui que ce naïf amoureux est devenu le conteur Hoffmann et le plus grand ivrogne de toute l'Allemagne, il lui prend envie de goûter du nouveau et elle vient le chercher jusque dans la taverne de maître Luther! Eh! bien, non! cela ne sera pas!
+Dans les rôles d'amoureux
+Langoureux
+Je suis pitoyable;
+Mais j'ai de l'esprit comme un diable,
+Comme un diable!
+Mes yeux lancent des éclairs,
+Des éclairs!
+J'ai dans tout le physique
+Un aspect satanique
+Qui produit sur les nerfs
+L'effet d'une pile électrique,
+Électrique!...
+Par les nerfs j'arrive au cœur;
+Je triomphe par la peur,
+Par la peur!
+Oui, chère prima donna,
+Quand on a
+La beauté parfaite,
+On doit dédaigner un poète,
+Un poète!
+De ce boudoir parfumé,
+Parfumé,
+Que le diable m'emporte,
+Si je n'ouvre la porte!
+Mon rival est aimé,
+Je ne le suis pas, que m'importe?
+Que m'importe?
+Sans parler du positif.
+Je suis vieux, mais je suis vif!
+Je suis vif!
+(Il regarde sa montre.)
+Deux heures devant moi!... Si j'ai bonne mémoire,
+C'est dans ce cabaret qu'avec de jeunes fous
+Hoffmann vient deviser et boire!
+Surveillons-le jusqu'au moment du rendez-vous!
+
+## Scène V
+(Lindorf, Luther, garçons.)
+
+LUTHER
+(entrant, suivi de ses garçons.)
+Vite! vite! Qu'on se remue!
+Les brocs! les chopes! les quinquets!
+Les toasts vont suivre les bouquets
+Et souhaiter la bienvenue
+A cet astre du firmament!
+Vivement, garçons, vivement!
+(Les garçons achèvent de préparer la salle. — La porte du fond s'ouvre; Nathanaël, Hermann, Wolframm, Wilhelm et une troupe d'étudiants entrent gaiement en scène.)
+
+## Scène VI
+(Lindorf, Luther, Nathanael, Wolframm, Hermann, Wilhelm, étudiants, garçons de taverne.)
+
+CORO
+Drig! drig! drig! maitre Luther,
+Tison d'enfer,
+Drig! drig! drig! à nous ta bière,
+A nous ton vin!
+Jusqu'au matin,
+Remplis mon verre
+Jusqu'au matin,
+Remplis les pots d'étain!
+
+NATHANAEL
+Luther est un brave homme;
+Tire la laire! C'est demain qu'on l'assomme;
+Tire lan la!
+
+CORO
+Tire lan la!
+(Les étudiants frappent des gobelets sur les tables.)
+
+LUTHER
+(allant de table en table avec les garçons et servant les étudiants.)
+Voilà, Messieurs, voilà!
+
+HERMANN
+Sa cave est d'un bon drille;
+Tire la laire,
+C'est demain qu'on la pille!
+Tire lan la!
+
+CORO
+Tire lan la!
+(Bruit de gobelets.)
+
+LUTHER
+Voilà, Messieurs, voilà!
+
+WILHELM
+Sa femme est fille d'Ève;
+Tire lan laire!
+C'est demain qu'on l'enlève;
+Tire lan la!
+
+CORO
+Tire lan la!
+
+LUTHER
+Voilà, Messieurs, voilà!
+
+CORO
+Drig! drig! drig! maitre Luther,
+Tison d'enfer!
+Drig! drig! drig! à nous ta bière;
+A nous ton vin!
+Jusqu'au matin,
+Remplis mon verre!
+Jusqu'au matin,
+Remplis les pots d'étain!
+(Les étudiants s'assoient, boivent et fument dans tous les coins.)
+
+LUTHER
+Eh! bien, Stella?...
+
+NATHANAEL
+Vrai Dieu! la belle créature!
+Comme au chef-d'œuvre de Mozart
+Elle prête l'accent d'une voix ferme et sûre!
+C'est la grâce de la nature,
+Et c'est le triomphe de l'art!
+Que mon premier toast soit pour elle!
+Je bois à la Stella!
+
+TUTTI
+Vivat! à la Stella!
+
+NATHANAEL
+Comment Hoffmann n'est-il pas là
+Pour fêter avec nous cette étoile nouvelle!
+Eh! Luther!... ma grosse tonne!
+Qu'as-tu fait de notre Hoffmann?
+
+WILHELM
+C'est ton vin qui l'empoisonne!
+
+HERMANN
+Tu l'as tué, foi d'Hermann!
+
+TUTTI
+Rends-nous Hoffmann!
+
+LINDORF
+(à part.)
+Au diable Hoffmann!...
+
+NATHANAEL
+Morbleu! qu'on nous le rapporte,
+Ou ton dernier jour a lui!
+
+LUTHER
+Messieurs, il ouvre la porte,
+Et son ombre est avec lui!
+
+TUTTI
+Vivat! C'est lui!
+
+LINDORF
+(à part.)
+Veillons sur lui!
+
+## Scène VII
+(Les mêmes, Hoffmann, Nicklausse.)
+
+HOFFMANN
+(d'un air sombre.)
+amis!
+
+NICKLAUSSE
+Bonjour!
+
+HOFFMANN
+Un tabouret! un verre!
+pipe!
+
+NICKLAUSSE
+(railleur.)
+Pardon, seigneur!... Sans vous déplaire,
+Je bois, fume et m'assieds comme vous!... part à deux!
+
+CORO
+C'est juste!... Place à tous les deux!
+(Hoffmann et Nicklausse s'assoient; Hoffmann se prend la tête entre les mains.)
+
+NICKLAUSSE
+(fredonnant.)
+Notte e giorno mal dormire...
+
+HOFFMANN
+(brusquement.)
+Tais-toi, par le diable...
+
+NICKLAUSSE
+(tranquillement.)
+Oui, mon maître...
+
+NATHANAEL
+(à Hoffmann.)
+Oh! oh! d'où vient cet air fâché?
+
+WILHELM
+C'est à ne pas te reconnaître.
+
+HERMANN
+Sur quelle herbe as-tu donc marché?
+
+HOFFMANN
+Hélas! sur une herbe morte
+Au souffle glacé du nord!...
+
+NICKLAUSSE
+Et là, près de cette porte,
+Sur un ivrogne qui dort!
+
+HOFFMANN
+C'est vrai!... Ce coquin-là, pardieu! m'a fait envie!
+A boire! et comme lui couchons dans le ruisseau
+
+NATHANAEL
+Sans oreiller?...
+
+HOFFMANN
+La pierre!
+
+WILHELM
+Sans rideau?
+
+HOFFMANN
+Le ciel!
+
+HERMANN
+Sans couvrepied?
+
+HOFFMANN
+La pluie
+
+NATHANAEL
+As-tu le cauchemar, Hoffmann?...
+
+HOFFMANN
+Non; mais ce soir,
+Tout à l'heure, au théâtre...
+
+TUTTI
+Eh! bien?
+
+HOFFMANN
+J'ai cru revoir...
+Baste!... À quoi bon rouvrir une vieille blessure?
+La vie est courte! Il faut l'égayer en chemin!
+Il faut boire, chanter et rire à l'aventure.
+Sauf à pleurer demain!
+
+NATHANAEL
+Chante donc le premier, sans qu'on te le demande!
+Nous ferons chorus!
+
+HOFFMANN
+Soit!...
+
+WILHELM
+Quelque chose de gai!
+
+HERMANN
+La chanson du Rat!
+
+NATHANAEL
+Non! moi, j'en suis fatigué.
+Ce qu'il nous faut, c'est de la légende
+De Klein-Zach!...
+
+TUTTI
+Oui, bravo! Klein-Zach!...
+
+HOFFMANN
+Va pour Klein-Zach!
+Il était une fois à la cour d'Eysenack
+Un petit avorton qui se nommait Klein-Zach!
+Il était coiffé d'un colbac
+Et ses jambes faisaient clic clac!
+Clic, clac!...
+Voilà Klein-Zach!
+
+CORO
+Clic, clac!
+Voilà Klein-Zach!
+
+HOFFMANN
+Il avait une bosse en guise d'estomac;
+Ses pieds ramifiés semblaient sortir d'un sac
+Son nez était noir de tabac,
+Et sa tête faisait cric crac,
+Cric, crac!
+Voilà Klein-Zach!
+
+CORO
+Cric, crac!
+Voilà Klein-Zach!
+
+HOFFMANN
+Quant aux traits de sa figure...
+(Il semble s'absorber peu à peu dans son rêve.)
+Quant aux traits de sa figure.
+Ah! sa figure était charmante!... Je la vois,
+Belle comme le jour où, courant après elle,
+Je quittai comme un fou la maison paternelle
+Et m'enfuis à travers les vallons et les bois!
+Ses cheveux, en torsades sombres,
+Sur son col élégant jetaient leurs chaudes ombres,
+Ses yeux, enveloppés d'azur,
+Promenaient autour d'elle un regard frais et pur!
+Et, comme notre char emportait sans secousse
+Nos cœurs et nos amours, sa voix vibrante et douce
+Aux cieux qui l'écoutaient jetait ce chant vainqueur
+Dont l'éternel écho résonne dans mon cœur!
+
+NATHANAEL
+O bizarre cervelle!
+Qui diable peins-tu là?... Klein-Zach?...
+
+HOFFMANN
+Je parle d'elle!
+
+NATHANAEL
+(lui touchant l'épaule.)
+Qui?
+
+HOFFMANN
+(sortant de son rêve.)
+Non!... personne! rien! mon esprit se troublait!
+Rien!... Et Klein-Zach vaut mieux tout difforme qu'il est!...
+Quand il avait trop bu de genièvre ou de rack,
+Il fallait voir flotter les deux pans de son frac
+Comme des herbes dans un lac!
+Et le monstre faisait flic, flac!...
+
+TUTTI
+Flic, flac!
+Voilà Klein-Zach!
+
+CORO
+Flic, flac!
+Voilà Klein-Zach!
+
+HOFFMANN
+(jetant son verre.)
+Peuh!... Cette bière est détestable!
+Allumons le punch! grisons-nous!
+Et que les plus fous
+Roulent sous la table!...
+
+CORO
+Oui, grisons-nous!...
+(Mouvement général. On éteint les lumières; Luther allume un immense bol de punch; une lumière bleuâtre éclaire la scène.)
+
+NICKLAUSSE
+A la bonne heure, au moins! voilà que l'on se pique
+De raison et de sens pratique!
+Peste soit des cœurs langoureux!
+
+NATHANAEL
+Gageons qu'Hoffmann est amoureux!
+
+HOFFMANN
+Amoureux!... Le diable m'emporte
+Si jamais je le deviens!
+
+LINDORF
+(à demi-voix.)
+Eh! eh!... l'impertinence est forte;
+Il ne faut jurer de rien!
+
+HOFFMANN
+(se retournant.)
+(Reconnaissant Lindorf.)
+Quand on parle du diable,
+On en voit les cornes!...
+
+NICKLAUSSE
+Pardon!
+La perruque!... chaste don
+D'une épouse trop aimable!
+
+CORO
+Respect aux maris! Ne les raillons pas!
+Nous serons un jour dans le même cas!
+
+HOFFMANN
+(gracieux.)
+Et par où votre diablerie
+Est-elle entrée ici, cher oiseau de malheur?
+
+LINDORF
+(se levant et avec la même grâce.)
+Par la porte, aussi bien que votre ivrognerie,
+Chère ciguë en fleur!
+
+HOFFMANN
+Comme Anselmus, rare merveille,
+Venez-vous me mettre en bouteille,
+Cher auteur de mes maux?
+
+LINDORF
+Vous me prenez pour une bûche;
+La piquette se met en cruche,
+Cher diseur de bons mots!
+
+HOFFMANN
+C'est donc, si la chose est vraie,
+Que vous en buvez, cher pot?
+
+LINDORF
+Si je la bois, je la paie,
+Cher orateur de tripot!
+
+HOFFMANN
+Avec l'argent qu'à moi-même
+Vous me volez, cher vautour?
+
+LINDORF
+En admettant qu'un bohême
+Soit volable, cher amour!
+
+HOFFMANN
+(levant son verre.)
+A madame votre femme,
+Cher suppôt de Lucifer!
+
+LINDORF
+(même jeu.)
+Elle en mourra, sur mon âme,
+Cher échappé de l'enfer!
+(Ils boivent.)
+
+NICKLAUSSE E CORO
+Simple échange de politesse!
+C'est ainsi qu'à l'ombre des bois
+De deux bergers, pour leurs maîtresses,
+Alternaient les chants et les voix!
+
+HOFFMANN
+(aux étudiants.)
+Je vous dis, moi, qu'un malheur me menace!
+(Montrant Lindorf.)
+Je ne l'ai pas rencontré face à face
+Qu'il ne m'en soit arrivé quelque ennui!
+Tout mauvais sort me vient de lui!...
+Si je joue il me fait perdre!
+
+LINDORF
+Bon! il faut croire
+Que vous jouez mal!
+
+HOFFMANN
+Si je bois,
+J'avale de travers!
+
+LINDORF
+Vous ne savez pas boire!
+
+HOFFMANN
+j'aime...
+
+LINDORF
+(ricanant.)
+Ah! ah! monsieur aime donc quelquefois!
+
+HOFFMANN
+Après?...
+
+NATHANAEL
+Il ne faut pas en rougir, j'imagine.
+Notre ami Wilhelm que voilà
+pour Léonor et la trouve divine;
+Hermann aime Gretchen, et moi je me ruine
+Pour la Fausta!
+
+HOFFMANN
+(à Wilhelm.)
+Oui, Léonor, ta virtuose!...
+(à Hermann.)
+Gretchen, ta poupée inerte, au cœur glacé!
+(à Nathanaël.)
+Et ta Fausta, pauvre insensé!
+La courtisane au front d'airain!
+
+NATHANAEL
+Esprit morose,
+Grand merci pour Fausta, Gretchen et Léonor!
+
+HOFFMANN
+Baste! autant celles-là que d'autres!
+
+NATHANAEL
+Ta maîtresse est donc un trésor
+Que tu méprises tant les nôtres?...
+
+HOFFMANN
+Ma maîtresse?...
+(A part.)
+Oui. Stella!
+Trois femmes dans la même femme!
+Trois âmes dans une seule âme!
+Artiste, jeune fille et courtisane!...
+(Tendant la main vers la droite.)
+Ma maîtresse? Non pas! dites mieux! trois maîtresses!
+Trio charmant d'enchanteresses
+Qui se partagèrent mes jours!
+Voulez-vous le récit de ces folles amours?...
+
+CORO
+Oui, oui!
+
+NICKLAUSSE
+Que parles-tu de trois maîtresses?
+
+HOFFMANN
+Fume!...
+Avant que cette pipe éteinte se rallume,
+Tu m'auras sans doute compris,
+O toi qui dans ce drame où mon cœur se consume
+(Railleur.)
+Du bon sens emportas le prix!...
+(Tous les étudiants vont reprendre leurs places.)
+
+LUTHER
+(rentrant en scène.)
+Messieurs, on va lever le rideau.
+
+NATHANAEL
+Qu'il se lève!
+C'est là notre moindre souci!
+
+LINDORF
+(à part.)
+Avant que l'opéra s'achève
+J'ai le temps d'écouter aussi.
+(Luther va reprendre sa place à son comptoir.)
+
+CORO
+Écoutons! il est doux de boire
+Au récit d'une folle histoire
+En suivant le nuage clair
+Que la pipe jette dans l'air!
+
+HOFFMANN
+(s'asseyant sur le coin d'une table.)
+Je commence.
+
+CORO
+Silence!
+
+LINDORF
+(à part.)
+une heure, j'espère, ils seront à quia
+
+HOFFMANN
+Le nom de la première était Olympia!
+
+# Acte deuxième
+
+(Olympia.)
+(Un riche cabinet de physicien donnant sur une galerie dont les portes sont closes par des tapisseries, portes latérales fermées également par des portières. Le théâtre est éclairé par des bougies.)
+
+## Scène première
+SPALANZANI
+(seul. Il tient la portière de droite soulevée.)
+Là! charmante! Voilà une belle fille, et qui est bien à moi, je m'en vante!...
+(Il laisse retomber la portière.)
+Il y a beaucoup de braves bourgeois qui ne pourraient pas en dire autant. C'est qu'elle vaut des millions, oui! chère enfant!... Elle me fera regagner les cinq cents ducats que vient de me coûter la banqueroute du juif Élias!... Vieux coquin.
+(Se frottant les mains.)
+Allons! allons! tout va bien; et n'était Coppélius!... Diable de Coppélius!... Pourvu qu'il ne vienne pas réclamer sa part de paternité! Bah! Je l'ai payé en bons écus et il voyage à l'heure qu'il est loin de Munich avec ses baromètres et ses lunettes. Ne nous mettons pas martel en tête et ne songeons qu'à rendre ma fête splendide et digne de mes hôtes!
+
+## Scène II
+(Spalanzani, Hoffmann.)
+
+HOFFMANN
+(saluant.)
+Monsieur!
+
+SPALANZANI
+Eh! bonjour, mon cher Hoffmann!... Quelle exactitude!
+(Lui serrant la main.)
+Enchanté de vous voir, mon ami. Vous êtes de tous mes élèves celui que j'estime le plus! Nous avons renoncé à nos rêves de poète, n'est-ce pas? nous voulons devenir un savant? nous prenons goût à la physique!... et pourquoi cette métamorphose?
+
+HOFFMANN
+Je
+
+SPALANZANI
+Ne me répondez pas! je lis dans les cœurs!...
+(Se frottant les mains.)
+Eh! eh! c'est aujourd'hui que ma fille fait son entrée dans le monde. Cette chère Olympia!... je crois qu'elle aura un joli succès! Ne l'avez-vous pas entrevue derrière sa jalousie?...
+
+HOFFMANN
+Il est vrai que...
+
+SPALANZANI
+Bien! bien!... il ne faut pas rougir pour cela!... quoi de plus naturel que de lorgner une belle fille? Eh bien! sa beauté n'est rien, mon ami... Elle est pétrie de talents! et quel caractère! Vous verrez! vous verrez!... Ah! la physique! belle chose que la physique!...
+
+HOFFMANN
+(à part.)
+Quel diable de rapport trouve-t-il entre la physique et sa fille?
+
+## Scène III
+(Les MÊMES, COCHENILLE, Six Laquais vêtus d'une livrée jaune et verte.)
+
+COCHENILLE
+(bégayant.)
+Mon... onsieur... voici les la... aquais.
+
+SPALANZANI
+Comment? comment? pourquoi jaune et vert? On m'avait promis des livrées or et chamois. Ils ressemblent à des perroquets.
+
+COCHENILLE
+Mon... onsieur, le... le loueur a cru que c'était pour une soi... rée d'a... d'avocats.
+
+SPALANZANI
+Voleur! C'est bon! Allumez partout!...
+
+COCHENILLE
+Et le cham... ampagne?
+
+SPALANZANI
+C'est juste!... on aura soif! Excusez-moi, mon cher Hoffmann, je reviens dans l'instant. A la cave, Cochenille!... à la cave!
+(Il sort par le fond, suivi de Cochenille et des laquais.)
+
+## Scène IV
+(Hoffmann seul.)
+
+HOFFMANN
+Allons! courage et confiance!
+Je deviens un puits de science!
+Il faut tourner selon le vent.
+Pour mériter celle que j'aime,
+Je saurai trouver en moi-même
+L'étoffe d'un savant!
+Elle est là!... si j'osais!...
+(Il soulève tout doucement la portière de droite.)
+C'est elle!...
+Elle sommeille!... qu'elle est belle!...
+Oh! vivre deux!... n'avoir qu'une même espérance,
+Un même souvenir!
+le bonheur, partager la souffrance,
+Partager l'avenir!
+Laisse, laisse ma flamme
+Verser en toi le jour!
+Laisse éclore ton âme
+Aux rayons de l'amour!
+divin!... Soleil dont l'ardeur nous pénètre
+Et nous vient embraser!...
+délire où l'on sent tout son être
+Se fondre en un baiser!...
+Laisse, laisse ma flamme
+Verser en toi le jour!
+Laisse éclore ton âme
+Aux rayons de l'amour!
+(Il soulève de nouveau la portière; Nicklausse paraît.)
+
+## Scène V
+(Hoffmann, Nicklausse.)
+
+NICKLAUSSE
+Pardieu!... j'étais bien sûr de te trouver ici?
+
+HOFFMANN
+(laissant brusquement retomber la portière.)
+
+NICKLAUSSE
+Pourquoi?... C'est là que respire
+La colombe qui fait ton amoureux souci,
+La belle Olympia? Va, mon enfant! admire!
+
+HOFFMANN
+Oui, je l'adore!
+
+NICKLAUSSE
+Attends à la connaître mieux!
+
+HOFFMANN
+L'âme qu'on aime est aisée à connaître!
+
+NICKLAUSSE
+(railleur.)
+Quoi? d'un regard... par la fenêtre?
+
+HOFFMANN
+Il suffit d'un regard pour embrasser les cieux!
+
+NICKLAUSSE
+Quelle chaleur! Au moins sait-elle que tu l'aimes!
+
+HOFFMANN
+Non!
+
+NICKLAUSSE
+Écris-lui!
+
+HOFFMANN
+Je n'ose pas.
+
+NICKLAUSSE
+Pauvre agneau! Parle-lui!
+
+HOFFMANN
+Les dangers sont les mêmes.
+
+NICKLAUSSE
+Alors, chante, morbleu! pour sortir d'un tel pas!
+
+HOFFMANN
+Monsieur Spalanzani n'aime pas la musique!
+
+NICKLAUSSE
+(riant.)
+Oui, je sais! Tout pour la physique...
+Une poupée aux yeux d'émail
+Jouait au mieux de l'éventail
+Auprès d'un petit coq en cuivre;
+Tous deux chantaient à l'unisson
+D'une merveilleuse façon,
+Dansaient, caquetaient, semblaient vivre.
+
+HOFFMANN
+Plaît-il? pourquoi cette chanson?
+
+NICKLAUSSE
+Le petit coq, luisant et vif,
+Avec un air rébarbatif,
+Tournait par trois fois sur lui-même;
+Par un rouage ingénieux,
+La poupée, en roulant les yeux,
+Soupirait et disait: je t'aime!...
+
+HOFFMANN
+Est-ce à Olympia que tu fais allusion?
+
+NICKLAUSSE
+Moi?... Dieu m'en garde!...
+
+HOFFMANN
+(allant à la porte de droite et soulevant la portière.)
+Étrange immobilité!... Il semble, en effet, que la vie manque à ce regard, le sang à ce visage, comme si son âme avait quitté son corps! A quoi pense-t-elle?...
+(Nicklausse lève les épaules et remonte vers le fond; — Hoffmann reste absorbé dans sa contemplation. — Coppélius entre tout doucement par la porte de gauche; il a un sac sur l'épaule et des baromètres à la main.)
+
+## Scène VI
+(Les MÊMES, COPPÉLIUS.)
+
+COPPÉLIUS
+C'est moi, Coppélius!... à nous deux, mon vieux Spalanzani!... Je doute que ma visite lui fasse grand plaisir.
+
+NICKLAUSSE
+(se retournant.)
+Hein?...
+
+COPPÉLIUS
+Ce monsieur paraît bien absorbé dans sa contemplation.
+(Regardant par dessus l'épaule d'Hoffmann.)
+Ah! ah! notre Olympia!
+
+NICKLAUSSE
+(à part.)
+Leur Olympia?...
+
+COPPÉLIUS
+Eh! jeune homme! Monsieur!...
+
+NICKLAUSSE
+(s'avançant.)
+Inutile!...
+Voilà le seul moyen de vous faire entendre.
+(Il frappe sur l'épaule d'Hoffmann.)
+
+HOFFMANN
+(se retournant.)
+
+NICKLAUSSE
+(riant.)
+Vous voyez!...
+
+COPPÉLIUS
+(saluant.)
+Monsieur! Belle fille, n'est-ce pas? Belle fille tout à fait!...
+
+HOFFMANN
+(avec humeur.)
+Monsieur, je.
+
+COPPÉLIUS
+Vous ne regardiez pas Olympia, la fille de mon ami Spalanzani?
+
+HOFFMANN
+Votre ami, dites-vous?...
+
+COPPÉLIUS
+Oui, Monsieur, c'est moi qui lui vends des baromètres;
+(Saluant.)
+Coppélius, fabricant de baromètres, thermomètres, hygromètres. — Monsieur n'aurait pas besoin d'un baromètre?...
+
+HOFFMANN
+Non, merci!
+
+NICKLAUSSE
+Il ne se soucie pas de savoir le temps qu'il fait.
+
+COPPÉLIUS
+Oui, je comprends. — Heureux les amoureux, n'est-ce pas?... La pluie ou le soleil leur est tout un.
+
+HOFFMANN
+Vous dites!...
+
+COPPÉLIUS
+Achetez-moi donc un petit baromètre!...
+
+HOFFMANN
+Eh! morbleu!...
+
+NICKLAUSSE
+(à part.)
+Il y tient
+
+COPPÉLIUS
+Préférez-vous l'optique!... J'ai des yeux, de beaux yeux!...
+
+HOFFMANN
+(avec colère.)
+
+COPPÉLIUS
+(vidant à terre son sac rempli de lunettes, de lorgnettes et de lorgnons.)
+Voyez! de beaux yeux! de jolis yeux!...
+
+NICKLAUSSE
+Des lunettes?...
+
+COPPÉLIUS
+(accroupi.)
+Non, Monsieur! Des yeux véritables, des yeux vivants comme ceux de la nature, verts, noirs, bleus, tristes, gais, perçants et clairs!... Chacun de ces verres a une âme qui colore, transforme, anime ou flétrit les objets!...
+
+HOFFMANN
+(entre ses dents.)
+Charlatan!...
+
+COPPÉLIUS
+(avec flegme.)
+Pardon!... Opticien. — Tenez! ce lorgnon, par exemple; une pièce rare!... trois ducats!... Essayez!...
+(Il présente un lorgnon à Hoffmann.)
+
+HOFFMANN
+Pardieu, je veux savoir...
+(Il prend le lorgnon.)
+
+NICKLAUSSE
+Qu'est-ce qu'on voit là-dedans?...
+
+COPPÉLIUS
+Tout ce qu'on veut.
+
+HOFFMANN
+(soulevant la portière de droite et regardant avec le lorgnon.)
+
+COPPÉLIUS
+(remettant les lunettes dans le sac.)
+Oui, n'est-ce pas? L'enfant est plus belle encore?... Hein! Comme ses yeux s'animent! Comme ses joues se colorent! Comme son front resplendit!...
+(se relevant.)
+Trois ducats!
+
+HOFFMANN
+(dans l'extase.)
+Olympia!...
+
+COPPÉLIUS
+(allant faire retomber la portière.)
+Trois ducats!...
+
+HOFFMANN
+Ah! pourquoi me ravir cette apparition divine?
+
+NICKLAUSSE
+Il veut ses trois ducats!...
+
+HOFFMANN
+Eh! bien! donne-les!...
+
+NICKLAUSSE
+C'est juste!... privilège de l'amitié! C'est lui qui regarde et c'est moi qui paie. —
+(Donnant de l'argent à Coppélius.)
+
+COPPÉLIUS
+Monsieur!...
+(A part.)
+Eh! eh!... quel est l'amoureux qui n'a pas sa paire de lunettes?...
+
+## Scène VII
+(LES MÊMES, SPALANZANI, puis COCHENILLE.)
+
+SPALANZANI
+(entrant en se frottant les mains.)
+Tout est prêt!...
+(Il se rencontre nez à nez avec Coppélius.)
+Hein?
+
+COPPÉLIUS
+Bonjour!
+
+SPALANZANI
+Comment? vous voilà revenu
+
+COPPÉLIUS
+Est-ce que cela vous fâche?
+
+SPALANZANI
+Il était convenu.
+
+COPPÉLIUS
+Rien d'écrit!
+
+SPALANZANI
+Et votre parole?
+
+COPPÉLIUS
+Je la reprends!
+
+SPALANZANI
+Diable!
+(Se tournant vers Hoffmann.)
+Pardon, mon cher Hoffmann,
+une petite affaire à terminer.
+
+HOFFMANN
+Comment donc, cher maître!...
+(Il se retire avec Nicklausse dans le fond du théâtre.)
+
+SPALANZANI
+(à Coppélius.)
+Alors?
+
+COPPÉLIUS
+Cinq cents ducats et je vous tiens quitte
+
+SPALANZANI
+Encore?..
+
+COPPÉLIUS
+Aimez-vous mieux tout partager?
+
+SPALANZANI
+Mais Olympia est ma fille, que diable!
+
+COPPÉLIUS
+Pardon!.. elle a mes yeux!
+
+SPALANZANI
+Je vous les ai payés.
+
+SPALANZANI
+(à part.)
+Bien te prend, vieux coquin, que je ne sache pas ton secret. — Mais j'y pense. eh! eh! c'est une idée cela!...
+
+COPPÉLIUS
+Eh bien?..
+
+SPALANZANI
+Eh bien!... puisqu'il le faut, signez-moi la cession pleine et entière d'Olympia, y compris ses yeux, et je vous donne vos cinq cents ducats.
+
+COPPÉLIUS
+Espèces?
+
+SPALANZANI
+(tirant un papier de sa poche.)
+C'est tout comme... Une traite à vue sur le juif Élias.
+
+COPPÉLIUS
+Oui, maison solide.
+
+SPALANZANI
+Est-ce dit?
+
+COPPÉLIUS
+C'est dit.
+(Il tire ses tablettes de sa poche et écrit.)
+Pauvre chère enfant!.. C'est pour rien!.. Enfin!
+(Déchirant une feuille de ses tablettes et la présentant à Spalanzani.)
+Tenez!
+
+SPALANZANI
+Donnant, donnant!
+(Ils échangent les papiers.)
+
+COPPÉLIUS
+Savez-vous une idée qui me vient?
+
+SPALANZANI
+Laquelle?
+
+COPPÉLIUS
+Vous devriez marier Olympia.
+
+SPALANZANI
+Ah! ah! bonne idée, bonne idée!
+
+COPPÉLIUS
+Vous croyez que je plaisante?..
+(Montrant Hoffmann.)
+Demandez à cet imbécile!
+Il en est amoureux fou!
+
+SPALANZANI
+(riant.)
+Oui, je sais.
+
+COPPÉLIUS
+Quel nigaud!...
+
+SPALANZANI
+C'est jeune! c'est jeune!
+
+COPPÉLIUS
+(ramassant tout son bagage de lunettes et de baromètres.)
+Allons! je vous laisse à votre petite fête. Adieu!
+
+SPALANZANI
+Bonsoir!
+
+COPPÉLIUS
+(en passant devant Hoffmann)
+Eh! eh!
+
+COCHENILLE
+(paraissant.)
+Hi! hi!...
+
+NICKLAUSSE
+Ah! ah!
+(Coppélius sort. — Des rires étranges se font entendre dans la coulisse, comme des échos.)
+
+SPALANZANI
+(riant le dernier)
+Oh! oh!
+
+HOFFMANN
+(à part)
+Qu'ont-ils à rire?...
+
+SPALANZANI
+(à part.)
+mon bon ami, va te faire payer chez le juif Élias!...
+
+COCHENILLE
+Monsieur, voilà...voilà vos invités.
+
+SPALANZANI
+Enfin!..
+(A Hoffmann)
+La physique, mon cher! la physique!
+
+HOFFMANN
+(bas à Nicklausse.)
+
+NICKLAUSSE
+une manie!
+(Les laquais ouvrent les tapisseries. Les invités qui remplissent la galerie du fond entrent en scène.)
+
+## Scène VIII
+(Hoffmann, Spalanzani, Cochenille.)
+
+CORO
+Non, aucun hôte vraiment,
+Ne reçoit plus richement!
+Par le goût sa maison brille!
+Tout s'y trouve réuni.
+Ça, monsieur Spalanzani.
+Présentez-nous votre fille.
+On la dit faite à ravir,
+Aimable, exempte de vices.
+Nous comptons nous rafraîchir
+Après quelques exercices.
+Non, aucun hôte vraiment
+Ne reçoit plus richement!
+
+SPALANZANI
+Vous serez satisfaits, Messieurs, dans un moment.
+(Il fait signe à Cochenille de le suivre et sort avec lui par la droite, Les invités se promènent par groupes en admirant la demeure de Spalanzani. Nicklausse s'approche d'Hoffmann.)
+
+NICKLAUSSE
+(à Hoffmann.)
+Enfin, nous allons voir de près cette merveille,
+Sans pareille!
+
+HOFFMANN
+Silence! la voici!
+(Entrée de Spalanzani conduisant Olympia, Cochenille les suit. Curiosité générale.)
+
+## Scène IX
+(Les MÊMES, OLYMPIA.)
+
+SPALANZANI
+Mesdames et Messieurs,
+Je vous présente
+Ma fille Olympia.
+
+CORO
+Charmante!
+Elle a de très beaux yeux!
+Sa taille est fort bien prise!
+Voyez comme elle est mise!
+Il ne lui manque rien!
+Elle est très bien!
+
+SPALANZANI
+(à Olympia.)
+Tu vois comme on te complimente!
+
+CORO
+Charmante! charmante!
+
+SPALANZANI
+Mesdames et Messieurs, fière de vos bravos.
+Et surtout impatiente
+D'en conquérir de nouveaux,
+Ma fille, obéissant à vos moindres caprices,
+Va, s'il vous plait.
+
+NICKLAUSSE
+(à part.)
+Passer à d'autres exercices!
+
+SPALANZANI
+Vous chanter un grand air en suivant de la voix,
+Talent rare!...
+Le clavecin, la guitare,
+Ou la harpe, à votre choix.
+
+COCHENILLE
+(au fond du théâtre, en voix de fausset.)
+La harpe!
+(Une voix de basse répond dans la coulisse à la voix de Cochenille.)
+
+SPALANZANI
+Fort bien! Cochenille!
+Va vite nous chercher la harpe de ma fille!
+(Cochenille entre dans l'appartement d'Olympia.)
+
+HOFFMANN
+(à part.)
+Je vais l'entendre. ô joie!
+
+NICKLAUSSE
+(à part.)
+O folle passion!
+
+SPALANZANI
+(à Olympia.)
+Maitrise ton émotion,
+Mon enfant!
+
+OLYMPIA
+Oui!
+
+COCHENILLE
+(rentrant en scène avec une harpe)
+
+SPALANZANI
+(s'asseyant auprès d'Olympia et plaçant sa harpe devant lui.)
+Messieurs, attention!
+
+COCHENILLE
+A... attention!
+
+CORO
+Attention!
+
+OLYMPIA
+(accompagnée par Spalanzani. — De temps à autre sa voix faiblit, Cochenille lui touche l'épaule et l'on entend le bruit d'un ressort.)
+Les-oi-seaux-dans-la-char-mille,
+Dans-les-cieux-l'as-tre-du-jour,
+Tout-parle-à-la-jeu-ne-fil-le
+D'a-mour!
+D'a-mour!
+Voi-là
+La-chan-son-gen-tille,
+Voi-là
+La-chan-son-d'O-lym-pia!
+Tout-ce-qui-chante-et-ré-sonne
+Et-sou-pi-re-tour-à-tour
+É-meut-son-cœur-qui-fris-sonne
+D'a-mour!
+Voi-là
+La-chan-son-mig-non-ne,
+Voi-là
+La-chan-son-d'O-lym-pi-a
+Ha!
+
+CORO
+Quel effet!
+C'est parfait!
+L'oreille en est surprise!
+Comme elle vocalise!
+Il ne lui manque rien!
+Elle est très bien!
+
+HOFFMANN
+(à Nicklausse.)
+Ah! mon ami! quel accent!...
+
+NICKLAUSSE
+Quelles gammes!...
+(Cochenille a enlevé la harpe et tout le monde s'est empressé autour d'Olympia qui remercie tour à tour de la main droite et de la main gauche. Hoffmann la contemple avec ravissement. Un laquais vient dire quelques mots à Spalanzani.)
+
+SPALANZANI
+Allons, Messieurs! La main aux dames!...
+Le souper nous attend!
+
+CORO
+(avec force.)
+Le souper!... Bon cela!
+
+SPALANZANI
+A moins qu'on ne préfère
+d'abord...
+
+CORO
+(avec énergie.)
+Non!.. non!... le souper!.. bonne affaire.
+Ensuite on dansera.
+
+SPALANZANI
+Comme il vous plaira!
+
+HOFFMANN
+(s'approchant d'Olympia.)
+Oserai-je?...
+
+SPALANZANI
+(intervenant)
+Elle est un peu lasse;
+le bal,
+
+OLYMPIA
+Oui!
+
+SPALANZANI
+Vous voyez! Jusque-là
+Voulez-vous me faire la grâce
+De tenir compagnie à mon Olympia?
+
+HOFFMANN
+O bonheur!
+
+SPALANZANI
+(à part, en riant)
+Nous verrons ce qu'il lui chantera,
+
+NICKLAUSSE
+(à Spalanzani.)
+ne soupe pas?
+
+SPALANZANI
+Non!
+
+NICKLAUSSE
+(à part)
+Ame poétique!
+(Spalanzani passe un moment derrière Olympia. On entend de nouveau le bruit d'un ressort qu'on remonte, Nicklausse se retourne.)
+Plait-il?
+
+SPALANZANI
+Rien!... La physique! Ah! Monsieur!... La physique!
+(Il conduit Olympia à un fauteuil et l'y fait asseoir; puis il sort avec ses invités.)
+
+CORO
+(avec un enthousiasme croissant)
+Le souper, le souper, le souper nous attend!
+Non, aucun hôte vraiment,
+Ne reçoit plus richement!
+
+## Scène X
+(Hoffmann, Olympia.)
+
+HOFFMANN
+Ils se sont éloignés. Enfin! Ah! je respire!...
+Seuls! seuls tous deux!
+(S'approchant d'Olympia.)
+Que j'ai de choses à te dire;
+mon Olympia! Laisse-moi t'admirer..
+De ton regard charmant, laisse-moi m'enivrer!
+(Il touche légèrement l'épaule d'Olympia.)
+
+OLYMPIA
+Oui!
+
+HOFFMANN
+N'est-ce pas un rêve enfanté par la fièvre?
+J'ai cru voir un soupir s'échapper de ta lèvre!...
+(Il touche de nouveau l'épaule d'Olympia.)
+
+OLYMPIA
+Oui,
+
+HOFFMANN
+Doux aveu, gage de nos amours!
+m'appartiens! nos cœurs sont unis pour toujours!
+Ah! comprends-tu, dis-moi, cette joie éternelle
+Des cœurs silencieux?..
+Vivants, n'être qu'une âme, et du même coup d'aile
+Nous élancer aux cieux!
+Laisse, laisse ma flamme
+Verser en toi le jour!
+Laisse éclore ton âme
+Aux rayons de l'amour!
+(Il presse la main d'Olympia avec passion; celle-ci, comme si elle était mue par un ressort, se lève aussitôt, parcourt la scène en différents sens et sort enfin par une des portes du fond, sans se servir de ses mains pour écarter la tapisserie. Hoffmann se lève et suit Olympia dans ses évolutions.)
+
+HOFFMANN
+Tu me fuis?.. Qu'ai-je fait? Tu ne me réponds pas?..
+Parle!.. T'ai-je irritée... Ah! je suivrai tes pas!
+(Au moment où Hoffmann va s'éloigner à la suite d'Olympia, Nicklausse parait à l'une des portes opposées et l'interpelle.)
+
+## Scène XI
+NICKLAUSSE
+Eh! morbleu! modère ton zèle!
+Veux-tu qu'on se grise sans toi?...
+
+HOFFMANN
+(avec ivresse.)
+Nicklausse! je suis aimé d'elle!...
+Aimé, Dieu puissant...
+
+NICKLAUSSE
+Par ma foi!
+tu savais ce qu'on dit de ta belle!...
+
+HOFFMANN
+Qu'en peut-on dire? Quoi?
+
+NICKLAUSSE
+Qu'elle est morte!
+
+HOFFMANN
+Dieu juste!
+
+NICKLAUSSE
+Ou ne fut pas en vie
+
+HOFFMANN
+Ange que l'envie
+Suit en frémissant!...
+Justice éternelle!...
+Nicklausse!... je suis aimé d'elle!
+Aimé! Dieu puissant!...
+(Il sort rapidement; Nicklausse le suit.)
+
+## Scène XII
+COPPÉLIUS
+(entrant, furieux, par la petite porte de gauche.)
+Voleur... Brigand!.. Quelle déroute!...
+Élias fait banqueroute!..
+je saurai trouver le moment opportun
+me venger! Volé! moi!.. moi!.. Je tuerai quelqu'un!...
+(Les tapisseries du fond s'écartent. Coppélius se glisse dans la chambre d'Olympia.)
+
+## Scène XIII
+(Spalanzani, Hoffmann, Olympia, Nicklausse, Cochenille, Invités, Laquais, puis Coppélius.)
+
+SPALANZANI
+Voici la ritournelle
+
+HOFFMANN
+C'est la valse qui nous appelle.
+
+SPALANZANI
+(à Olympia.)
+Prends la main de monsieur, mon enfant!...
+(Lui touchant l'épaule.)
+Allons!...
+
+OLYMPIA
+Oui!
+(Hoffmann enlace la taille d'Olympia et ils commencent à valser. On leur fait place et ils disparaissent par la gauche. Le chœur les suit des yeux. Spalanzani cause sur le devant de la scène avec Nicklausse.)
+
+CORO
+Elle danse,
+(Pendant ce chœur, Hoffmann ont repassé en valsant dans le fond de la galerie et ont disparu par la droite. Le mouvement de la valse s'anime de plus en plus.)
+
+HOFFMANN
+(dans la coulisse.)
+Olympia!...
+
+SPALANZANI
+(remontant la scène)
+Qu'on les arrête!...
+
+CORO
+Qui de nous les arrêtera?..
+
+NICKLAUSSE
+Elle va lui casser la tête!
+(Hoffmann et Olympia reparaissent et descendent en scène en valsant de plus en plus vite. Nicklausse s'élance pour les arrêter.)
+Eh! mille diables!...
+(est violemment bousculé et va tomber sur un fauteuil en tournant plusieurs fois sur lui-même.)
+
+CORO
+Patatra!..
+
+SPALANZANI
+(s'élançant à son tour.)
+Halte-là!
+(Il touche Olympia à l'épaule. Elle s'arrête subitement. Hoffmann, étourdi, va tomber sur un canapé, Spalanzani continue en se retournant vers les invités.)
+Voilà!...
+Assez, ma fille!
+Toi, Cochenille,
+Reconduis-la!..
+(Il touche Olympia qui se tourne vers la droite.)
+
+COCHENILLE
+(poussant Olympia.)
+(Elle sort par la droite, suivie de Cochenille.)
+
+CORO
+Que voulez-vous qu'on dise?
+C'est une fille exquise!
+Il ne lui manque rien!
+Elle est très bien!...
+
+NICKLAUSSE
+(d'une voix dolente.)
+Est-il mort?..
+
+SPALANZANI
+(examinant Hoffmann.)
+Non! en somme,
+Son lorgnon seul est en débris!
+Il reprend ses esprits!
+
+CORO
+Pauvre jeune homme!...
+
+COCHENILLE
+(dans la coulisse.)
+Ah!
+(Il entre en scène la figure bouleversée.)
+
+SPALANZANI
+Quoi?
+
+COCHENILLE
+L'homme aux lunettes! Là
+
+SPALANZANI
+Miséricorde! Olympia!...
+
+HOFFMANN
+Olympia!...
+(Spalanzani va pour s'élancer, On entend dans la coulisse un bruit de ressorts qui se brisent avec fracas.)
+
+SPALANZANI
+Ah! terre et cieux! elle est cassée!
+
+HOFFMANN
+(se levant.)
+Cassée!...
+
+COPPÉLIUS
+(entrant par la droite et éclatant de rire)
+Ah! ah! ah! Fracassée!...
+(Hoffmann s'élance et disparait par la droite. Spalanzani et Coppélius se jettent l'un sur l'autre et se prennent au collet.)
+
+SPALANZANI
+Gredin!
+
+COPPÉLIUS
+Voleur!
+
+SPALANZANI
+Brigand!
+
+COPPÉLIUS
+Païen!
+
+CORO
+(tranquillement.)
+Lequel a tort? je n'en sais rien!
+
+HOFFMANN
+(apparaissant pâle et épouvanté)
+Un automate! Un automate!
+(Il se laisse tomber sur un fauteuil. Nicklausse cherche à le calmer. Éclat de rire général.)
+
+CORO
+Ah! ah! ah! la bombe éclate!
+Il aimait un automate!
+
+SPALANZANI
+(avec désespoir)
+Mon automate!
+
+TUTTI
+Un automate!
+
+CORO
+Ah! ah! ah! ah!
+
+# Acte troisième
+
+(À Venise, chez Crespel. — Une chambre bizarrement meublée. — À droite, un clavecin. — A gauche, canapé et fauteuil. — Violons suspendus au mur. — Au fond, deux portes en pan coupé. — Sur le premier plan, à gauche, une fenêtre en pan coupé formant enfoncement et donnant sur un balcon d'où l'on aperçoit le Rialto. — Soleil couchant. — Au fond, entre les deux portes, un grand portrait de femme accroché au mur.)
+
+## Scène première
+ANTONIA
+(seule.)
+(Elle est assise devant le clavecin et chante.)
+Elle a fui, la tourterelle,
+Elle a fui loin de toi!
+(Elle s'arrête et se lève.)
+Ah! souvenir trop doux! Image trop cruelle!
+Hélas! À mes genoux, je l'entends, je le voi!
+(Elle descend sur le devant de la scène.)
+Elle a fui, la tourterelle,
+Elle a fui loin de toi!…
+Mais elle est toujours fidèle
+Et te garde sa foi!
+Bien-aimé, ma voix t'appelle;
+Tout mon cœur est à toi!
+(Elle se rapproche du clavecin et continue, debout, en feuilletant la musique.)
+Chère fleur, qui viens d'éclore.
+Par pitié réponds-moi,
+Toi qui sais s'il m'aime encore,
+S'il me garde sa foi!..
+Bien-aimé, ma voix t'implore!
+Que ton cœur vienne à moi!
+(Elle se laisse tomber sur la chaise qui est devant le clavecin.)
+
+## Scène II
+CRESPEL
+(entrant brusquement et courant à Antonia.)
+Malheureuse enfant! Tu m'avais promis de ne plus chanter! Je crois toujours entendre la voix de ta mère et cela me brise le cœur. Si tu m'aimes! ne chante plus
+
+ANTONIA
+Qu'exigez-vous de moi? — Ma mère! la plus grande cantatrice de toute l'Allemagne!.. Ne m'aviez-vous pas accoutumée vous-même à cette pensée, présomptueuse peut-être, que j'étais digne de la remplacer? Ah! ce sont tous mes rêves que vous brisez!.. N'importe! Vous le voulez... je ne chanterai plus!
+
+CRESPEL
+Tu pleures?..
+
+ANTONIA
+Non, non; ce n'est rien. Tenez! il n'y paraît plus.
+
+CRESPEL
+Merci, chère enfant, merci. — Je suis un égoïste, c'est vrai; mais c'est plus fort que moi; depuis que j'ai perdu ta mère, je ne peux plus entendre chanter une note. — Voyons! il faut te distraire: veux-tu démonter un violon?
+
+ANTONIA
+Comme vous voudrez, mon père.
+
+CRESPEL
+(décrochant un violon du mur.)
+Tiens, regarde! Le beau violon à démonter!... Vois-tu, là? 1647. — Comme il est fin d'encolure et bien pris de la taille. C'est l'œuvre d'un maître, Antonia!... Je veux étudier cette boîte-là.
+
+ANTONIA
+Bien! donnez, mon père.
+(Elle prend le violon.)
+
+CRESPEL
+Vois-tu, Antonia, quand je les aurai tous étudiés, je veux faire un violon à mon tour, mais le roi des violons!… Je lui donnerai ta voix, Antonia. — Là, dans l'intérieur, j'écrirai ton nom; et dans quelque cent ans d'ici tu auras encore des amoureux!
+(Antonia hoche la tête sans répondre.)
+Ah!... tu penses toujours à cet Hoffmann!...
+
+ANTONIA
+Pourquoi n'y penserais-je pas?
+
+CRESPEL
+Les jeunes gens aiment vite et ils oublient de même!
+
+ANTONIA
+Non!... il était absent lorsque vous avez quitté brusquement Munich pour me conduire à Venise où vous appelaient, m'avez-vous dit, de sérieux intérêts. Qui sait s'il a reçu nos lettres et s'il ne court pas partout sur nos traces? je ne puis comprendre son silence; mais je suis sûre qu'il ne m'a pas oubliée!...
+
+CRESPEL
+Pardonne-moi, chère enfant! C'est ma tendresse jalouse qui me fait parler ainsi!
+
+ANTONIA
+Oh! je le sais, mon père!... et je ne vous en veux pas!...
+(Elle fait quelques pas pour sortir.)
+
+CRESPEL
+Tu me quittes?
+
+ANTONIA
+Je vais démonter ce violon.
+
+CRESPEL
+Embrasse moi d'abord!
+(Il la baise au front.)
+Va, ma chérie, va!
+(Antonia sort.)
+
+## Scène III
+CRESPEL
+(seul.)
+(regarde le portrait.)
+Cette ressemblance est effrayante!... Il me semble toujours voir monter à sa joue cette coloration fiévreuse qui annonçait la mort de sa mère en la rendant plus belle! Ah! c'est ce maudit Hoffmann qui lui a tourné la tête!... Pauvre Antonia!... avec six mois de la vie d'artiste, c'en était fait de toi!... Qu'Hoffmann reste à Munich; il ne saura jamais où j'ai caché mon trésor.
+(Un bruit de voix se fait entendre sur le canal.)
+Encore ces chants!.. Je ne sais quelle illusion me poursuit, mais, dans toutes ces voix qui passent, je crois toujours reconnaître la voix de sa mère ou la sienne!...
+(Il va regarder au balcon et écoute. La nuit commence à tomber.)
+
+CORO
+(Deux voix dans la coulisse.)
+Belle nuit, ô nuit d'amour,
+Souris à nos ivresses!
+Nuit plus douce que le jour,
+O belle nuit d'amour!
+Le temps fuit et sans retour
+Emporte nos tendresses;
+Loin de cet heureux séjour
+Le temps fuit sans retour!
+Zéphyrs embrasés,
+Versez-nous vos caresses
+Zéphyrs embrasés,
+Donnez-nous vos baisers!
+Belle nuit, ô nuit d'amour,
+Souris à nos ivresses!
+Nuit plus douce que le jour,
+O belle nuit d'amour!
+(Les voix se perdent dans l'éloignement.)
+
+CRESPEL
+Je suis le jouet d'un rêve!...
+(Il va entr'ouvrir la porte d'Antonia.)
+Oui! elle est là! — Elle repose! — Ah! j'en deviendrai
+
+## Scène IV
+(Crespel, Frantz.)
+
+FRANTZ
+(entrant par le fond. Il tient à la main une lampe qu'il pose sur la table.)
+Monsieur, on vous attend à la Société philharmonique.
+
+CRESPEL
+Mon chapeau!
+
+FRANTZ
+(regardant par la croisée.)
+Très beau, Monsieur.
+
+CRESPEL
+Comment, très beau?
+
+FRANTZ
+A moins qu'il ne pleuve.
+
+CRESPEL
+Je te demande mon chapeau, animal!
+
+FRANTZ
+Ah! très bien!... Vous ne prononcez pas!...
+(Il présente une canne à Crespel.)
+
+CRESPEL
+(prenant la canne.)
+Bélitre!..
+(Il fait mine de frapper Frantz.)
+
+FRANTZ
+(sautant en arrière.)
+Holà!
+
+CRESPEL
+Ah! ah! tu n'es pas sourd aux coups de bâton, à ce qu'il paraît. Écoute ici!... Tu ne recevras personne.
+
+FRANTZ
+Vous croyez?...
+(Il fait un pas pour sortir.)
+
+CRESPEL
+Où vas-tu?
+
+FRANTZ
+Je vais voir si l'on sonne, comme vous me l'avez commandé.
+
+CRESPEL
+Peste soit du butor!...
+(Élevant la voix.)
+J'ai dit: Tu ne rec...
+
+FRANTZ
+Ah! très bien! Il faut prononcer.
+
+CRESPEL
+Personne, tu m'entends!...
+(Frantz ne répond pas; Crespel reprend d'une voix de stentor.)
+Tu m'entends?...
+
+FRANTZ
+(de même.)
+Eh! oui! Monsieur! je ne suis pas sourd!
+
+CRESPEL
+Je m'en aperçois. — Ainsi c'est convenu, n'est-ce pas?…
+
+FRANTZ
+Je l'ignore, Monsieur; j'étais sorti.
+
+CRESPEL
+(furieux.)
+Que le diable t'emporte!...
+
+FRANTZ
+Oui, Monsieur; à double tour!
+(Crespel hausse les... sort.)
+
+## Scène V
+FRANTZ
+(seul.)
+Eh bien! Qu'est-ce qu'il a? Qu'est-ce qu'il a? — Mon Dieu! que les maîtres sont exigeants!... Il n'y a jamais moyen de les contenter!
+Jour et nuit, je me mets en quatre,
+Au moindre signe je me tais,
+C'est tout comme si je chantais!...
+Encore non, si je chantais
+De ses mépris il lui faudrait rabattre!
+Je chante seul quelquefois;
+Mais chanter n'est pas commode!...
+Tralala! Tralala!
+Ce n'est pourtant pas la voix
+Qui me fait défaut, je crois!
+Tralala! Tralala!
+Non! c'est la méthode,
+Dame! on n'a pas tout en partage!
+Je chante pitoyablement;
+Mais je danse agréablement!
+Je me le dis sans compliment;
+Corbleu! la danse est à mon avantage!...
+C'est là mon plus grand attrait!
+Et danser n'est pas commode!
+Tra la la! Tra la la!
+(Il danse.)
+(Il s'arrête.)
+Près des femmes le jarret
+N'est pas ce qui me nuirait!
+Tra la la! Tra la la!
+(Il tombe.)
+Non!... C'est la méthode.
+(Hoffmann entre par le fond suivi de Nicklausse.)
+
+## Scène VI
+(Frantz, Hoffmann, Nicklausse.)
+
+HOFFMANN
+Voilà ce brave Frantz; c'est bien ici.
+
+NICKLAUSSE
+Qu'a-t-il à se promener par terre?
+
+HOFFMANN
+(frappant sur l'épaule de Frantz, qui est resté à genoux.)
+Hé! Frantz!
+
+FRANTZ
+(se relevant.)
+Hein! Monsieur Hoffmann! Monsieur Nicklausse!...
+
+NICKLAUSSE
+Oui, nous n'avons pas le temps de nous étonner. Voilà six mois qu'Hoffmann me fait courir bon gré, mal gré, après la fille de M. Crespel; tu comprends que je suis pressé d'en finir.
+
+HOFFMANN
+Comment se porte Antonia?
+
+FRANTZ
+Il vient de sortir, Monsieur.
+
+NICKLAUSSE
+Ah! ah! il paraît que tu joues toujours aux propos interrompus?
+
+FRANTZ
+Oui, Monsieur, à la Société philharmonique.
+
+NICKLAUSSE
+Imbécile!
+
+FRANTZ
+Comme à l'ordinaire.
+
+HOFFMANN
+(élevant la voix.)
+Je te parle d'Antonia.
+
+FRANTZ
+Mademoiselle Antonia?.. Vous ne prononcez pas!.. Il ne prononce pas!... Ah! Monsieur!.. Toujours fraîche et jolie comme une... comme un... comme qui dirait...
+
+NICKLAUSSE
+C'est bon! On te dispense de la comparaison. — Va-t'en!
+
+FRANTZ
+A peu près.
+
+HOFFMANN
+(criant.)
+Va-t'en!
+
+FRANTZ
+Ah! fort bien!
+(Fausse sortie.)
+Mais non, diable!.. Monsieur m'a défendu de recevoir qui que ce soit.
+
+NICKLAUSSE
+(lui parlant dans le tuyau de l'oreille.)
+Eh bien! est-ce que nous sommes qui que ce soit?...
+
+FRANTZ
+C'est juste!…
+
+NICKLAUSSE
+(tranquillement.)
+Idiot! animal! crétin! bête brute!...
+
+FRANTZ
+Oh! non, Monsieur; pas avant une heure.
+(En s'en allant.)
+C'est qu'il m'avait dit: Mon bon Frantz, tu ne recevras qui que ce soit!... tu entends!... qui que ce soit!..
+
+## Scène VII
+(Hoffmann, Nicklausse.)
+
+NICKLAUSSE
+Enfin, tu la retrouves, mon cher Hoffmann!... Ce n'est pas sans peine. Peut-être eût-il été plus sage, après ton aventure avec l'autre...
+
+HOFFMANN
+Quelle autre?
+
+NICKLAUSSE
+L'automate, parbleu!
+
+HOFFMANN
+L'automate! Ah! ne me rappelle pas cette odieuse histoire
+
+NICKLAUSSE
+Bien! bien! Je sais qu'Antonia n'a rien de commun avec cette poupée; c'est convenu; elle respire, elle vit, elle a une âme..
+
+HOFFMANN
+Eh bien?
+
+NICKLAUSSE
+Eh bien! Ce qui m'inquiète c'est que les violons aussi ont une âme!...
+
+HOFFMANN
+(s'éloignant de Nicklausse.)
+Ah! tu doutes de tout!...
+
+NICKLAUSSE
+Oui, je te vois venir! prends à témoin ce chant délicieux où se mêlaient vos voix et vos cœurs!...
+
+HOFFMANN
+(s'asseyant devant le clavecin et s'accompagnant.)
+C'est une chanson d'amour
+Qui s'envole,
+Triste ou folle
+Tour à tour!…
+
+ANTONIA
+(entrant précipitamment en scène.)
+Hoffmann!...
+
+HOFFMANN
+(se relevant et recevant Antonia dans ses bras.)
+Antonia!...
+
+NICKLAUSSE
+(à part.)
+Je suis de trop!... Bonsoir
+
+## Scène VIII
+(Hoffmann, Antonia.)
+
+ANTONIA
+Ah! je le savais bien que tu m'aimais encore!
+
+HOFFMANN
+Mon cœur m'avait bien dit que j'étais regretté!...
+Mais pourquoi nous a-t-on séparés?
+
+ANTONIA
+Je l'ignore!
+
+HOFFMANN
+Antonia, dis-moi la vérité!
+Pourquoi ce long silence,
+Cette cruelle absence,
+Et ce départ précipité?
+
+ANTONIA
+J'ai vainement interrogé mon père!
+
+HOFFMANN
+C'est lui qui t'éloigne de moi!
+D'où viennent ses craintes?... Pourquoi?..
+Il est temps d'éclaircir cet étrange mystère.
+
+ANTONIA
+Que dis-tu là, cher bien-aimé?
+N'est-ce pas lui qui mit cette main dans la tienne?
+N'est-ce pas lui?.. Qu'il t'en souvienne!
+
+HOFFMANN
+Je veux te croire! En vain mon cœur s'est alarmé!
+Loin de moi cette crainte folle!
+Un seul de tes regards m'enivre et me console!
+Antonia!
+
+ANTONIA
+Cher bien-aimé
+
+HOFFMANN
+(Ensemble.)
+Ah! j'ai le bonheur dans l'âme!
+Demain tu seras ma femme!
+Heureux époux,
+L'avenir est à nous!
+A l'amour soyons fidèles!
+Que ses chaînes éternelles
+Gardent nos cœurs
+Du temps même vainqueurs
+
+ANTONIA
+(Ensemble.)
+Ah! j'ai le bonheur dans l'âme!
+Demain je serai ta femme!
+Heureux époux,
+L'avenir est à nous!
+Chaque jour chansons nouvelles!
+Ton génie ouvre ses ailes!
+Mon chant vainqueur
+Est l'écho de ton cœur!
+
+HOFFMANN
+(Souriant.)
+Pourtant, ô ma fiancée,
+Te dirai-je une pensée
+Qui me trouble malgré moi?..
+La musique m'inspire un peu de jalousie;
+Tu l'aimes trop!
+
+ANTONIA
+(souriant.)
+Voyez l'étrange fantaisie!
+T'aimé-je donc pour elle, ou l'aimé-je pour toi?
+Car toi tu ne vas pas sans doute me défendre
+De chanter, comme a fait mon père?
+
+HOFFMANN
+Que dis-tu
+
+ANTONIA
+mon père, à présent, m'impose la vertu
+silence!
+(Vivement.)
+Veux-tu m'entendre?
+
+HOFFMANN
+(à part.)
+
+ANTONIA
+(l'entraînant vers le clavecin.)
+Viens là, comme autrefois!
+et tu verras si j'ai perdu ma voix!
+
+HOFFMANN
+ton œil s'anime et comme ta main tremble!
+
+ANTONIA
+(le faisant asseoir devant le clavecin et se penchant sur son épaule.)
+ce doux chant d'amour que nous chantions ensemble!
+(Elle chante accompagnée par Hoffmann.)
+C'est une chanson d'amour
+Qui s'envole
+Triste ou folle
+Tour à tour!
+C'est une chanson d'amour!
+La rose nouvelle
+Sourit au printemps
+Las!... Combien de temps
+Vivra-t-elle?...
+
+HOFFMANN E ANTONIA
+C'est une chanson d'amour
+Qui s'envole
+Triste ou folle
+Tour à tour!
+C'est une chanson d'amour
+
+HOFFMANN
+Un rayon de flamme
+Pare ta beauté!
+Verras-tu l'été,
+Fleur de l'âme?
+
+HOFFMANN E ANTONIA
+C'est une chanson d'amour
+Qui s'envole
+Triste ou folle
+Tour à tour!
+C'est une chanson d'amour!
+(Antonia porte la main à son cœur et semble prête à défaillir.)
+
+HOFFMANN
+Qu'as-tu donc? tu souffres?
+
+ANTONIA
+Non! ce n'est rien! encore!
+
+HOFFMANN
+(écoutant.)
+Chut!
+
+ANTONIA
+On monte l'escalier! C'est mon père! viens!
+(Elle s'élance vers sa chambre et disparaît; Hoffmann se dispose à la suivre, puis...)
+
+HOFFMANN
+Comment savoir?..
+(Avisant la fenêtre.)
+Ah! là!
+(Il se cache dans l'enfoncement de la fenêtre, Crespel paraît.)
+
+## Scène IX
+(CRESPEL, HOFFMANN, caché, puis FRANTZ.)
+
+CRESPEL
+(regardant autour de lui.)
+Personne! C'est étrange!... Il m'avait semblé entendre un bruit de voix et de clavecin, et j'ai cru un moment, Dieu me pardonne!.. que ce maudit Hoffmann était ici!... J'ai toujours peur qu'il ne vienne à retrouver Antonia!
+
+HOFFMANN
+(à part.)
+Que dit-il?
+
+CRESPEL
+Si encor il n'était pas musicien! S'il était seulement avocat ou médecin! C'est cette damnée musique dont je ne veux plus entendre parler!
+
+HOFFMANN
+(à part.)
+Est-il fou?
+
+CRESPEL
+Allons! allons! il faudra me réfugier dans quelque coin si caché qu'il ne puisse jamais nous y découvrir.
+(Il s'assied près de la table; Frantz entre en scène.)
+
+FRANTZ
+Monsieur!..
+(Crespel absorbé dans ses réflexions, ne répond pas.)
+Il est sourd!... Monsieur!
+
+CRESPEL
+Qu'y a-t-il?..
+
+FRANTZ
+C'est un homme tout noir qui demande à vous parler.
+
+CRESPEL
+Son nom?..
+
+FRANTZ
+Cela suffit, Monsieur.
+(Fausse sortie.)
+
+CRESPEL
+(le retenant et haussant la voix.)
+Son nom, te dis-je?..
+
+FRANTZ
+Ah! très bien!.. Le docteur Miracle!
+
+CRESPEL
+Le docteur Miracle! Morbleu!... Es-tu de ses amis, coquin?
+
+FRANTZ
+Oui, Monsieur, médecin.
+
+CRESPEL
+Médecin?... Non!... Ton docteur Miracle n'est qu'un assassin, un fossoyeur, un vieux croquemort! Il était venu chez ma femme le jour même qu'elle mourut, et il m'offrit en ricanant d'affreux flacons dont il remplit ses poches!... Je sentis sur mes mains le toucher glacial de ses mains osseuses qui craquaient comme celles d'un squelette, et une sueur froide m'envahit tout le corps, tandis qu'il ricanait toujours en jouant avec ses flacons comme avec des castagnettes. A la porte! à la porte, le docteur Miracle!...
+
+FRANTZ
+(ouvrant la porte du fond.)
+Entrez, Monsieur!..
+
+CRESPEL
+(s'élançant sur Frantz.)
+Ah! coquin!...
+
+FRANTZ
+Holà!...
+(Il se sauve.)
+
+## Scène X
+(CRESPEL, MIRACLE, HOFFMANN, caché.)
+
+LE DOCTEUR MIRACLE
+(arpentant le théâtre.)
+Eh bien! Eh! bien! où est-il, ce bon M. Crespel, que je l'embrasse? Et sa chère fille Antonia que j'aime de tout mon cœur?... Comment ne sont-ils pas encore dans mes bras? — Ah! cette porte!
+(Il se dirige vers la chambre d'Antonia.)
+
+CRESPEL
+(l'arrêtant.)
+Eh! Monsieur!..
+
+LE DOCTEUR MIRACLE
+Ah! ah! vous voilà donc, Monsieur Crespel?... Enchanté!.. Eh! bien! notre Antonia?... La pauvre enfant est donc malade?
+
+CRESPEL
+Qui vous a dit cela?... Ce n'est pas vrai!
+
+LE DOCTEUR MIRACLE
+Ta ta ta ta!... Ce n'est pas à moi qu'on en fait accroire! et votre fuite soudaine?... Et la rupture du mariage avec Hoffmann?.. et ces taches roses de fâcheux augure qui montaient aux joues d'Antonia toutes les fois que le démon de la musique s'emparait d'elle?.. ha! ha!
+
+HOFFMANN E CRESPEL
+(à part.)
+Il voit tout!... Il voit tout!
+
+LE DOCTEUR MIRACLE
+Chère belle!.. Nous la guérirons. Menez-moi près d'elle, je vous prie.
+
+CRESPEL
+Pour l'assassiner?... Si tu fais un pas de plus, je te jette par la fenêtre!
+
+LE DOCTEUR MIRACLE
+Eh! là! doucement! Je ne veux pas vous déplaire, et je traiterai votre fille à distance.
+(Il avance deux fauteuils.)
+
+CRESPEL
+Que veux-tu faire?
+
+LE DOCTEUR MIRACLE
+Pour conjurer le danger
+Il faut le connaître.
+Laissez-moi l'interroger.
+
+CRESPEL E HOFFMANN
+(à part.)
+L'effroi me
+
+LE DOCTEUR MIRACLE
+(la main étendue vers la chambre d'Antonia.)
+A mon pouvoir vainqueur,
+Cède de bonne grâce!...
+Près de moi, sans terreur,
+Viens ici prendre place.
+Viens!...
+
+CRESPEL E HOFFMANN
+D'épouvante et d'horreur
+Tout mon être se glace!
+Une étrange terreur
+M'enchaîne à cette place.
+J'ai peur.
+
+CRESPEL
+(s'asseyant sur le tabouret du clavecin.)
+Allons parle, et sois bref!
+(Miracle continue ses passes magnétiques, la porte de la chambre d'Antonia qu'il la mène près de l'un des fauteuils et la fait s'asseoir.)
+
+LE DOCTEUR MIRACLE
+(indiquant l'un des fauteuils et s'asseyant sur l'autre.)
+Veuillez vous asseoir là!
+
+CRESPEL
+Je suis assis!
+
+LE DOCTEUR MIRACLE
+(sans répondre à Crespel.)
+Quel âge avez-vous, je vous prie?
+Je parle à votre enfant.
+
+HOFFMANN
+(à part.)
+Antonia?..
+
+LE DOCTEUR MIRACLE
+Quel âge?...
+(Il écoute.)
+Vingt ans?
+
+CRESPEL
+Hein?
+
+LE DOCTEUR MIRACLE
+Le printemps de la vie!...
+(Il fait le geste d'un homme qui tâte le pouls.)
+Voyons la main!
+
+CRESPEL
+La main?..
+
+LE DOCTEUR MIRACLE
+(tirant sa montre.)
+Chut! Laissez-moi compter!
+
+HOFFMANN
+(à part.)
+Dieu!.. suis-je le jouet d'un rêve? Est-ce un fantôme?
+
+LE DOCTEUR MIRACLE
+Le pouls est inégal et vif; mauvais symptôme!...
+Chantez?..
+
+CRESPEL
+(se levant.)
+Non, non, tais-toi!.. ne la fais pas chanter!...
+(La voix d'Antonia se fait entendre dans l'air.)
+
+LE DOCTEUR MIRACLE
+Voyez, son front s'anime, et son regard flamboie!
+Elle porte la main à son cœur agité!...
+(Il semble suivre Antonia du geste, la porte de la chambre se referme brusquement.)
+
+CRESPEL
+Que dit-il?
+
+LE DOCTEUR MIRACLE
+(se levant et remettant l'un des fauteuils en place.)
+Il serait dommage en vérité
+De laisser à la mort une si belle proie!...
+
+CRESPEL
+Tais-toi!...
+(Il repousse violemment l'autre fauteuil.)
+
+LE DOCTEUR MIRACLE
+Si vous voulez accepter mon secours,
+Si vous voulez sauver ses jours,
+J'ai là certains flacons que je tiens en réserve...
+(Il tire plusieurs flacons de sa poche et les fait sonner comme des castagnettes.)
+
+CRESPEL
+Tais-toi!...
+
+LE DOCTEUR MIRACLE
+Dont il faudrait.
+
+CRESPEL
+Tais-toi! Dieu me préserve
+D'écouter tes conseils, misérable assassin!...
+
+LE DOCTEUR MIRACLE
+Dont il faudrait chaque matin
+
+(Ensemble.)
+
+LE DOCTEUR MIRACLE
+Eh oui, je vous entends!
+Tout à l'heure! un instant!
+Des flacons! pauvre père,
+Vous en serez, j'espère,
+
+CRESPEL
+Va-t-en! va-t-en! va-t-en!
+Hors de chez moi, Satan!
+Redoute la colère
+Et la douleur d'un père!
+Va-t-en!
+
+HOFFMANN
+(à part.)
+A la mort qui t'attend
+Je saurai, pauvre enfant,
+T'arracher, je l'espère!
+Tu ris en vain d'un père,
+Satan!
+
+LE DOCTEUR MIRACLE
+(continuant toujours avec le même flegme.)
+Dont il faudrait.
+Chaque matin.
+
+CRESPEL
+Va-t-en!...
+(Il pousse Miracle dehors par la porte du fond et la referme sur lui.)
+Ah! le voilà dehors et ma porte est fermée!...
+Nous sommes seuls enfin,
+Ma fille bien-aimée!
+
+LE DOCTEUR MIRACLE
+(rentrant par la muraille.)
+Dont il faudrait chaque matin.
+
+CRESPEL
+Ah! misérable!
+Viens! viens! Les flots puissent-ils l'engloutir!...
+Nous verrons si le diable
+T'en fera sortir!...
+
+(Ensemble.)
+
+CRESPEL
+Va-t-en! va-t-en! va-t-en!
+Hors de chez moi, Satan!
+Redoute la colère
+Et la douleur d'un père!
+Va-t-en!
+
+HOFFMANN
+(à part.)
+A la mort qui t'attend
+Je saurai, pauvre enfant,
+T'arracher, je l'espère!
+Tu ris en vain d'un père,
+Satan!
+
+LE DOCTEUR MIRACLE
+Dont il faudrait.
+
+CRESPEL
+Va-t-en!
+
+LE DOCTEUR MIRACLE
+Chaque matin.
+
+CRESPEL
+Va-t-en!...
+(Il suit Miracle qui sort à reculons en faisant toujours sonner ses flacons. — Ils disparaissent ensemble.)
+
+## Scène XI
+(HOFFMANN seul, puis ANTONIA.)
+(Hoffmann redescend en)
+
+HOFFMANN
+Ne plus chanter! voilà son arrêt! Que lui dire? que faire?.. — Je ne veux pas l'épouvanter!... L'amour seul peut obtenir d'elle un pareil sacrifice.
+
+ANTONIA
+(paraissant à la porte de sa chambre.)
+Eh bien? Tu as vu mon père?.. Que t'a-t-il dit?..
+
+HOFFMANN
+(lui prenant les mains.)
+Ne me demande rien! Plus tard tu sauras tout! Ce que je peux te dire, Antonia, c'est que, pour m'appartenir, il faut que tu renonces à tes rêves d'artiste! Plus théâtre! plus de chant! plus de gloire!... Auras-tu ce
+
+ANTONIA
+Mon Dieu!
+
+HOFFMANN
+Tu hésites?...
+
+ANTONIA
+Mais. toi-même?...
+
+HOFFMANN
+C'est Antonia que j'aime, et non sa voix!
+
+ANTONIA
+C'est bien, dispose de moi!
+
+HOFFMANN
+Tu me jures?..
+
+ANTONIA
+Oui!
+
+HOFFMANN
+Chère Antonia!... Ce sera trop peu de toute ma vie pour m'acquitter envers toi! — Ton père peut revenir d'un moment à l'autre; je ne veux pas qu'il me retrouve ici. — A demain!
+
+ANTONIA
+A demain!...
+
+## Scène XII
+(ANTONIA, puis MIRACLE.)
+
+ANTONIA
+(allant ouvrir une des portes latérales.)
+Voilà donc où devaient aboutir mes espérances!... Quel est ce secret qu'on ne veut pas me dire?... Est-ce qu'on défend aux oiseaux de chanter?...
+De mon père aisément il s'est fait le complice!...
+Allons! Les pleurs sont superflus!
+Je l'ai promis; je ne chanterai plus!
+(Elle se laisse tomber sur le fauteuil.)
+
+LE DOCTEUR MIRACLE
+(surgissant tout à coup derrière elle et se penchant à son oreille.)
+Tu ne chanteras plus? Sais-tu quel sacrifice
+S'impose ta jeunesse, et l'as-tu mesuré?
+La grâce, la beauté, le talent, don sacré!
+Tous ces biens que le ciel t'a livrés en partage,
+Faut-il les enfouir dans l'ombre d'un ménage?..
+N'as-tu pas entendu dans un rêve orgueilleux,
+Ainsi qu'une forêt par le vent balancée,
+Ce doux frémissement de la foule pressée
+Qui murmure ton nom et qui te suit des yeux
+Voilà l'ardente joie et la fête éternelle
+Que tes vingt ans en fleur sont près d'abandonner
+Pour les plaisirs bourgeois où l'on veut t'enchaîner
+Et des marmots d'enfants qui te rendront moins belle!
+
+ANTONIA
+(sans se retourner.)
+Ah! quelle est cette voix qui me trouble l'esprit?..
+Est-ce l'enfer qui parle ou Dieu qui m'avertit?...
+Non, ce n'est pas là le bonheur, voix maudite!
+Et contre mon orgueil, mon amour s'est armé!
+La gloire ne vaut pas l'ombre heureuse où m'invite
+La maison de mon bien-aimé!
+
+LE DOCTEUR MIRACLE
+Quelles amours sont donc les vôtres?
+Hoffmann te sacrifie à sa brutalité;
+Il n'aime en toi que ta beauté
+Et pour lui, comme pour les autres,
+Viendra bientôt le temps de l'infidélité!
+Alors quelque femme nouvelle
+Dans son cœur te remplacera;
+L'art seul alors te restera;
+Seul il console, et seul il est fidèle!
+(Il disparaît.)
+
+ANTONIA
+(se levant.)
+Non, ne me tente plus! Va-t-en,
+Démon!.. Je ne veux plus t'entendre!
+J'ai juré d'être à lui, mon bien-aimé m'attend!
+Je ne m'appartiens plus et ne puis me reprendre!
+Et tout à l'heure encor, sur son cœur adoré,
+Quel éternel amour ne m'a-t-il pas juré!...
+Ah! qui me sauvera du démon, de moi-même?..
+Ma mère! ô ma mère! je l'aime!...
+(Elle va tomber en pleurant près du clavecin.)
+
+LE DOCTEUR MIRACLE
+(reparaissant derrière Antonia.)
+Oses-tu l'invoquer?
+Mais n'est-ce pas elle
+Qui parle et par ma voix, ingrate, te rappelle
+La splendeur de son nom que tu veux abdiquer?
+C'est d'elle que tu tiens la vie,
+D'elle ta voix et ton génie,
+Et c'est sa gloire, enfin, à qui tu vas manquer!...
+(Le portrait s'éclaire et semble s'animer. C'est le fantôme de la mère qui apparaît à la place de la peinture.)
+
+ANTONIA
+Ciel!...
+
+LE DOCTEUR MIRACLE
+Écoute!..
+
+(Ensemble.)
+
+LA VOIX
+Chère enfant que j'appelle
+Comme autrefois,
+C'est ta mère, c'est elle!
+Entends sa voix!
+Au Dieu qui t'inspire et t'enflamme,
+Ton cœur en vain a résisté:
+A lui ta vie, à lui ton âme,
+Et ta jeunesse et ta beauté!
+
+ANTONIA
+Mère!
+
+LE DOCTEUR MIRACLE
+C'est sa voix, l'entends-tu?
+Sa voix, meilleure conseillère,
+Qui te lègue un talent que le monde a perdu!
+Écoute!... Elle semble revivre. — Et le public lointain de ses bravos l'enivre!...
+
+ANTONIA
+(se levant.)
+Ma mère!
+
+LE DOCTEUR MIRACLE
+Mais reprends donc avec elle!
+(Il saisit un violon et accompagne avec une sorte de fureur.)
+
+(Ensemble.)
+
+ANTONIA
+Son âme m'appelle
+Comme autrefois!
+C'est ma mère, c'est elle!
+J'entends sa voix,
+
+LA VOIX
+Chère enfant que j'appelle
+Comme autrefois!
+C'est ta mère, c'est elle!
+Entends sa voix,
+
+ANTONIA
+Non! assez!... je succombe!
+
+LE DOCTEUR MIRACLE
+Encore!
+
+ANTONIA
+Je ne veux plus chanter!
+Quelle ardeur m'entraîne et me dévore?
+
+LE DOCTEUR MIRACLE
+Encore! pourquoi t'arrêter?
+
+ANTONIA
+(haletante.)
+Je cède au transport qui m'enivre!
+Quelle flamme éblouit mes yeux!...
+Un seul moment encore à vivre,
+Et que mon âme vole aux cieux!
+
+(Ensemble.)
+
+LA VOIX
+Chère enfant que j'appelle,
+
+ANTONIA
+C'est ma mère, c'est elle!
+
+ANTONIA
+Ah!
+(Elle vient tomber mourante sur le canapé. Miracle s'engloutit dans la terre en poussant un éclat de rire. Le fantôme disparaît et le portrait reprend son premier aspect.)
+
+## Scène XIII
+(ANTONIA, CRESPEL, puis HOFFMANN, NICKLAUSSE, MIRACLE et FRANTZ.)
+
+CRESPEL
+(accourant.)
+Mon enfant! ma fille! Antonia!...
+
+ANTONIA
+(expirante.)
+Mon père!
+Écoutez! c'est ma mère
+Qui m'appelle! Et lui, de retour...
+C'est une chanson d'amour...
+Qui s'envole.
+Triste ou folle.
+(Elle meurt.)
+
+CRESPEL
+Non!... un seul mot! un seul!.. ma fille, parle-moi!...
+Mais parle donc!... mort exécrable!...
+
+HOFFMANN
+(entrant précipitamment.)
+Pourquoi ces cris?...
+
+CRESPEL
+Hoffmann!.. Ah! misérable!
+C'est toi qui l'as tuée!..
+
+HOFFMANN
+(courant à Antonia.)
+Antonia!...
+
+CRESPEL
+(courant avec égarement.)
+Du sang,
+Pour colorer sa joue! une arme,
+Un couteau!
+(Il saisit un couteau sur une table et va pour s'élancer sur Hoffmann.)
+
+NICKLAUSSE
+(entrant en scène et arrêtant Crespel.)
+
+HOFFMANN
+(à Nicklausse.)
+Un médecin! un médecin!...
+
+LE DOCTEUR MIRACLE
+(paraissant.)
+Présent!
+(Il s'approche d'Antonia et lui tâte le pouls.)
+
+CRESPEL
+(éperdu.)
+Ah! Dieu! mon enfant! ma fille!...
+
+HOFFMANN
+(avec désespoir.)
+Antonia!
+(Frantz est entré le dernier et s'est agenouillé près d'Antonia.)
+
+# Acte quatrième
+(Même décoration qu'au premier acte.)
+
+## Scène première
+(Hoffmann, Nicklausse, Lindorf, Nathanael, Hermann, Wilhelm, Wolframm, Luther, les Étudiants.)
+(On retrouve tous les personnages dans la situation où on les a laissés à la fin du premier acte.)
+
+HOFFMANN
+La troisième se nommait Giulietta; Giulietta, la courtisane sans cœur et sans âme, qui ne laisse après elle que la honte et le désespoir, qui flétrit, corrompt, avilit ce qu'elle touche!... Un jour...
+(S'interrompant brusquement.)
+Non!... je n'ai pas le courage d'aller plus loin!... A boire!...
+
+WILHELM
+(se levant, à moitié gris.)
+C'est une félonie!... Tu nous as promis tes trois maîtresses; il nous faut la troisième!
+
+CORO
+Oui, oui, la troisième!
+
+HOFFMANN
+La troisième?
+(Acclamations dans la coulisse: Stella! Stella!)
+(Nouvelles acclamations: Stella! Stella!)
+
+LUTHER
+La représentation est finie, Messieurs. On acclame notre prima donna.
+
+LINDORF
+(à part.)
+A moi la belle!
+(Il s'esquive sans être remarqué des étudiants.)
+
+WILHELM
+(à Hoffmann.)
+Comment? comment? Cette Giulietta dont tu allais nous conter l'histoire.
+
+NICKLAUSSE
+(se levant en sursaut.)
+Je comprends!
+
+WILHELM
+Tu comprends?
+
+TUTTI
+Il comprend!
+
+CORO
+Il comprend!
+
+NICKLAUSSE
+Opération de chimie, messieurs! un corps composé! Analyse: trois éléments: Olympia, Antonia, Giulietta. Synthèse...
+
+NICKLAUSSE
+Justement!.. Stella, sous les trois aspects de sa vie: jeune fille, artiste et courtisane. — Ah! vous perdez beaucoup à ne pas entendre raconter comment Giulietta subtilisa le reflet de notre ami pour en faire hommage au diable! Il y avait là des détails. palpitants!.… Seulement, c'était un peu long. Buvons à cette aimable synthèse!…
+
+HOFFMANN
+(lui arrachant son verre.)
+Par l'enfer, tais-toi! Un mot de plus, et je te brise comme ton verre!
+(Il brise le verre contre une table.)
+
+NICKLAUSSE
+Comment, moi? moi, la sagesse, la prudence, la philosophie, la perspicacité, le dévouement, la fermeté, le sang-froid, l'esprit, la prévoyance.
+
+NATHANAEL
+Et la modestie!.…
+
+NICKLAUSSE
+Et la modestie!
+(Rires des étudiants.)
+
+HOFFMANN
+Ah! tu as raison!... Je suis fou!... Au diable l'amour et vive l'ivresse!....
+
+NATHANAEL
+Au diable Fausta!
+
+WILHELM
+Au diable Gretchen!
+
+HERMANN
+Au diable Léonor!
+
+NICKLAUSSE
+Chut!... Au diable toutes les femmes!
+
+CORO
+Au diable toutes les femmes!.…
+
+LUTHER
+Le souper est servi, messieurs!...
+
+CORO
+A table!... A table!..
+
+HOFFMANN
+Sers-nous ton plus grand tonneau, Luther! je le viderai d'un trait!... A nous les esprits de la bière, de l'alcool et du vin! faites couler dans nos veines l'oubli, le vertige, le sommeil du néant et l'inertie de la mort!
+Vidons les tonneaux! Grisons-nous!
+Et que les plus fous
+Roulent sous la table!
+
+CORO
+Vidons les tonneaux! Grisons-nous!
+
+TUTTI
+Et que les plus fous
+Roulent sous la table!
+Maître Luther,
+Tison d'enfer,
+A nous ta bière,
+A nous ton vin!
+Jusqu'au matin
+Remplis mon verre!
+Jusqu'au matin
+Remplis les pots d'étain!
+(Les étudiants entrent tumultueusement dans une salle voisine. Hoffmann reste immobile.)
+
+NICKLAUSSE
+(se retournant.)
+Eh bien! Hoffmann?
+
+HOFFMANN
+Oui, oui! je te suis!
+
+WILHELM
+(à Nicklausse.)
+Il est complètement ivre!
+
+NICKLAUSSE
+Eh bien! nous le porterons chez lui.
+(Ils sortent en titubant.)
+
+## Scène II
+(Hoffmann, puis la Muse.)
+
+HOFFMANN
+(Hoffmann, les yeux fixés sur la petite porte qui communique avec le théâtre.)
+Stella!... — Ah! c'est vainement
+que je cherche à m'étourdir!... non!.
+plus de vin! plus d'amour! plus
+rien!... plus rien!
+(Il se laisse tomber accablé près d'une table. Le grand tonneau du fond devient transparent et laisse voir la Muse enveloppée d'une auréole lumineuse.)
+
+LA MUSE
+Et moi?.. moi, la fidèle amie
+Dont la main essuya tes yeux?..
+Par qui la douleur endormie
+S'exhale en rêves dans les cieux?.…
+Ne suis-je rien? Que la tempête
+Des passions s'apaise en toi!
+L'homme n'est plus, renais poète!
+Je t'aime, Hoffmann... Appartiens-moi!
+
+Des cendres de ton cœur réchauffe ton génie!
+Dans la sérénité souris à tes douleurs!
+La muse adoucira ta souffrance bénie!
+On est grand par l'amour et plus grand par les pleurs
+
+HOFFMANN
+(dans l'extase.)
+O Dieu! … De quelle ivresse embrases-tu mon âme?
+Comme un concert divin, ta voix m'a pénétré!
+D'un feu doux et brûlant mon être est dévoré!
+Tes regards dans les miens ont épanché leur flamme
+Comme des astres radieux,
+Et je sens, Muse bien-aimée,
+Passer ton haleine embaumée
+Sur mes lèvres et sur mes yeux!
+
+(L'apparition s'est effacée peu à peu et le tonneau a repris son premier aspect.)
+
+## Scène III
+(Hoffmann, Stella, Andrès.)
+(Andrès entre en scène par la petite porte de droite; il est suivi de Stella en costume de Dona Anna et masquée. Il porte le manteau de sa maitresse et un bouquet.)
+
+STELLA
+(s'approchant doucement d'Hoffmann.)
+Eh bien! Hoffmann!.. vous vous faites attendre?
+
+HOFFMANN
+(après un silence.)
+Qui êtes-vous?.. Olympia? brisée! Antonia? morte! Giulietta?... Il n'y a donc plus de Klein-Zach dans le monde pour vous offrir des millions?
+
+STELLA
+Es-tu fou?
+
+HOFFMANN
+Non!... je cesse de l'être!
+
+STELLA
+N'as-tu pas reçu ma lettre?.…
+(Andrès sort vivement. — Stella se démasque.)
+Ne me reconnais-tu pas?
+
+HOFFMANN
+(lentement.)
+Oui!... je te reconnais, Stella!
+
+STELLA
+(voulant lui prendre la main.)
+
+HOFFMANN
+Laisse-moi!.…
+
+STELLA
+Cher Hoffmann!.… C'est moi qui t'en supplie!
+Hoffmann, comble mes vœux!
+Ton amour, — oui, sagesse ou folie, —
+Je l'attends! je le veux!
+Je te reviens! je veux te suivre!
+Que ton cœur éteint et glacé
+Se ranime encore et s'enivre
+Des flammes du passé!
+
+HOFFMANN
+Adieu! je ne veux pas te suivre!
+Fantôme! Spectre du passé!
+Subtil poison dont je fus ivre,
+Mon cœur est à jamais glacé!
+
+STELLA
+Je suis à toi!
+
+HOFFMANN
+Non, laisse-moi!
+
+STELLA
+Mon amour t'implore!
+Vois pleurer mes yeux!
+Je t'apporte encore
+Le bonheur des cieux!
+
+HOFFMANN
+Tu comptes en vain sur tes charmes!
+Je ne peux plus croire à tes larmes!
+C'en est fait! loin de moi!
+
+STELLA
+Tout mon cœur est à toi!
+
+(Ensemble.)
+
+STELLA
+Mon amour t'implore!
+Vois pleurer mes yeux!
+Je t'apporte encore
+Le bonheur des cieux!
+
+HOFFMANN
+Ton amour dévore!
+Il promet les cieux,
+Et l'enfer encore
+Fait pleurer tes yeux.
+
+## Scène IV
+(Hoffmann, Stella, Nicklausse, Nathanael, Wilhelm, Hermann, Wolframm, les Étudiants, Andrès, Lindorf, Luther.)
+
+NICKLAUSSE
+(entrant suivi des étudiants.)
+Hoffmann! Hoffmann!... — Une femme!... Stella!..
+
+CORO
+Stella!...
+
+LINDORF
+(entrant avec Andrès.)
+Corbleu!...
+
+HOFFMANN
+(à Lindorf.)
+A la bonne heure! je vous attendais!...
+(A Stella.)
+Tenez! Voilà le diable qui vous réclame!..…
+
+NICKLAUSSE
+(à Stella.)
+Trop tard! l'amour éteint ne se rallume pas,
+
+ANDRÈS
+(d'un air de doute.)
+
+STELLA
+Hoffmann!... tu regretteras ma beauté!...
+
+LINDORF
+(galamment à Stella en lui offrant la main.)
+Si le diable ne vous fait pas peur, Madame...
+
+HOFFMANN
+Pardon!... La chanson du Klein-Zach n'est pas finie; cher Lindorf!... à vous le dernier couplet!...
+
+Pour le cœur de Phryné que doublait un bissac
+D'amour et de ducats, il faisait un mic-mac,
+Et, pour en être le cornac,
+De sa bourse il faisait fric-frac,
+Voilà Klein-Zach!
+
+CORO
+Fric, frac!
+Voilà Klein-Zach!..
+(Stella prend son manteau des mains d'Andrès et le jette sur ses épaules; puis elle prend le bouquet, s'appuie sur le bras de Lindorf, s'arrête au bout de quelques pas pour regarder Hoffmann, détache une fleur de son bouquet et la jette à ses pieds. Hoffmann la suit des yeux avec une sorte de stupeur. — Pendant cette scène muette, les étudiants chantent en frappant bruyamment des gobelets sur les tables.)
+
+CORO
+Luther! Luther!
+Tison d'enfer!
+A nous ta bière,
+A nous ton vin!
+Jusqu'au matin
+Remplis mon verre!
+Jusqu'au matin
+Remplis les pots d'étain!
